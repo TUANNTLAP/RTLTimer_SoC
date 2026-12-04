@@ -1,0 +1,1009 @@
+Archive member included to satisfy reference by file (symbol)
+
+d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/mno-hw-mul\libgcc.a(lib2-divmod.o)
+                              obj/default/source.o (__udivsi3)
+../Bai7_bsp/\libhal_bsp.a(alt_iic.o)
+                              obj/default/source.o (alt_ic_isr_register)
+../Bai7_bsp/\libhal_bsp.a(alt_iic_isr_register.o)
+                              ../Bai7_bsp/\libhal_bsp.a(alt_iic.o) (alt_iic_isr_register)
+../Bai7_bsp/\libhal_bsp.a(alt_irq_entry.o)
+                              ../Bai7_bsp/\libhal_bsp.a(alt_iic_isr_register.o) (alt_irq_entry)
+../Bai7_bsp/\libhal_bsp.a(alt_irq_handler.o)
+                              ../Bai7_bsp/\libhal_bsp.a(alt_iic_isr_register.o) (alt_irq)
+../Bai7_bsp/\libhal_bsp.a(alt_irq_vars.o)
+                              ../Bai7_bsp/\libhal_bsp.a(alt_iic.o) (alt_irq_active)
+../Bai7_bsp/\libhal_bsp.a(alt_load.o)
+                              ../Bai7_bsp//obj/HAL/src/crt0.o (alt_load)
+../Bai7_bsp/\libhal_bsp.a(alt_main.o)
+                              ../Bai7_bsp//obj/HAL/src/crt0.o (alt_main)
+../Bai7_bsp/\libhal_bsp.a(alt_sys_init.o)
+                              ../Bai7_bsp/\libhal_bsp.a(alt_main.o) (alt_irq_init)
+../Bai7_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_fd.o)
+                              ../Bai7_bsp/\libhal_bsp.a(alt_sys_init.o) (altera_avalon_jtag_uart_read_fd)
+../Bai7_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_read.o)
+                              ../Bai7_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_fd.o) (altera_avalon_jtag_uart_read)
+../Bai7_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_write.o)
+                              ../Bai7_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_fd.o) (altera_avalon_jtag_uart_write)
+../Bai7_bsp/\libhal_bsp.a(altera_avalon_timer_sc.o)
+                              ../Bai7_bsp/\libhal_bsp.a(alt_sys_init.o) (alt_avalon_timer_sc_init)
+../Bai7_bsp/\libhal_bsp.a(alt_close.o)
+                              ../Bai7_bsp/\libhal_bsp.a(alt_main.o) (close)
+../Bai7_bsp/\libhal_bsp.a(alt_dcache_flush_all.o)
+                              ../Bai7_bsp/\libhal_bsp.a(alt_load.o) (alt_dcache_flush_all)
+../Bai7_bsp/\libhal_bsp.a(alt_dev.o)
+                              ../Bai7_bsp/\libhal_bsp.a(alt_sys_init.o) (alt_dev_list)
+../Bai7_bsp/\libhal_bsp.a(alt_dev_llist_insert.o)
+                              ../Bai7_bsp/\libhal_bsp.a(alt_sys_init.o) (alt_dev_llist_insert)
+../Bai7_bsp/\libhal_bsp.a(alt_do_ctors.o)
+                              ../Bai7_bsp/\libhal_bsp.a(alt_main.o) (_do_ctors)
+../Bai7_bsp/\libhal_bsp.a(alt_do_dtors.o)
+                              ../Bai7_bsp/\libhal_bsp.a(alt_main.o) (_do_dtors)
+../Bai7_bsp/\libhal_bsp.a(alt_errno.o)
+                              ../Bai7_bsp/\libhal_bsp.a(alt_close.o) (alt_errno)
+../Bai7_bsp/\libhal_bsp.a(alt_exception_entry.o)
+                              ../Bai7_bsp/\libhal_bsp.a(alt_irq_entry.o) (alt_exception)
+../Bai7_bsp/\libhal_bsp.a(alt_icache_flush_all.o)
+                              ../Bai7_bsp/\libhal_bsp.a(alt_load.o) (alt_icache_flush_all)
+../Bai7_bsp/\libhal_bsp.a(alt_instruction_exception_entry.o)
+                              ../Bai7_bsp/\libhal_bsp.a(alt_exception_entry.o) (alt_instruction_exception_entry)
+../Bai7_bsp/\libhal_bsp.a(alt_io_redirect.o)
+                              ../Bai7_bsp/\libhal_bsp.a(alt_main.o) (alt_io_redirect)
+../Bai7_bsp/\libhal_bsp.a(alt_open.o)
+                              ../Bai7_bsp/\libhal_bsp.a(alt_io_redirect.o) (open)
+../Bai7_bsp/\libhal_bsp.a(alt_release_fd.o)
+                              ../Bai7_bsp/\libhal_bsp.a(alt_close.o) (alt_release_fd)
+../Bai7_bsp/\libhal_bsp.a(alt_tick.o)
+                              ../Bai7_bsp/\libhal_bsp.a(altera_avalon_timer_sc.o) (_alt_tick_rate)
+../Bai7_bsp/\libhal_bsp.a(altera_nios2_gen2_irq.o)
+                              ../Bai7_bsp/\libhal_bsp.a(alt_sys_init.o) (altera_nios2_gen2_irq_init)
+../Bai7_bsp/\libhal_bsp.a(alt_find_dev.o)
+                              ../Bai7_bsp/\libhal_bsp.a(alt_open.o) (alt_find_dev)
+../Bai7_bsp/\libhal_bsp.a(alt_find_file.o)
+                              ../Bai7_bsp/\libhal_bsp.a(alt_open.o) (alt_find_file)
+../Bai7_bsp/\libhal_bsp.a(alt_get_fd.o)
+                              ../Bai7_bsp/\libhal_bsp.a(alt_open.o) (alt_get_fd)
+d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-atexit.o)
+                              ../Bai7_bsp/\libhal_bsp.a(alt_main.o) (atexit)
+d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-exit.o)
+                              ../Bai7_bsp/\libhal_bsp.a(alt_main.o) (exit)
+d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-int_errno.o)
+                              ../Bai7_bsp/\libhal_bsp.a(alt_close.o) (errno)
+d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-memcmp.o)
+                              ../Bai7_bsp/\libhal_bsp.a(alt_find_dev.o) (memcmp)
+d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-strlen.o)
+                              ../Bai7_bsp/\libhal_bsp.a(alt_find_dev.o) (strlen)
+d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-__atexit.o)
+                              d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-atexit.o) (__register_exitproc)
+d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-__call_atexit.o)
+                              d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-exit.o) (__call_exitprocs)
+d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-impure.o)
+                              d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-__atexit.o) (_global_impure_ptr)
+d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/mno-hw-mul\libgcc.a(lib2-mul.o)
+                              ../Bai7_bsp/\libhal_bsp.a(alt_close.o) (__mulsi3)
+../Bai7_bsp/\libhal_bsp.a(alt_exit.o)
+                              d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-exit.o) (_exit)
+
+Allocating common symbols
+Common symbol       size              file
+
+alt_irq             0x100             ../Bai7_bsp/\libhal_bsp.a(alt_irq_handler.o)
+errno               0x4               d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-int_errno.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+reset            0x0000000000008000 0x0000000000000020
+onchip_memory2_0 0x0000000000008020 0x0000000000007fe0
+*default*        0x0000000000000000 0xffffffffffffffff
+
+Linker script and memory map
+
+LOAD ../Bai7_bsp//obj/HAL/src/crt0.o
+LOAD obj/default/source.o
+LOAD d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libstdc++.a
+LOAD d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libm.a
+LOAD d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/mno-hw-mul\libgcc.a
+START GROUP
+LOAD d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a
+LOAD d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/mno-hw-mul\libgcc.a
+LOAD ../Bai7_bsp/\libhal_bsp.a
+LOAD d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libm.a
+END GROUP
+LOAD d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/mno-hw-mul\libgcc.a
+                0x0000000000008000                __alt_mem_onchip_memory2_0 = 0x8000
+
+.entry          0x0000000000008000       0x20
+ *(.entry)
+ .entry         0x0000000000008000       0x20 ../Bai7_bsp//obj/HAL/src/crt0.o
+                0x0000000000008000                __reset
+
+.exceptions     0x0000000000008020      0x210
+                0x0000000000008020                PROVIDE (__ram_exceptions_start, ABSOLUTE (.))
+                0x0000000000008020                . = ALIGN (0x20)
+ *(.irq)
+ *(.exceptions.entry.label)
+ .exceptions.entry.label
+                0x0000000000008020        0x0 ../Bai7_bsp/\libhal_bsp.a(alt_irq_entry.o)
+                0x0000000000008020                alt_irq_entry
+ .exceptions.entry.label
+                0x0000000000008020        0x0 ../Bai7_bsp/\libhal_bsp.a(alt_exception_entry.o)
+                0x0000000000008020                alt_exception
+ *(.exceptions.entry.user)
+ *(.exceptions.entry.ecc_fatal)
+ *(.exceptions.entry)
+ .exceptions.entry
+                0x0000000000008020       0x54 ../Bai7_bsp/\libhal_bsp.a(alt_exception_entry.o)
+ *(.exceptions.irqtest.user)
+ *(.exceptions.irqtest)
+ .exceptions.irqtest
+                0x0000000000008074       0x10 ../Bai7_bsp/\libhal_bsp.a(alt_irq_entry.o)
+ *(.exceptions.irqhandler.user)
+ *(.exceptions.irqhandler)
+ .exceptions.irqhandler
+                0x0000000000008084        0x4 ../Bai7_bsp/\libhal_bsp.a(alt_irq_entry.o)
+ *(.exceptions.irqreturn.user)
+ *(.exceptions.irqreturn)
+ .exceptions.irqreturn
+                0x0000000000008088        0x4 ../Bai7_bsp/\libhal_bsp.a(alt_irq_entry.o)
+ *(.exceptions.notirq.label)
+ .exceptions.notirq.label
+                0x000000000000808c        0x0 ../Bai7_bsp/\libhal_bsp.a(alt_irq_entry.o)
+ *(.exceptions.notirq.user)
+ *(.exceptions.notirq)
+ .exceptions.notirq
+                0x000000000000808c        0x8 ../Bai7_bsp/\libhal_bsp.a(alt_exception_entry.o)
+ *(.exceptions.soft.user)
+ *(.exceptions.soft)
+ *(.exceptions.unknown.user)
+ *(.exceptions.unknown)
+ .exceptions.unknown
+                0x0000000000008094       0x14 ../Bai7_bsp/\libhal_bsp.a(alt_exception_entry.o)
+ *(.exceptions.exit.label)
+ .exceptions.exit.label
+                0x00000000000080a8        0x0 ../Bai7_bsp/\libhal_bsp.a(alt_irq_entry.o)
+ .exceptions.exit.label
+                0x00000000000080a8        0x0 ../Bai7_bsp/\libhal_bsp.a(alt_exception_entry.o)
+ *(.exceptions.exit.user)
+ *(.exceptions.exit)
+ .exceptions.exit
+                0x00000000000080a8       0x54 ../Bai7_bsp/\libhal_bsp.a(alt_exception_entry.o)
+ *(.exceptions)
+ .exceptions    0x00000000000080fc       0xd4 ../Bai7_bsp/\libhal_bsp.a(alt_irq_handler.o)
+                0x00000000000080fc                alt_irq_handler
+ .exceptions    0x00000000000081d0       0x60 ../Bai7_bsp/\libhal_bsp.a(alt_instruction_exception_entry.o)
+                0x00000000000081d0                alt_instruction_exception_entry
+                0x0000000000008230                PROVIDE (__ram_exceptions_end, ABSOLUTE (.))
+                0x0000000000008020                PROVIDE (__flash_exceptions_start, LOADADDR (.exceptions))
+
+.text           0x0000000000008230     0x2170
+                [!provide]                        PROVIDE (stext, ABSOLUTE (.))
+ *(.interp)
+ *(.hash)
+ *(.dynsym)
+ *(.dynstr)
+ *(.gnu.version)
+ *(.gnu.version_d)
+ *(.gnu.version_r)
+ *(.rel.init)
+ *(.rela.init)
+ *(.rel.text .rel.text.* .rel.gnu.linkonce.t.*)
+ *(.rela.text .rela.text.* .rela.gnu.linkonce.t.*)
+ *(.rel.fini)
+ *(.rela.fini)
+ *(.rel.rodata .rel.rodata.* .rel.gnu.linkonce.r.*)
+ *(.rela.rodata .rela.rodata.* .rela.gnu.linkonce.r.*)
+ *(.rel.data .rel.data.* .rel.gnu.linkonce.d.*)
+ *(.rela.data .rela.data.* .rela.gnu.linkonce.d.*)
+ *(.rel.tdata .rel.tdata.* .rel.gnu.linkonce.td.*)
+ *(.rela.tdata .rela.tdata.* .rela.gnu.linkonce.td.*)
+ *(.rel.tbss .rel.tbss.* .rel.gnu.linkonce.tb.*)
+ *(.rela.tbss .rela.tbss.* .rela.gnu.linkonce.tb.*)
+ *(.rel.ctors)
+ *(.rela.ctors)
+ *(.rel.dtors)
+ *(.rela.dtors)
+ *(.rel.got)
+ *(.rela.got)
+ *(.rel.sdata .rel.sdata.* .rel.gnu.linkonce.s.*)
+ *(.rela.sdata .rela.sdata.* .rela.gnu.linkonce.s.*)
+ *(.rel.sbss .rel.sbss.* .rel.gnu.linkonce.sb.*)
+ *(.rela.sbss .rela.sbss.* .rela.gnu.linkonce.sb.*)
+ *(.rel.sdata2 .rel.sdata2.* .rel.gnu.linkonce.s2.*)
+ *(.rela.sdata2 .rela.sdata2.* .rela.gnu.linkonce.s2.*)
+ *(.rel.sbss2 .rel.sbss2.* .rel.gnu.linkonce.sb2.*)
+ *(.rela.sbss2 .rela.sbss2.* .rela.gnu.linkonce.sb2.*)
+ *(.rel.bss .rel.bss.* .rel.gnu.linkonce.b.*)
+ *(.rela.bss .rela.bss.* .rela.gnu.linkonce.b.*)
+ *(.rel.plt)
+ *(.rela.plt)
+ *(.rel.dyn)
+ *(.init)
+ *(.plt)
+ *(.text .stub .text.* .gnu.linkonce.t.*)
+ .text          0x0000000000008230       0x3c ../Bai7_bsp//obj/HAL/src/crt0.o
+                0x0000000000008230                _start
+ .text          0x000000000000826c      0x780 obj/default/source.o
+                0x0000000000008988                main
+ .text          0x00000000000089ec      0x1b4 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/mno-hw-mul\libgcc.a(lib2-divmod.o)
+                0x00000000000089ec                __divsi3
+                0x0000000000008a70                __modsi3
+                0x0000000000008ae4                __udivsi3
+                0x0000000000008b48                __umodsi3
+ .text          0x0000000000008ba0      0x1b0 ../Bai7_bsp/\libhal_bsp.a(alt_iic.o)
+                0x0000000000008ba0                alt_ic_isr_register
+                0x0000000000008bf0                alt_ic_irq_enable
+                0x0000000000008c78                alt_ic_irq_disable
+                0x0000000000008d04                alt_ic_irq_enabled
+ .text          0x0000000000008d50       0xf0 ../Bai7_bsp/\libhal_bsp.a(alt_iic_isr_register.o)
+                0x0000000000008d50                alt_iic_isr_register
+ .text          0x0000000000008e40        0x0 ../Bai7_bsp/\libhal_bsp.a(alt_irq_entry.o)
+ .text          0x0000000000008e40        0x0 ../Bai7_bsp/\libhal_bsp.a(alt_irq_handler.o)
+ .text          0x0000000000008e40        0x0 ../Bai7_bsp/\libhal_bsp.a(alt_irq_vars.o)
+ .text          0x0000000000008e40       0xec ../Bai7_bsp/\libhal_bsp.a(alt_load.o)
+                0x0000000000008ea8                alt_load
+ .text          0x0000000000008f2c       0x7c ../Bai7_bsp/\libhal_bsp.a(alt_main.o)
+                0x0000000000008f2c                alt_main
+ .text          0x0000000000008fa8       0xb8 ../Bai7_bsp/\libhal_bsp.a(alt_sys_init.o)
+                0x0000000000008fdc                alt_irq_init
+                0x0000000000009014                alt_sys_init
+ .text          0x0000000000009060       0xc0 ../Bai7_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_fd.o)
+                0x0000000000009060                altera_avalon_jtag_uart_read_fd
+                0x00000000000090c0                altera_avalon_jtag_uart_write_fd
+ .text          0x0000000000009120       0xec ../Bai7_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_read.o)
+                0x0000000000009120                altera_avalon_jtag_uart_read
+ .text          0x000000000000920c       0x94 ../Bai7_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_write.o)
+                0x000000000000920c                altera_avalon_jtag_uart_write
+ .text          0x00000000000092a0       0xf4 ../Bai7_bsp/\libhal_bsp.a(altera_avalon_timer_sc.o)
+                0x0000000000009318                alt_avalon_timer_sc_init
+ .text          0x0000000000009394      0x114 ../Bai7_bsp/\libhal_bsp.a(alt_close.o)
+                0x00000000000093d0                close
+ .text          0x00000000000094a8       0x20 ../Bai7_bsp/\libhal_bsp.a(alt_dcache_flush_all.o)
+                0x00000000000094a8                alt_dcache_flush_all
+ .text          0x00000000000094c8       0x2c ../Bai7_bsp/\libhal_bsp.a(alt_dev.o)
+ .text          0x00000000000094f4       0xe0 ../Bai7_bsp/\libhal_bsp.a(alt_dev_llist_insert.o)
+                0x0000000000009530                alt_dev_llist_insert
+ .text          0x00000000000095d4       0x60 ../Bai7_bsp/\libhal_bsp.a(alt_do_ctors.o)
+                0x00000000000095d4                _do_ctors
+ .text          0x0000000000009634       0x60 ../Bai7_bsp/\libhal_bsp.a(alt_do_dtors.o)
+                0x0000000000009634                _do_dtors
+ .text          0x0000000000009694        0x0 ../Bai7_bsp/\libhal_bsp.a(alt_errno.o)
+ .text          0x0000000000009694        0x0 ../Bai7_bsp/\libhal_bsp.a(alt_exception_entry.o)
+ .text          0x0000000000009694       0x20 ../Bai7_bsp/\libhal_bsp.a(alt_icache_flush_all.o)
+                0x0000000000009694                alt_icache_flush_all
+ .text          0x00000000000096b4       0x9c ../Bai7_bsp/\libhal_bsp.a(alt_instruction_exception_entry.o)
+                0x00000000000096b4                alt_exception_cause_generated_bad_addr
+ .text          0x0000000000009750      0x160 ../Bai7_bsp/\libhal_bsp.a(alt_io_redirect.o)
+                0x0000000000009834                alt_io_redirect
+ .text          0x00000000000098b0      0x284 ../Bai7_bsp/\libhal_bsp.a(alt_open.o)
+                0x00000000000099d8                open
+ .text          0x0000000000009b34       0x84 ../Bai7_bsp/\libhal_bsp.a(alt_release_fd.o)
+                0x0000000000009b34                alt_release_fd
+ .text          0x0000000000009bb8      0x1a4 ../Bai7_bsp/\libhal_bsp.a(alt_tick.o)
+                0x0000000000009bb8                alt_alarm_stop
+                0x0000000000009c54                alt_tick
+ .text          0x0000000000009d5c       0x24 ../Bai7_bsp/\libhal_bsp.a(altera_nios2_gen2_irq.o)
+                0x0000000000009d5c                altera_nios2_gen2_irq_init
+ .text          0x0000000000009d80       0x90 ../Bai7_bsp/\libhal_bsp.a(alt_find_dev.o)
+                0x0000000000009d80                alt_find_dev
+ .text          0x0000000000009e10      0x108 ../Bai7_bsp/\libhal_bsp.a(alt_find_file.o)
+                0x0000000000009e10                alt_find_file
+ .text          0x0000000000009f18       0xc4 ../Bai7_bsp/\libhal_bsp.a(alt_get_fd.o)
+                0x0000000000009f18                alt_get_fd
+ .text          0x0000000000009fdc        0x0 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-atexit.o)
+ .text.atexit   0x0000000000009fdc       0x14 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-atexit.o)
+                0x0000000000009fdc                atexit
+ .text          0x0000000000009ff0        0x0 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-exit.o)
+ .text.exit     0x0000000000009ff0       0x20 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-exit.o)
+                0x0000000000009ff0                exit
+ .text          0x000000000000a010        0x0 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-int_errno.o)
+ .text          0x000000000000a010        0x0 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-memcmp.o)
+ .text.memcmp   0x000000000000a010       0x30 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-memcmp.o)
+                0x000000000000a010                memcmp
+ .text          0x000000000000a040        0x0 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-strlen.o)
+ .text.strlen   0x000000000000a040       0x1c d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-strlen.o)
+                0x000000000000a040                strlen
+ .text          0x000000000000a05c        0x0 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-__atexit.o)
+ .text.__register_exitproc
+                0x000000000000a05c      0x158 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-__atexit.o)
+                0x000000000000a05c                __register_exitproc
+ .text          0x000000000000a1b4        0x0 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-__call_atexit.o)
+ .text.__call_exitprocs
+                0x000000000000a1b4      0x190 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-__call_atexit.o)
+                0x000000000000a1b4                __call_exitprocs
+ .text          0x000000000000a344        0x0 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-impure.o)
+ .text          0x000000000000a344       0x28 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/mno-hw-mul\libgcc.a(lib2-mul.o)
+                0x000000000000a344                __mulsi3
+ .text          0x000000000000a36c       0x34 ../Bai7_bsp/\libhal_bsp.a(alt_exit.o)
+                0x000000000000a36c                _exit
+ *(.gnu.warning.*)
+ *(.fini)
+                [!provide]                        PROVIDE (__etext, ABSOLUTE (.))
+                [!provide]                        PROVIDE (_etext, ABSOLUTE (.))
+                [!provide]                        PROVIDE (etext, ABSOLUTE (.))
+ *(.eh_frame_hdr)
+                0x000000000000a3a0                . = ALIGN (0x4)
+                [!provide]                        PROVIDE (__preinit_array_start, ABSOLUTE (.))
+ *(.preinit_array)
+                [!provide]                        PROVIDE (__preinit_array_end, ABSOLUTE (.))
+                [!provide]                        PROVIDE (__init_array_start, ABSOLUTE (.))
+ *(.init_array)
+                [!provide]                        PROVIDE (__init_array_end, ABSOLUTE (.))
+                [!provide]                        PROVIDE (__fini_array_start, ABSOLUTE (.))
+ *(.fini_array)
+                [!provide]                        PROVIDE (__fini_array_end, ABSOLUTE (.))
+ *(.eh_frame)
+ *(.gcc_except_table .gcc_except_table.*)
+ *(.dynamic)
+                0x000000000000a3a0                PROVIDE (__CTOR_LIST__, ABSOLUTE (.))
+ *(.ctors)
+ *(SORT(.ctors.*))
+                0x000000000000a3a0                PROVIDE (__CTOR_END__, ABSOLUTE (.))
+                0x000000000000a3a0                PROVIDE (__DTOR_LIST__, ABSOLUTE (.))
+ *(.dtors)
+ *(SORT(.dtors.*))
+                0x000000000000a3a0                PROVIDE (__DTOR_END__, ABSOLUTE (.))
+ *(.jcr)
+                0x000000000000a3a0                . = ALIGN (0x4)
+
+.rodata         0x000000000000a3a0       0x6c
+                0x000000000000a3a0                PROVIDE (__ram_rodata_start, ABSOLUTE (.))
+                0x000000000000a3a0                . = ALIGN (0x4)
+ *(.rodata .rodata.* .gnu.linkonce.r.*)
+ .rodata        0x000000000000a3a0       0x35 obj/default/source.o
+ *fill*         0x000000000000a3d5        0x3 
+ .rodata        0x000000000000a3d8       0x11 ../Bai7_bsp/\libhal_bsp.a(alt_main.o)
+ *fill*         0x000000000000a3e9        0x3 
+ .rodata        0x000000000000a3ec       0x11 ../Bai7_bsp/\libhal_bsp.a(alt_sys_init.o)
+ *fill*         0x000000000000a3fd        0x3 
+ .rodata        0x000000000000a400        0xa ../Bai7_bsp/\libhal_bsp.a(alt_dev.o)
+ *(.rodata1)
+                0x000000000000a40c                . = ALIGN (0x4)
+ *fill*         0x000000000000a40a        0x2 
+                0x000000000000a40c                PROVIDE (__ram_rodata_end, ABSOLUTE (.))
+                0x000000000000a3a0                PROVIDE (__flash_rodata_start, LOADADDR (.rodata))
+
+.rwdata         0x000000000000a40c      0x2e0 load address 0x000000000000a6ec
+                0x000000000000a40c                PROVIDE (__ram_rwdata_start, ABSOLUTE (.))
+                0x000000000000a40c                . = ALIGN (0x4)
+ *(.got.plt)
+ *(.got)
+ *(.data1)
+ *(.data .data.* .gnu.linkonce.d.*)
+ .data          0x000000000000a40c        0x0 ../Bai7_bsp//obj/HAL/src/crt0.o
+ .data          0x000000000000a40c        0x0 obj/default/source.o
+ .data          0x000000000000a40c        0x0 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/mno-hw-mul\libgcc.a(lib2-divmod.o)
+ .data          0x000000000000a40c        0x0 ../Bai7_bsp/\libhal_bsp.a(alt_iic.o)
+ .data          0x000000000000a40c        0x0 ../Bai7_bsp/\libhal_bsp.a(alt_iic_isr_register.o)
+ .data          0x000000000000a40c        0x0 ../Bai7_bsp/\libhal_bsp.a(alt_irq_entry.o)
+ .data          0x000000000000a40c        0x0 ../Bai7_bsp/\libhal_bsp.a(alt_irq_handler.o)
+ .data          0x000000000000a40c        0x0 ../Bai7_bsp/\libhal_bsp.a(alt_irq_vars.o)
+ .data          0x000000000000a40c        0x0 ../Bai7_bsp/\libhal_bsp.a(alt_load.o)
+ .data          0x000000000000a40c        0x0 ../Bai7_bsp/\libhal_bsp.a(alt_main.o)
+ .data          0x000000000000a40c       0x2c ../Bai7_bsp/\libhal_bsp.a(alt_sys_init.o)
+ .data          0x000000000000a438        0x0 ../Bai7_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_fd.o)
+ .data          0x000000000000a438        0x0 ../Bai7_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_read.o)
+ .data          0x000000000000a438        0x0 ../Bai7_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_write.o)
+ .data          0x000000000000a438        0x0 ../Bai7_bsp/\libhal_bsp.a(altera_avalon_timer_sc.o)
+ .data          0x000000000000a438        0x0 ../Bai7_bsp/\libhal_bsp.a(alt_close.o)
+ .data          0x000000000000a438        0x0 ../Bai7_bsp/\libhal_bsp.a(alt_dcache_flush_all.o)
+ .data          0x000000000000a438      0x1a8 ../Bai7_bsp/\libhal_bsp.a(alt_dev.o)
+                0x000000000000a438                alt_dev_null
+                0x000000000000a460                alt_fd_list
+ .data          0x000000000000a5e0        0x0 ../Bai7_bsp/\libhal_bsp.a(alt_dev_llist_insert.o)
+ .data          0x000000000000a5e0        0x0 ../Bai7_bsp/\libhal_bsp.a(alt_do_ctors.o)
+ .data          0x000000000000a5e0        0x0 ../Bai7_bsp/\libhal_bsp.a(alt_do_dtors.o)
+ .data          0x000000000000a5e0        0x0 ../Bai7_bsp/\libhal_bsp.a(alt_errno.o)
+ .data          0x000000000000a5e0        0x0 ../Bai7_bsp/\libhal_bsp.a(alt_exception_entry.o)
+ .data          0x000000000000a5e0        0x0 ../Bai7_bsp/\libhal_bsp.a(alt_icache_flush_all.o)
+ .data          0x000000000000a5e0        0x0 ../Bai7_bsp/\libhal_bsp.a(alt_instruction_exception_entry.o)
+ .data          0x000000000000a5e0        0x0 ../Bai7_bsp/\libhal_bsp.a(alt_io_redirect.o)
+ .data          0x000000000000a5e0        0x0 ../Bai7_bsp/\libhal_bsp.a(alt_open.o)
+ .data          0x000000000000a5e0        0x0 ../Bai7_bsp/\libhal_bsp.a(alt_release_fd.o)
+ .data          0x000000000000a5e0        0x0 ../Bai7_bsp/\libhal_bsp.a(alt_tick.o)
+ .data          0x000000000000a5e0        0x0 ../Bai7_bsp/\libhal_bsp.a(altera_nios2_gen2_irq.o)
+ .data          0x000000000000a5e0        0x0 ../Bai7_bsp/\libhal_bsp.a(alt_find_dev.o)
+ .data          0x000000000000a5e0        0x0 ../Bai7_bsp/\libhal_bsp.a(alt_find_file.o)
+ .data          0x000000000000a5e0        0x0 ../Bai7_bsp/\libhal_bsp.a(alt_get_fd.o)
+ .data          0x000000000000a5e0        0x0 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-atexit.o)
+ .data          0x000000000000a5e0        0x0 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-exit.o)
+ .data          0x000000000000a5e0        0x0 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-int_errno.o)
+ .data          0x000000000000a5e0        0x0 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-memcmp.o)
+ .data          0x000000000000a5e0        0x0 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-strlen.o)
+ .data          0x000000000000a5e0        0x0 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-__atexit.o)
+ .data          0x000000000000a5e0        0x0 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-__call_atexit.o)
+ .data          0x000000000000a5e0        0x0 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-impure.o)
+ .data.impure_data
+                0x000000000000a5e0       0xe0 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-impure.o)
+ .data          0x000000000000a6c0        0x0 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/mno-hw-mul\libgcc.a(lib2-mul.o)
+ .data          0x000000000000a6c0        0x0 ../Bai7_bsp/\libhal_bsp.a(alt_exit.o)
+                0x00000000000126c0                _gp = ABSOLUTE ((. + 0x8000))
+                [!provide]                        PROVIDE (gp, _gp)
+ *(.rwdata .rwdata.*)
+ *(.sdata .sdata.* .gnu.linkonce.s.*)
+ .sdata         0x000000000000a6c0        0x4 ../Bai7_bsp/\libhal_bsp.a(alt_irq_vars.o)
+                0x000000000000a6c0                alt_priority_mask
+ .sdata         0x000000000000a6c4       0x14 ../Bai7_bsp/\libhal_bsp.a(alt_dev.o)
+                0x000000000000a6c4                alt_fs_list
+                0x000000000000a6cc                alt_dev_list
+                0x000000000000a6d4                alt_max_fd
+ .sdata         0x000000000000a6d8        0x4 ../Bai7_bsp/\libhal_bsp.a(alt_errno.o)
+                0x000000000000a6d8                alt_errno
+ .sdata         0x000000000000a6dc        0x8 ../Bai7_bsp/\libhal_bsp.a(alt_tick.o)
+                0x000000000000a6dc                alt_alarm_list
+ .sdata._global_impure_ptr
+                0x000000000000a6e4        0x4 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-impure.o)
+                0x000000000000a6e4                _global_impure_ptr
+ .sdata._impure_ptr
+                0x000000000000a6e8        0x4 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-impure.o)
+                0x000000000000a6e8                _impure_ptr
+ *(.sdata2 .sdata2.* .gnu.linkonce.s2.*)
+                0x000000000000a6ec                . = ALIGN (0x4)
+                0x000000000000a6ec                _edata = ABSOLUTE (.)
+                [!provide]                        PROVIDE (edata, ABSOLUTE (.))
+                0x000000000000a6ec                PROVIDE (__ram_rwdata_end, ABSOLUTE (.))
+                0x000000000000a6ec                PROVIDE (__flash_rwdata_start, LOADADDR (.rwdata))
+
+.bss            0x000000000000a9cc      0x138
+                0x000000000000a9cc                __bss_start = ABSOLUTE (.)
+                [!provide]                        PROVIDE (__sbss_start, ABSOLUTE (.))
+                [!provide]                        PROVIDE (___sbss_start, ABSOLUTE (.))
+ *(.dynsbss)
+ *(.sbss .sbss.* .gnu.linkonce.sb.*)
+ .sbss          0x000000000000a9cc        0xc obj/default/source.o
+ .sbss          0x000000000000a9d8        0x4 ../Bai7_bsp/\libhal_bsp.a(alt_irq_vars.o)
+                0x000000000000a9d8                alt_irq_active
+ .sbss          0x000000000000a9dc        0xc ../Bai7_bsp/\libhal_bsp.a(alt_main.o)
+                0x000000000000a9dc                alt_argc
+                0x000000000000a9e0                alt_argv
+                0x000000000000a9e4                alt_envp
+ .sbss          0x000000000000a9e8        0x4 ../Bai7_bsp/\libhal_bsp.a(alt_instruction_exception_entry.o)
+                0x000000000000a9e8                alt_instruction_exception_handler
+ .sbss          0x000000000000a9ec        0x8 ../Bai7_bsp/\libhal_bsp.a(alt_tick.o)
+                0x000000000000a9ec                _alt_tick_rate
+                0x000000000000a9f0                _alt_nticks
+ .sbss          0x000000000000a9f4        0x4 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-int_errno.o)
+                0x000000000000a9f4                errno
+ *(.sbss2 .sbss2.* .gnu.linkonce.sb2.*)
+ *(.scommon)
+                [!provide]                        PROVIDE (__sbss_end, ABSOLUTE (.))
+                [!provide]                        PROVIDE (___sbss_end, ABSOLUTE (.))
+ *(.dynbss)
+ *(.bss .bss.* .gnu.linkonce.b.*)
+ .bss           0x000000000000a9f8        0x0 ../Bai7_bsp//obj/HAL/src/crt0.o
+ .bss           0x000000000000a9f8        0xc obj/default/source.o
+ .bss           0x000000000000aa04        0x0 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/mno-hw-mul\libgcc.a(lib2-divmod.o)
+ .bss           0x000000000000aa04        0x0 ../Bai7_bsp/\libhal_bsp.a(alt_iic.o)
+ .bss           0x000000000000aa04        0x0 ../Bai7_bsp/\libhal_bsp.a(alt_iic_isr_register.o)
+ .bss           0x000000000000aa04        0x0 ../Bai7_bsp/\libhal_bsp.a(alt_irq_entry.o)
+ .bss           0x000000000000aa04        0x0 ../Bai7_bsp/\libhal_bsp.a(alt_irq_handler.o)
+ .bss           0x000000000000aa04        0x0 ../Bai7_bsp/\libhal_bsp.a(alt_irq_vars.o)
+ .bss           0x000000000000aa04        0x0 ../Bai7_bsp/\libhal_bsp.a(alt_load.o)
+ .bss           0x000000000000aa04        0x0 ../Bai7_bsp/\libhal_bsp.a(alt_main.o)
+ .bss           0x000000000000aa04        0x0 ../Bai7_bsp/\libhal_bsp.a(alt_sys_init.o)
+ .bss           0x000000000000aa04        0x0 ../Bai7_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_fd.o)
+ .bss           0x000000000000aa04        0x0 ../Bai7_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_read.o)
+ .bss           0x000000000000aa04        0x0 ../Bai7_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_write.o)
+ .bss           0x000000000000aa04        0x0 ../Bai7_bsp/\libhal_bsp.a(altera_avalon_timer_sc.o)
+ .bss           0x000000000000aa04        0x0 ../Bai7_bsp/\libhal_bsp.a(alt_close.o)
+ .bss           0x000000000000aa04        0x0 ../Bai7_bsp/\libhal_bsp.a(alt_dcache_flush_all.o)
+ .bss           0x000000000000aa04        0x0 ../Bai7_bsp/\libhal_bsp.a(alt_dev.o)
+ .bss           0x000000000000aa04        0x0 ../Bai7_bsp/\libhal_bsp.a(alt_dev_llist_insert.o)
+ .bss           0x000000000000aa04        0x0 ../Bai7_bsp/\libhal_bsp.a(alt_do_ctors.o)
+ .bss           0x000000000000aa04        0x0 ../Bai7_bsp/\libhal_bsp.a(alt_do_dtors.o)
+ .bss           0x000000000000aa04        0x0 ../Bai7_bsp/\libhal_bsp.a(alt_errno.o)
+ .bss           0x000000000000aa04        0x0 ../Bai7_bsp/\libhal_bsp.a(alt_exception_entry.o)
+ .bss           0x000000000000aa04        0x0 ../Bai7_bsp/\libhal_bsp.a(alt_icache_flush_all.o)
+ .bss           0x000000000000aa04        0x0 ../Bai7_bsp/\libhal_bsp.a(alt_instruction_exception_entry.o)
+ .bss           0x000000000000aa04        0x0 ../Bai7_bsp/\libhal_bsp.a(alt_io_redirect.o)
+ .bss           0x000000000000aa04        0x0 ../Bai7_bsp/\libhal_bsp.a(alt_open.o)
+ .bss           0x000000000000aa04        0x0 ../Bai7_bsp/\libhal_bsp.a(alt_release_fd.o)
+ .bss           0x000000000000aa04        0x0 ../Bai7_bsp/\libhal_bsp.a(alt_tick.o)
+ .bss           0x000000000000aa04        0x0 ../Bai7_bsp/\libhal_bsp.a(altera_nios2_gen2_irq.o)
+ .bss           0x000000000000aa04        0x0 ../Bai7_bsp/\libhal_bsp.a(alt_find_dev.o)
+ .bss           0x000000000000aa04        0x0 ../Bai7_bsp/\libhal_bsp.a(alt_find_file.o)
+ .bss           0x000000000000aa04        0x0 ../Bai7_bsp/\libhal_bsp.a(alt_get_fd.o)
+ .bss           0x000000000000aa04        0x0 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-atexit.o)
+ .bss           0x000000000000aa04        0x0 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-exit.o)
+ .bss           0x000000000000aa04        0x0 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-int_errno.o)
+ .bss           0x000000000000aa04        0x0 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-memcmp.o)
+ .bss           0x000000000000aa04        0x0 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-strlen.o)
+ .bss           0x000000000000aa04        0x0 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-__atexit.o)
+ .bss           0x000000000000aa04        0x0 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-__call_atexit.o)
+ .bss           0x000000000000aa04        0x0 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-impure.o)
+ .bss           0x000000000000aa04        0x0 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/mno-hw-mul\libgcc.a(lib2-mul.o)
+ .bss           0x000000000000aa04        0x0 ../Bai7_bsp/\libhal_bsp.a(alt_exit.o)
+ *(COMMON)
+ COMMON         0x000000000000aa04      0x100 ../Bai7_bsp/\libhal_bsp.a(alt_irq_handler.o)
+                0x000000000000aa04                alt_irq
+                0x000000000000ab04                . = ALIGN (0x4)
+                0x000000000000ab04                __bss_end = ABSOLUTE (.)
+
+.onchip_memory2_0
+                0x000000000000ab04        0x0
+                [!provide]                        PROVIDE (_alt_partition_onchip_memory2_0_start, ABSOLUTE (.))
+ *(.onchip_memory2_0 .onchip_memory2_0. onchip_memory2_0.*)
+                0x000000000000ab04                . = ALIGN (0x4)
+                [!provide]                        PROVIDE (_alt_partition_onchip_memory2_0_end, ABSOLUTE (.))
+                0x000000000000ab04                _end = ABSOLUTE (.)
+                0x000000000000ab04                end = ABSOLUTE (.)
+                0x000000000000ab04                __alt_stack_base = ABSOLUTE (.)
+                [!provide]                        PROVIDE (_alt_partition_onchip_memory2_0_load_addr, LOADADDR (.onchip_memory2_0))
+
+.stab
+ *(.stab)
+
+.stabstr
+ *(.stabstr)
+
+.stab.excl
+ *(.stab.excl)
+
+.stab.exclstr
+ *(.stab.exclstr)
+
+.stab.index
+ *(.stab.index)
+
+.stab.indexstr
+ *(.stab.indexstr)
+
+.comment        0x0000000000000000       0x23
+ *(.comment)
+ .comment       0x0000000000000000       0x23 obj/default/source.o
+                                         0x24 (size before relaxing)
+ .comment       0x0000000000000023       0x24 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/mno-hw-mul\libgcc.a(lib2-divmod.o)
+ .comment       0x0000000000000023       0x24 ../Bai7_bsp/\libhal_bsp.a(alt_iic.o)
+ .comment       0x0000000000000023       0x24 ../Bai7_bsp/\libhal_bsp.a(alt_iic_isr_register.o)
+ .comment       0x0000000000000023       0x24 ../Bai7_bsp/\libhal_bsp.a(alt_irq_handler.o)
+ .comment       0x0000000000000023       0x24 ../Bai7_bsp/\libhal_bsp.a(alt_irq_vars.o)
+ .comment       0x0000000000000023       0x24 ../Bai7_bsp/\libhal_bsp.a(alt_load.o)
+ .comment       0x0000000000000023       0x24 ../Bai7_bsp/\libhal_bsp.a(alt_main.o)
+ .comment       0x0000000000000023       0x24 ../Bai7_bsp/\libhal_bsp.a(alt_sys_init.o)
+ .comment       0x0000000000000023       0x24 ../Bai7_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_fd.o)
+ .comment       0x0000000000000023       0x24 ../Bai7_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_read.o)
+ .comment       0x0000000000000023       0x24 ../Bai7_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_write.o)
+ .comment       0x0000000000000023       0x24 ../Bai7_bsp/\libhal_bsp.a(altera_avalon_timer_sc.o)
+ .comment       0x0000000000000023       0x24 ../Bai7_bsp/\libhal_bsp.a(alt_close.o)
+ .comment       0x0000000000000023       0x24 ../Bai7_bsp/\libhal_bsp.a(alt_dcache_flush_all.o)
+ .comment       0x0000000000000023       0x24 ../Bai7_bsp/\libhal_bsp.a(alt_dev.o)
+ .comment       0x0000000000000023       0x24 ../Bai7_bsp/\libhal_bsp.a(alt_dev_llist_insert.o)
+ .comment       0x0000000000000023       0x24 ../Bai7_bsp/\libhal_bsp.a(alt_do_ctors.o)
+ .comment       0x0000000000000023       0x24 ../Bai7_bsp/\libhal_bsp.a(alt_do_dtors.o)
+ .comment       0x0000000000000023       0x24 ../Bai7_bsp/\libhal_bsp.a(alt_errno.o)
+ .comment       0x0000000000000023       0x24 ../Bai7_bsp/\libhal_bsp.a(alt_icache_flush_all.o)
+ .comment       0x0000000000000023       0x24 ../Bai7_bsp/\libhal_bsp.a(alt_instruction_exception_entry.o)
+ .comment       0x0000000000000023       0x24 ../Bai7_bsp/\libhal_bsp.a(alt_io_redirect.o)
+ .comment       0x0000000000000023       0x24 ../Bai7_bsp/\libhal_bsp.a(alt_open.o)
+ .comment       0x0000000000000023       0x24 ../Bai7_bsp/\libhal_bsp.a(alt_release_fd.o)
+ .comment       0x0000000000000023       0x24 ../Bai7_bsp/\libhal_bsp.a(alt_tick.o)
+ .comment       0x0000000000000023       0x24 ../Bai7_bsp/\libhal_bsp.a(altera_nios2_gen2_irq.o)
+ .comment       0x0000000000000023       0x24 ../Bai7_bsp/\libhal_bsp.a(alt_find_dev.o)
+ .comment       0x0000000000000023       0x24 ../Bai7_bsp/\libhal_bsp.a(alt_find_file.o)
+ .comment       0x0000000000000023       0x24 ../Bai7_bsp/\libhal_bsp.a(alt_get_fd.o)
+ .comment       0x0000000000000023       0x24 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-atexit.o)
+ .comment       0x0000000000000023       0x24 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-exit.o)
+ .comment       0x0000000000000023       0x24 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-int_errno.o)
+ .comment       0x0000000000000023       0x24 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-memcmp.o)
+ .comment       0x0000000000000023       0x24 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-strlen.o)
+ .comment       0x0000000000000023       0x24 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-__atexit.o)
+ .comment       0x0000000000000023       0x24 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-__call_atexit.o)
+ .comment       0x0000000000000023       0x24 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-impure.o)
+ .comment       0x0000000000000023       0x24 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/mno-hw-mul\libgcc.a(lib2-mul.o)
+ .comment       0x0000000000000023       0x24 ../Bai7_bsp/\libhal_bsp.a(alt_exit.o)
+
+.debug
+ *(.debug)
+
+.line
+ *(.line)
+
+.debug_srcinfo
+ *(.debug_srcinfo)
+
+.debug_sfnames
+ *(.debug_sfnames)
+
+.debug_aranges  0x0000000000000000      0x578
+ *(.debug_aranges)
+ .debug_aranges
+                0x0000000000000000       0x28 ../Bai7_bsp//obj/HAL/src/crt0.o
+ .debug_aranges
+                0x0000000000000028       0x20 obj/default/source.o
+ .debug_aranges
+                0x0000000000000048       0x20 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/mno-hw-mul\libgcc.a(lib2-divmod.o)
+ .debug_aranges
+                0x0000000000000068       0x20 ../Bai7_bsp/\libhal_bsp.a(alt_iic.o)
+ .debug_aranges
+                0x0000000000000088       0x20 ../Bai7_bsp/\libhal_bsp.a(alt_iic_isr_register.o)
+ .debug_aranges
+                0x00000000000000a8       0x30 ../Bai7_bsp/\libhal_bsp.a(alt_irq_entry.o)
+ .debug_aranges
+                0x00000000000000d8       0x20 ../Bai7_bsp/\libhal_bsp.a(alt_irq_handler.o)
+ .debug_aranges
+                0x00000000000000f8       0x18 ../Bai7_bsp/\libhal_bsp.a(alt_irq_vars.o)
+ .debug_aranges
+                0x0000000000000110       0x20 ../Bai7_bsp/\libhal_bsp.a(alt_load.o)
+ .debug_aranges
+                0x0000000000000130       0x20 ../Bai7_bsp/\libhal_bsp.a(alt_main.o)
+ .debug_aranges
+                0x0000000000000150       0x20 ../Bai7_bsp/\libhal_bsp.a(alt_sys_init.o)
+ .debug_aranges
+                0x0000000000000170       0x20 ../Bai7_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_fd.o)
+ .debug_aranges
+                0x0000000000000190       0x20 ../Bai7_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_read.o)
+ .debug_aranges
+                0x00000000000001b0       0x20 ../Bai7_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_write.o)
+ .debug_aranges
+                0x00000000000001d0       0x20 ../Bai7_bsp/\libhal_bsp.a(altera_avalon_timer_sc.o)
+ .debug_aranges
+                0x00000000000001f0       0x20 ../Bai7_bsp/\libhal_bsp.a(alt_close.o)
+ .debug_aranges
+                0x0000000000000210       0x20 ../Bai7_bsp/\libhal_bsp.a(alt_dcache_flush_all.o)
+ .debug_aranges
+                0x0000000000000230       0x20 ../Bai7_bsp/\libhal_bsp.a(alt_dev.o)
+ .debug_aranges
+                0x0000000000000250       0x20 ../Bai7_bsp/\libhal_bsp.a(alt_dev_llist_insert.o)
+ .debug_aranges
+                0x0000000000000270       0x20 ../Bai7_bsp/\libhal_bsp.a(alt_do_ctors.o)
+ .debug_aranges
+                0x0000000000000290       0x20 ../Bai7_bsp/\libhal_bsp.a(alt_do_dtors.o)
+ .debug_aranges
+                0x00000000000002b0       0x18 ../Bai7_bsp/\libhal_bsp.a(alt_errno.o)
+ .debug_aranges
+                0x00000000000002c8       0x38 ../Bai7_bsp/\libhal_bsp.a(alt_exception_entry.o)
+ .debug_aranges
+                0x0000000000000300       0x20 ../Bai7_bsp/\libhal_bsp.a(alt_icache_flush_all.o)
+ .debug_aranges
+                0x0000000000000320       0x28 ../Bai7_bsp/\libhal_bsp.a(alt_instruction_exception_entry.o)
+ .debug_aranges
+                0x0000000000000348       0x20 ../Bai7_bsp/\libhal_bsp.a(alt_io_redirect.o)
+ .debug_aranges
+                0x0000000000000368       0x20 ../Bai7_bsp/\libhal_bsp.a(alt_open.o)
+ .debug_aranges
+                0x0000000000000388       0x20 ../Bai7_bsp/\libhal_bsp.a(alt_release_fd.o)
+ .debug_aranges
+                0x00000000000003a8       0x20 ../Bai7_bsp/\libhal_bsp.a(alt_tick.o)
+ .debug_aranges
+                0x00000000000003c8       0x20 ../Bai7_bsp/\libhal_bsp.a(altera_nios2_gen2_irq.o)
+ .debug_aranges
+                0x00000000000003e8       0x20 ../Bai7_bsp/\libhal_bsp.a(alt_find_dev.o)
+ .debug_aranges
+                0x0000000000000408       0x20 ../Bai7_bsp/\libhal_bsp.a(alt_find_file.o)
+ .debug_aranges
+                0x0000000000000428       0x20 ../Bai7_bsp/\libhal_bsp.a(alt_get_fd.o)
+ .debug_aranges
+                0x0000000000000448       0x20 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-atexit.o)
+ .debug_aranges
+                0x0000000000000468       0x20 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-exit.o)
+ .debug_aranges
+                0x0000000000000488       0x18 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-int_errno.o)
+ .debug_aranges
+                0x00000000000004a0       0x20 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-memcmp.o)
+ .debug_aranges
+                0x00000000000004c0       0x20 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-strlen.o)
+ .debug_aranges
+                0x00000000000004e0       0x20 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-__atexit.o)
+ .debug_aranges
+                0x0000000000000500       0x20 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-__call_atexit.o)
+ .debug_aranges
+                0x0000000000000520       0x18 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-impure.o)
+ .debug_aranges
+                0x0000000000000538       0x20 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/mno-hw-mul\libgcc.a(lib2-mul.o)
+ .debug_aranges
+                0x0000000000000558       0x20 ../Bai7_bsp/\libhal_bsp.a(alt_exit.o)
+
+.debug_pubnames
+ *(.debug_pubnames)
+
+.debug_info     0x0000000000000000     0x5c0b
+ *(.debug_info .gnu.linkonce.wi.*)
+ .debug_info    0x0000000000000000       0x7d ../Bai7_bsp//obj/HAL/src/crt0.o
+ .debug_info    0x000000000000007d      0x390 obj/default/source.o
+ .debug_info    0x000000000000040d      0x2c6 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/mno-hw-mul\libgcc.a(lib2-divmod.o)
+ .debug_info    0x00000000000006d3      0x350 ../Bai7_bsp/\libhal_bsp.a(alt_iic.o)
+ .debug_info    0x0000000000000a23      0x1ef ../Bai7_bsp/\libhal_bsp.a(alt_iic_isr_register.o)
+ .debug_info    0x0000000000000c12       0x86 ../Bai7_bsp/\libhal_bsp.a(alt_irq_entry.o)
+ .debug_info    0x0000000000000c98      0x187 ../Bai7_bsp/\libhal_bsp.a(alt_irq_handler.o)
+ .debug_info    0x0000000000000e1f       0x88 ../Bai7_bsp/\libhal_bsp.a(alt_irq_vars.o)
+ .debug_info    0x0000000000000ea7      0x145 ../Bai7_bsp/\libhal_bsp.a(alt_load.o)
+ .debug_info    0x0000000000000fec      0x131 ../Bai7_bsp/\libhal_bsp.a(alt_main.o)
+ .debug_info    0x000000000000111d      0x3df ../Bai7_bsp/\libhal_bsp.a(alt_sys_init.o)
+ .debug_info    0x00000000000014fc      0x3a7 ../Bai7_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_fd.o)
+ .debug_info    0x00000000000018a3      0x1b2 ../Bai7_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_read.o)
+ .debug_info    0x0000000000001a55      0x195 ../Bai7_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_write.o)
+ .debug_info    0x0000000000001bea      0x226 ../Bai7_bsp/\libhal_bsp.a(altera_avalon_timer_sc.o)
+ .debug_info    0x0000000000001e10      0x321 ../Bai7_bsp/\libhal_bsp.a(alt_close.o)
+ .debug_info    0x0000000000002131       0x92 ../Bai7_bsp/\libhal_bsp.a(alt_dcache_flush_all.o)
+ .debug_info    0x00000000000021c3      0x49c ../Bai7_bsp/\libhal_bsp.a(alt_dev.o)
+ .debug_info    0x000000000000265f      0x1a9 ../Bai7_bsp/\libhal_bsp.a(alt_dev_llist_insert.o)
+ .debug_info    0x0000000000002808       0x83 ../Bai7_bsp/\libhal_bsp.a(alt_do_ctors.o)
+ .debug_info    0x000000000000288b       0x83 ../Bai7_bsp/\libhal_bsp.a(alt_do_dtors.o)
+ .debug_info    0x000000000000290e       0xa6 ../Bai7_bsp/\libhal_bsp.a(alt_errno.o)
+ .debug_info    0x00000000000029b4       0x8c ../Bai7_bsp/\libhal_bsp.a(alt_exception_entry.o)
+ .debug_info    0x0000000000002a40       0x92 ../Bai7_bsp/\libhal_bsp.a(alt_icache_flush_all.o)
+ .debug_info    0x0000000000002ad2      0x1e7 ../Bai7_bsp/\libhal_bsp.a(alt_instruction_exception_entry.o)
+ .debug_info    0x0000000000002cb9      0x4a5 ../Bai7_bsp/\libhal_bsp.a(alt_io_redirect.o)
+ .debug_info    0x000000000000315e      0x3bb ../Bai7_bsp/\libhal_bsp.a(alt_open.o)
+ .debug_info    0x0000000000003519      0x2b0 ../Bai7_bsp/\libhal_bsp.a(alt_release_fd.o)
+ .debug_info    0x00000000000037c9      0x299 ../Bai7_bsp/\libhal_bsp.a(alt_tick.o)
+ .debug_info    0x0000000000003a62       0x92 ../Bai7_bsp/\libhal_bsp.a(altera_nios2_gen2_irq.o)
+ .debug_info    0x0000000000003af4      0x2e9 ../Bai7_bsp/\libhal_bsp.a(alt_find_dev.o)
+ .debug_info    0x0000000000003ddd      0x2e6 ../Bai7_bsp/\libhal_bsp.a(alt_find_file.o)
+ .debug_info    0x00000000000040c3      0x310 ../Bai7_bsp/\libhal_bsp.a(alt_get_fd.o)
+ .debug_info    0x00000000000043d3       0xfe d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-atexit.o)
+ .debug_info    0x00000000000044d1       0xe5 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-exit.o)
+ .debug_info    0x00000000000045b6       0x8a d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-int_errno.o)
+ .debug_info    0x0000000000004640       0xf4 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-memcmp.o)
+ .debug_info    0x0000000000004734       0xc9 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-strlen.o)
+ .debug_info    0x00000000000047fd      0x64a d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-__atexit.o)
+ .debug_info    0x0000000000004e47      0x67b d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-__call_atexit.o)
+ .debug_info    0x00000000000054c2      0x5a9 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-impure.o)
+ .debug_info    0x0000000000005a6b       0xb4 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/mno-hw-mul\libgcc.a(lib2-mul.o)
+ .debug_info    0x0000000000005b1f       0xec ../Bai7_bsp/\libhal_bsp.a(alt_exit.o)
+
+.debug_abbrev   0x0000000000000000     0x23b5
+ *(.debug_abbrev)
+ .debug_abbrev  0x0000000000000000       0x12 ../Bai7_bsp//obj/HAL/src/crt0.o
+ .debug_abbrev  0x0000000000000012      0x17a obj/default/source.o
+ .debug_abbrev  0x000000000000018c      0x10e d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/mno-hw-mul\libgcc.a(lib2-divmod.o)
+ .debug_abbrev  0x000000000000029a      0x163 ../Bai7_bsp/\libhal_bsp.a(alt_iic.o)
+ .debug_abbrev  0x00000000000003fd      0x169 ../Bai7_bsp/\libhal_bsp.a(alt_iic_isr_register.o)
+ .debug_abbrev  0x0000000000000566       0x12 ../Bai7_bsp/\libhal_bsp.a(alt_irq_entry.o)
+ .debug_abbrev  0x0000000000000578      0x122 ../Bai7_bsp/\libhal_bsp.a(alt_irq_handler.o)
+ .debug_abbrev  0x000000000000069a       0x40 ../Bai7_bsp/\libhal_bsp.a(alt_irq_vars.o)
+ .debug_abbrev  0x00000000000006da       0x9f ../Bai7_bsp/\libhal_bsp.a(alt_load.o)
+ .debug_abbrev  0x0000000000000779       0xba ../Bai7_bsp/\libhal_bsp.a(alt_main.o)
+ .debug_abbrev  0x0000000000000833      0x157 ../Bai7_bsp/\libhal_bsp.a(alt_sys_init.o)
+ .debug_abbrev  0x000000000000098a       0xf7 ../Bai7_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_fd.o)
+ .debug_abbrev  0x0000000000000a81       0xd5 ../Bai7_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_read.o)
+ .debug_abbrev  0x0000000000000b56       0xd5 ../Bai7_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_write.o)
+ .debug_abbrev  0x0000000000000c2b      0x155 ../Bai7_bsp/\libhal_bsp.a(altera_avalon_timer_sc.o)
+ .debug_abbrev  0x0000000000000d80      0x11f ../Bai7_bsp/\libhal_bsp.a(alt_close.o)
+ .debug_abbrev  0x0000000000000e9f       0x42 ../Bai7_bsp/\libhal_bsp.a(alt_dcache_flush_all.o)
+ .debug_abbrev  0x0000000000000ee1       0xd9 ../Bai7_bsp/\libhal_bsp.a(alt_dev.o)
+ .debug_abbrev  0x0000000000000fba      0x114 ../Bai7_bsp/\libhal_bsp.a(alt_dev_llist_insert.o)
+ .debug_abbrev  0x00000000000010ce       0x79 ../Bai7_bsp/\libhal_bsp.a(alt_do_ctors.o)
+ .debug_abbrev  0x0000000000001147       0x79 ../Bai7_bsp/\libhal_bsp.a(alt_do_dtors.o)
+ .debug_abbrev  0x00000000000011c0       0x5a ../Bai7_bsp/\libhal_bsp.a(alt_errno.o)
+ .debug_abbrev  0x000000000000121a       0x12 ../Bai7_bsp/\libhal_bsp.a(alt_exception_entry.o)
+ .debug_abbrev  0x000000000000122c       0x42 ../Bai7_bsp/\libhal_bsp.a(alt_icache_flush_all.o)
+ .debug_abbrev  0x000000000000126e       0xdc ../Bai7_bsp/\libhal_bsp.a(alt_instruction_exception_entry.o)
+ .debug_abbrev  0x000000000000134a      0x114 ../Bai7_bsp/\libhal_bsp.a(alt_io_redirect.o)
+ .debug_abbrev  0x000000000000145e      0x148 ../Bai7_bsp/\libhal_bsp.a(alt_open.o)
+ .debug_abbrev  0x00000000000015a6       0xde ../Bai7_bsp/\libhal_bsp.a(alt_release_fd.o)
+ .debug_abbrev  0x0000000000001684      0x15a ../Bai7_bsp/\libhal_bsp.a(alt_tick.o)
+ .debug_abbrev  0x00000000000017de       0x42 ../Bai7_bsp/\libhal_bsp.a(altera_nios2_gen2_irq.o)
+ .debug_abbrev  0x0000000000001820       0xf0 ../Bai7_bsp/\libhal_bsp.a(alt_find_dev.o)
+ .debug_abbrev  0x0000000000001910       0xf0 ../Bai7_bsp/\libhal_bsp.a(alt_find_file.o)
+ .debug_abbrev  0x0000000000001a00      0x10d ../Bai7_bsp/\libhal_bsp.a(alt_get_fd.o)
+ .debug_abbrev  0x0000000000001b0d       0xaa d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-atexit.o)
+ .debug_abbrev  0x0000000000001bb7       0x8b d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-exit.o)
+ .debug_abbrev  0x0000000000001c42       0x37 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-int_errno.o)
+ .debug_abbrev  0x0000000000001c79       0x7f d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-memcmp.o)
+ .debug_abbrev  0x0000000000001cf8       0x7f d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-strlen.o)
+ .debug_abbrev  0x0000000000001d77      0x1e6 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-__atexit.o)
+ .debug_abbrev  0x0000000000001f5d      0x1f6 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-__call_atexit.o)
+ .debug_abbrev  0x0000000000002153      0x14a d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-impure.o)
+ .debug_abbrev  0x000000000000229d       0x6f d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/mno-hw-mul\libgcc.a(lib2-mul.o)
+ .debug_abbrev  0x000000000000230c       0xa9 ../Bai7_bsp/\libhal_bsp.a(alt_exit.o)
+
+.debug_line     0x0000000000000000     0x2505
+ *(.debug_line)
+ .debug_line    0x0000000000000000       0x66 ../Bai7_bsp//obj/HAL/src/crt0.o
+ .debug_line    0x0000000000000066      0x12f obj/default/source.o
+ .debug_line    0x0000000000000195      0x105 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/mno-hw-mul\libgcc.a(lib2-divmod.o)
+ .debug_line    0x000000000000029a       0xeb ../Bai7_bsp/\libhal_bsp.a(alt_iic.o)
+ .debug_line    0x0000000000000385       0xdb ../Bai7_bsp/\libhal_bsp.a(alt_iic_isr_register.o)
+ .debug_line    0x0000000000000460       0x6b ../Bai7_bsp/\libhal_bsp.a(alt_irq_entry.o)
+ .debug_line    0x00000000000004cb       0xaa ../Bai7_bsp/\libhal_bsp.a(alt_irq_handler.o)
+ .debug_line    0x0000000000000575       0x50 ../Bai7_bsp/\libhal_bsp.a(alt_irq_vars.o)
+ .debug_line    0x00000000000005c5       0x8e ../Bai7_bsp/\libhal_bsp.a(alt_load.o)
+ .debug_line    0x0000000000000653       0xa4 ../Bai7_bsp/\libhal_bsp.a(alt_main.o)
+ .debug_line    0x00000000000006f7      0x141 ../Bai7_bsp/\libhal_bsp.a(alt_sys_init.o)
+ .debug_line    0x0000000000000838      0x112 ../Bai7_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_fd.o)
+ .debug_line    0x000000000000094a       0xfd ../Bai7_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_read.o)
+ .debug_line    0x0000000000000a47       0xf4 ../Bai7_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_write.o)
+ .debug_line    0x0000000000000b3b       0xfd ../Bai7_bsp/\libhal_bsp.a(altera_avalon_timer_sc.o)
+ .debug_line    0x0000000000000c38      0x161 ../Bai7_bsp/\libhal_bsp.a(alt_close.o)
+ .debug_line    0x0000000000000d99       0x51 ../Bai7_bsp/\libhal_bsp.a(alt_dcache_flush_all.o)
+ .debug_line    0x0000000000000dea       0xf4 ../Bai7_bsp/\libhal_bsp.a(alt_dev.o)
+ .debug_line    0x0000000000000ede       0xcf ../Bai7_bsp/\libhal_bsp.a(alt_dev_llist_insert.o)
+ .debug_line    0x0000000000000fad       0x59 ../Bai7_bsp/\libhal_bsp.a(alt_do_ctors.o)
+ .debug_line    0x0000000000001006       0x59 ../Bai7_bsp/\libhal_bsp.a(alt_do_dtors.o)
+ .debug_line    0x000000000000105f       0x51 ../Bai7_bsp/\libhal_bsp.a(alt_errno.o)
+ .debug_line    0x00000000000010b0       0xb3 ../Bai7_bsp/\libhal_bsp.a(alt_exception_entry.o)
+ .debug_line    0x0000000000001163       0x4f ../Bai7_bsp/\libhal_bsp.a(alt_icache_flush_all.o)
+ .debug_line    0x00000000000011b2       0xb9 ../Bai7_bsp/\libhal_bsp.a(alt_instruction_exception_entry.o)
+ .debug_line    0x000000000000126b      0x131 ../Bai7_bsp/\libhal_bsp.a(alt_io_redirect.o)
+ .debug_line    0x000000000000139c      0x12b ../Bai7_bsp/\libhal_bsp.a(alt_open.o)
+ .debug_line    0x00000000000014c7       0xb0 ../Bai7_bsp/\libhal_bsp.a(alt_release_fd.o)
+ .debug_line    0x0000000000001577       0xff ../Bai7_bsp/\libhal_bsp.a(alt_tick.o)
+ .debug_line    0x0000000000001676       0x51 ../Bai7_bsp/\libhal_bsp.a(altera_nios2_gen2_irq.o)
+ .debug_line    0x00000000000016c7       0xb5 ../Bai7_bsp/\libhal_bsp.a(alt_find_dev.o)
+ .debug_line    0x000000000000177c       0xd1 ../Bai7_bsp/\libhal_bsp.a(alt_find_file.o)
+ .debug_line    0x000000000000184d       0xd7 ../Bai7_bsp/\libhal_bsp.a(alt_get_fd.o)
+ .debug_line    0x0000000000001924       0xe7 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-atexit.o)
+ .debug_line    0x0000000000001a0b      0x159 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-exit.o)
+ .debug_line    0x0000000000001b64       0x5f d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-int_errno.o)
+ .debug_line    0x0000000000001bc3      0x160 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-memcmp.o)
+ .debug_line    0x0000000000001d23      0x15c d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-strlen.o)
+ .debug_line    0x0000000000001e7f      0x20d d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-__atexit.o)
+ .debug_line    0x000000000000208c      0x232 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-__call_atexit.o)
+ .debug_line    0x00000000000022be      0x156 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-impure.o)
+ .debug_line    0x0000000000002414       0x80 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/mno-hw-mul\libgcc.a(lib2-mul.o)
+ .debug_line    0x0000000000002494       0x71 ../Bai7_bsp/\libhal_bsp.a(alt_exit.o)
+
+.debug_frame    0x0000000000000000      0xb4c
+ *(.debug_frame)
+ .debug_frame   0x0000000000000000      0x1b0 obj/default/source.o
+ .debug_frame   0x00000000000001b0       0x50 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/mno-hw-mul\libgcc.a(lib2-divmod.o)
+ .debug_frame   0x0000000000000200       0xa4 ../Bai7_bsp/\libhal_bsp.a(alt_iic.o)
+ .debug_frame   0x00000000000002a4       0x38 ../Bai7_bsp/\libhal_bsp.a(alt_iic_isr_register.o)
+ .debug_frame   0x00000000000002dc       0x38 ../Bai7_bsp/\libhal_bsp.a(alt_irq_handler.o)
+ .debug_frame   0x0000000000000314       0x5c ../Bai7_bsp/\libhal_bsp.a(alt_load.o)
+ .debug_frame   0x0000000000000370       0x2c ../Bai7_bsp/\libhal_bsp.a(alt_main.o)
+ .debug_frame   0x000000000000039c       0x88 ../Bai7_bsp/\libhal_bsp.a(alt_sys_init.o)
+ .debug_frame   0x0000000000000424       0x60 ../Bai7_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_fd.o)
+ .debug_frame   0x0000000000000484       0x34 ../Bai7_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_read.o)
+ .debug_frame   0x00000000000004b8       0x34 ../Bai7_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_write.o)
+ .debug_frame   0x00000000000004ec       0x60 ../Bai7_bsp/\libhal_bsp.a(altera_avalon_timer_sc.o)
+ .debug_frame   0x000000000000054c       0x60 ../Bai7_bsp/\libhal_bsp.a(alt_close.o)
+ .debug_frame   0x00000000000005ac       0x34 ../Bai7_bsp/\libhal_bsp.a(alt_dcache_flush_all.o)
+ .debug_frame   0x00000000000005e0       0x34 ../Bai7_bsp/\libhal_bsp.a(alt_dev.o)
+ .debug_frame   0x0000000000000614       0x60 ../Bai7_bsp/\libhal_bsp.a(alt_dev_llist_insert.o)
+ .debug_frame   0x0000000000000674       0x38 ../Bai7_bsp/\libhal_bsp.a(alt_do_ctors.o)
+ .debug_frame   0x00000000000006ac       0x38 ../Bai7_bsp/\libhal_bsp.a(alt_do_dtors.o)
+ .debug_frame   0x00000000000006e4       0x34 ../Bai7_bsp/\libhal_bsp.a(alt_icache_flush_all.o)
+ .debug_frame   0x0000000000000718       0x5c ../Bai7_bsp/\libhal_bsp.a(alt_instruction_exception_entry.o)
+ .debug_frame   0x0000000000000774       0x64 ../Bai7_bsp/\libhal_bsp.a(alt_io_redirect.o)
+ .debug_frame   0x00000000000007d8       0x8c ../Bai7_bsp/\libhal_bsp.a(alt_open.o)
+ .debug_frame   0x0000000000000864       0x3c ../Bai7_bsp/\libhal_bsp.a(alt_release_fd.o)
+ .debug_frame   0x00000000000008a0       0x5c ../Bai7_bsp/\libhal_bsp.a(alt_tick.o)
+ .debug_frame   0x00000000000008fc       0x34 ../Bai7_bsp/\libhal_bsp.a(altera_nios2_gen2_irq.o)
+ .debug_frame   0x0000000000000930       0x38 ../Bai7_bsp/\libhal_bsp.a(alt_find_dev.o)
+ .debug_frame   0x0000000000000968       0x38 ../Bai7_bsp/\libhal_bsp.a(alt_find_file.o)
+ .debug_frame   0x00000000000009a0       0x3c ../Bai7_bsp/\libhal_bsp.a(alt_get_fd.o)
+ .debug_frame   0x00000000000009dc       0x20 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-atexit.o)
+ .debug_frame   0x00000000000009fc       0x28 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-exit.o)
+ .debug_frame   0x0000000000000a24       0x20 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-memcmp.o)
+ .debug_frame   0x0000000000000a44       0x20 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-strlen.o)
+ .debug_frame   0x0000000000000a64       0x48 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-__atexit.o)
+ .debug_frame   0x0000000000000aac       0x54 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-__call_atexit.o)
+ .debug_frame   0x0000000000000b00       0x20 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/mno-hw-mul\libgcc.a(lib2-mul.o)
+ .debug_frame   0x0000000000000b20       0x2c ../Bai7_bsp/\libhal_bsp.a(alt_exit.o)
+
+.debug_str      0x0000000000000000     0x1a6a
+ *(.debug_str)
+ .debug_str     0x0000000000000000      0x1ba obj/default/source.o
+                                        0x20d (size before relaxing)
+ .debug_str     0x00000000000001ba      0x187 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/mno-hw-mul\libgcc.a(lib2-divmod.o)
+                                        0x1d2 (size before relaxing)
+ .debug_str     0x0000000000000341      0x14c ../Bai7_bsp/\libhal_bsp.a(alt_iic.o)
+                                        0x24d (size before relaxing)
+ .debug_str     0x000000000000048d       0x4c ../Bai7_bsp/\libhal_bsp.a(alt_iic_isr_register.o)
+                                        0x1f7 (size before relaxing)
+ .debug_str     0x00000000000004d9       0x3a ../Bai7_bsp/\libhal_bsp.a(alt_irq_handler.o)
+                                        0x1a6 (size before relaxing)
+ .debug_str     0x0000000000000513       0x17 ../Bai7_bsp/\libhal_bsp.a(alt_irq_vars.o)
+                                        0x149 (size before relaxing)
+ .debug_str     0x000000000000052a       0xe9 ../Bai7_bsp/\libhal_bsp.a(alt_load.o)
+                                        0x221 (size before relaxing)
+ .debug_str     0x0000000000000613       0x70 ../Bai7_bsp/\libhal_bsp.a(alt_main.o)
+                                        0x1ac (size before relaxing)
+ .debug_str     0x0000000000000683      0x18a ../Bai7_bsp/\libhal_bsp.a(alt_sys_init.o)
+                                        0x31b (size before relaxing)
+ .debug_str     0x000000000000080d       0x71 ../Bai7_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_fd.o)
+                                        0x2e4 (size before relaxing)
+ .debug_str     0x000000000000087e       0x48 ../Bai7_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_read.o)
+                                        0x22e (size before relaxing)
+ .debug_str     0x00000000000008c6       0x4a ../Bai7_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_write.o)
+                                        0x224 (size before relaxing)
+ .debug_str     0x0000000000000910       0x7f ../Bai7_bsp/\libhal_bsp.a(altera_avalon_timer_sc.o)
+                                        0x25a (size before relaxing)
+ .debug_str     0x000000000000098f       0x44 ../Bai7_bsp/\libhal_bsp.a(alt_close.o)
+                                        0x21a (size before relaxing)
+ .debug_str     0x00000000000009d3       0x34 ../Bai7_bsp/\libhal_bsp.a(alt_dcache_flush_all.o)
+                                        0x164 (size before relaxing)
+ .debug_str     0x0000000000000a07      0x120 ../Bai7_bsp/\libhal_bsp.a(alt_dev.o)
+                                        0x314 (size before relaxing)
+ .debug_str     0x0000000000000b27       0x45 ../Bai7_bsp/\libhal_bsp.a(alt_dev_llist_insert.o)
+                                        0x1db (size before relaxing)
+ .debug_str     0x0000000000000b6c       0x48 ../Bai7_bsp/\libhal_bsp.a(alt_do_ctors.o)
+                                         0xdf (size before relaxing)
+ .debug_str     0x0000000000000bb4       0x4c ../Bai7_bsp/\libhal_bsp.a(alt_do_dtors.o)
+                                         0xde (size before relaxing)
+ .debug_str     0x0000000000000c00       0x14 ../Bai7_bsp/\libhal_bsp.a(alt_errno.o)
+                                        0x154 (size before relaxing)
+ .debug_str     0x0000000000000c14       0x34 ../Bai7_bsp/\libhal_bsp.a(alt_icache_flush_all.o)
+                                        0x164 (size before relaxing)
+ .debug_str     0x0000000000000c48      0x48b ../Bai7_bsp/\libhal_bsp.a(alt_instruction_exception_entry.o)
+                                        0x5af (size before relaxing)
+ .debug_str     0x00000000000010d3       0x56 ../Bai7_bsp/\libhal_bsp.a(alt_io_redirect.o)
+                                        0x325 (size before relaxing)
+ .debug_str     0x0000000000001129       0x2f ../Bai7_bsp/\libhal_bsp.a(alt_open.o)
+                                        0x25a (size before relaxing)
+ .debug_str     0x0000000000001158       0x28 ../Bai7_bsp/\libhal_bsp.a(alt_release_fd.o)
+                                        0x1e2 (size before relaxing)
+ .debug_str     0x0000000000001180       0x78 ../Bai7_bsp/\libhal_bsp.a(alt_tick.o)
+                                        0x261 (size before relaxing)
+ .debug_str     0x00000000000011f8       0x3b ../Bai7_bsp/\libhal_bsp.a(altera_nios2_gen2_irq.o)
+                                        0x16b (size before relaxing)
+ .debug_str     0x0000000000001233       0x24 ../Bai7_bsp/\libhal_bsp.a(alt_find_dev.o)
+                                        0x1fb (size before relaxing)
+ .debug_str     0x0000000000001257       0x26 ../Bai7_bsp/\libhal_bsp.a(alt_find_file.o)
+                                        0x209 (size before relaxing)
+ .debug_str     0x000000000000127d       0x30 ../Bai7_bsp/\libhal_bsp.a(alt_get_fd.o)
+                                        0x22b (size before relaxing)
+ .debug_str     0x00000000000012ad      0x177 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-atexit.o)
+                                        0x21c (size before relaxing)
+ .debug_str     0x0000000000001424       0x4c d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-exit.o)
+                                        0x1f0 (size before relaxing)
+ .debug_str     0x0000000000001470       0xd3 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-int_errno.o)
+                                        0x1d8 (size before relaxing)
+ .debug_str     0x0000000000001543       0xe0 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-memcmp.o)
+                                        0x1df (size before relaxing)
+ .debug_str     0x0000000000001623       0x44 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-strlen.o)
+                                        0x1e5 (size before relaxing)
+ .debug_str     0x0000000000001667      0x2ec d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-__atexit.o)
+                                        0x4ff (size before relaxing)
+ .debug_str     0x0000000000001953       0x65 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-__call_atexit.o)
+                                        0x4eb (size before relaxing)
+ .debug_str     0x00000000000019b8       0x48 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-impure.o)
+                                        0x4be (size before relaxing)
+ .debug_str     0x0000000000001a00       0x40 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/mno-hw-mul\libgcc.a(lib2-mul.o)
+                                        0x193 (size before relaxing)
+ .debug_str     0x0000000000001a40       0x2a ../Bai7_bsp/\libhal_bsp.a(alt_exit.o)
+                                        0x160 (size before relaxing)
+
+.debug_loc      0x0000000000000000      0x974
+ *(.debug_loc)
+ .debug_loc     0x0000000000000000      0x4ce d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/mno-hw-mul\libgcc.a(lib2-divmod.o)
+ .debug_loc     0x00000000000004ce       0x2c d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-atexit.o)
+ .debug_loc     0x00000000000004fa       0x1e d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-exit.o)
+ .debug_loc     0x0000000000000518       0x94 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-memcmp.o)
+ .debug_loc     0x00000000000005ac       0x1e d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-strlen.o)
+ .debug_loc     0x00000000000005ca      0x1c0 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-__atexit.o)
+ .debug_loc     0x000000000000078a      0x157 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-__call_atexit.o)
+ .debug_loc     0x00000000000008e1       0x93 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/mno-hw-mul\libgcc.a(lib2-mul.o)
+
+.debug_macinfo
+ *(.debug_macinfo)
+
+.debug_weaknames
+ *(.debug_weaknames)
+
+.debug_funcnames
+ *(.debug_funcnames)
+
+.debug_typenames
+ *(.debug_typenames)
+
+.debug_varnames
+ *(.debug_varnames)
+
+.debug_alt_sim_info
+                0x0000000000000000       0x10
+ *(.debug_alt_sim_info)
+ .debug_alt_sim_info
+                0x0000000000000000       0x10 ../Bai7_bsp//obj/HAL/src/crt0.o
+                0x0000000000010000                __alt_data_end = 0x10000
+                0x0000000000010000                PROVIDE (__alt_stack_pointer, __alt_data_end)
+                [!provide]                        PROVIDE (__alt_stack_limit, __alt_stack_base)
+                [!provide]                        PROVIDE (__alt_heap_start, end)
+                [!provide]                        PROVIDE (__alt_heap_limit, 0x10000)
+OUTPUT(Bai7.elf elf32-littlenios2)
+
+.debug_ranges   0x0000000000000000      0x190
+ .debug_ranges  0x0000000000000000       0x20 ../Bai7_bsp//obj/HAL/src/crt0.o
+ .debug_ranges  0x0000000000000020       0x60 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/mno-hw-mul\libgcc.a(lib2-divmod.o)
+ .debug_ranges  0x0000000000000080       0x28 ../Bai7_bsp/\libhal_bsp.a(alt_irq_entry.o)
+ .debug_ranges  0x00000000000000a8       0x10 ../Bai7_bsp/\libhal_bsp.a(alt_irq_handler.o)
+ .debug_ranges  0x00000000000000b8       0x18 ../Bai7_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_read.o)
+ .debug_ranges  0x00000000000000d0       0x30 ../Bai7_bsp/\libhal_bsp.a(alt_exception_entry.o)
+ .debug_ranges  0x0000000000000100       0x18 ../Bai7_bsp/\libhal_bsp.a(alt_instruction_exception_entry.o)
+ .debug_ranges  0x0000000000000118       0x10 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-atexit.o)
+ .debug_ranges  0x0000000000000128       0x10 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-exit.o)
+ .debug_ranges  0x0000000000000138       0x10 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-memcmp.o)
+ .debug_ranges  0x0000000000000148       0x10 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-strlen.o)
+ .debug_ranges  0x0000000000000158       0x10 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-__atexit.o)
+ .debug_ranges  0x0000000000000168       0x28 d:/quartusdownload/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-__call_atexit.o)

@@ -1,0 +1,97 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dD:/TAI_LIEU_MON_HOC/KY1_NAM4/THIET_KE_SOC/SoC_Lab/Bai7/modelsim_Simulator
+vHex_Display
+Z1 !s110 1796308955
+!i10b 1
+!s100 XAA1i@?MRICPFiKHK6<aS2
+I1?9C0eYdLHZ;2fL_@^RMU0
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1796307055
+8hex_display.v
+Fhex_display.v
+L0 16
+Z3 OV;L;10.5b;63
+r1
+!s85 0
+31
+Z4 !s108 1796308955.000000
+!s107 hex_display.v|
+!s90 -reportprogress|300|-work|work|-timescale|1ns/1ps|hex_display.v|
+!i113 1
+Z5 o-work work -timescale 1ns/1ps
+Z6 tCvgOpt 0
+n@hex_@display
+vSwitches
+R1
+!i10b 1
+!s100 J^__U2P2`V4Zaz571i9C31
+IfLoYCb5n5BIIe70kHe<8j1
+R2
+R0
+w1796307054
+8switches.v
+Fswitches.v
+L0 12
+R3
+r1
+!s85 0
+31
+R4
+!s107 switches.v|
+!s90 -reportprogress|300|-work|work|-timescale|1ns/1ps|switches.v|
+!i113 1
+R5
+R6
+n@switches
+vsystem_timer_0
+R1
+!i10b 1
+!s100 3ToCQVPN;AOJEH8V]KeWY1
+I9c7iDigo1E_nKoWjHY]^G0
+R2
+R0
+w1796307405
+8system_timer_0.v
+Fsystem_timer_0.v
+L0 21
+R3
+r1
+!s85 0
+31
+R4
+!s107 system_timer_0.v|
+!s90 -reportprogress|300|-work|work|system_timer_0.v|
+!i113 1
+Z7 o-work work
+R6
+vtb_Bai7
+R1
+!i10b 1
+!s100 z4HU7U=H<l1Al4hROV:NO3
+Ij`Hm7hoMY3EZKoz^?1D=J1
+R2
+R0
+w1796308231
+8tb_Bai7.v
+Ftb_Bai7.v
+L0 17
+R3
+r1
+!s85 0
+31
+R4
+!s107 tb_Bai7.v|
+!s90 -reportprogress|300|-work|work|tb_Bai7.v|
+!i113 1
+R7
+R6
+ntb_@bai7

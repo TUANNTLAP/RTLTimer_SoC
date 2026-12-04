@@ -1,0 +1,4245 @@
+
+Bai7.elf:     file format elf32-littlenios2
+Bai7.elf
+architecture: nios2:r1, flags 0x00000112:
+EXEC_P, HAS_SYMS, D_PAGED
+start address 0x00008230
+
+Program Header:
+    LOAD off    0x00001000 vaddr 0x00008000 paddr 0x00008000 align 2**12
+         filesz 0x00000020 memsz 0x00000020 flags r-x
+    LOAD off    0x00001020 vaddr 0x00008020 paddr 0x00008020 align 2**12
+         filesz 0x000023ec memsz 0x000023ec flags r-x
+    LOAD off    0x0000340c vaddr 0x0000a40c paddr 0x0000a6ec align 2**12
+         filesz 0x000002e0 memsz 0x000002e0 flags rw-
+    LOAD off    0x000039cc vaddr 0x0000a9cc paddr 0x0000a9cc align 2**12
+         filesz 0x00000000 memsz 0x00000138 flags rw-
+
+Sections:
+Idx Name          Size      VMA       LMA       File off  Algn
+  0 .entry        00000020  00008000  00008000  00001000  2**5
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+  1 .exceptions   00000210  00008020  00008020  00001020  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+  2 .text         00002170  00008230  00008230  00001230  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+  3 .rodata       0000006c  0000a3a0  0000a3a0  000033a0  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  4 .rwdata       000002e0  0000a40c  0000a6ec  0000340c  2**2
+                  CONTENTS, ALLOC, LOAD, DATA, SMALL_DATA
+  5 .bss          00000138  0000a9cc  0000a9cc  000039cc  2**2
+                  ALLOC, SMALL_DATA
+  6 .onchip_memory2_0 00000000  0000ab04  0000ab04  000036ec  2**0
+                  CONTENTS
+  7 .comment      00000023  00000000  00000000  000036ec  2**0
+                  CONTENTS, READONLY
+  8 .debug_aranges 00000578  00000000  00000000  00003710  2**3
+                  CONTENTS, READONLY, DEBUGGING
+  9 .debug_info   00005c0b  00000000  00000000  00003c88  2**0
+                  CONTENTS, READONLY, DEBUGGING
+ 10 .debug_abbrev 000023b5  00000000  00000000  00009893  2**0
+                  CONTENTS, READONLY, DEBUGGING
+ 11 .debug_line   00002505  00000000  00000000  0000bc48  2**0
+                  CONTENTS, READONLY, DEBUGGING
+ 12 .debug_frame  00000b4c  00000000  00000000  0000e150  2**2
+                  CONTENTS, READONLY, DEBUGGING
+ 13 .debug_str    00001a6a  00000000  00000000  0000ec9c  2**0
+                  CONTENTS, READONLY, DEBUGGING
+ 14 .debug_loc    00000974  00000000  00000000  00010706  2**0
+                  CONTENTS, READONLY, DEBUGGING
+ 15 .debug_alt_sim_info 00000010  00000000  00000000  0001107c  2**2
+                  CONTENTS, READONLY, DEBUGGING
+ 16 .debug_ranges 00000190  00000000  00000000  00011090  2**3
+                  CONTENTS, READONLY, DEBUGGING
+ 17 .thread_model 00000003  00000000  00000000  00012c96  2**0
+                  CONTENTS, READONLY
+ 18 .cpu          0000000c  00000000  00000000  00012c99  2**0
+                  CONTENTS, READONLY
+ 19 .qsys         00000001  00000000  00000000  00012ca5  2**0
+                  CONTENTS, READONLY
+ 20 .simulation_enabled 00000001  00000000  00000000  00012ca6  2**0
+                  CONTENTS, READONLY
+ 21 .stderr_dev   0000000b  00000000  00000000  00012ca7  2**0
+                  CONTENTS, READONLY
+ 22 .stdin_dev    0000000b  00000000  00000000  00012cb2  2**0
+                  CONTENTS, READONLY
+ 23 .stdout_dev   0000000b  00000000  00000000  00012cbd  2**0
+                  CONTENTS, READONLY
+ 24 .sopc_system_name 00000006  00000000  00000000  00012cc8  2**0
+                  CONTENTS, READONLY
+ 25 .quartus_project_dir 00000036  00000000  00000000  00012cce  2**0
+                  CONTENTS, READONLY
+ 26 .jdi          0000505f  00000000  00000000  00012d04  2**0
+                  CONTENTS, READONLY
+ 27 .sopcinfo     0003cdad  00000000  00000000  00017d63  2**0
+                  CONTENTS, READONLY
+SYMBOL TABLE:
+00008000 l    d  .entry	00000000 .entry
+00008020 l    d  .exceptions	00000000 .exceptions
+00008230 l    d  .text	00000000 .text
+0000a3a0 l    d  .rodata	00000000 .rodata
+0000a40c l    d  .rwdata	00000000 .rwdata
+0000a9cc l    d  .bss	00000000 .bss
+0000ab04 l    d  .onchip_memory2_0	00000000 .onchip_memory2_0
+00000000 l    d  .comment	00000000 .comment
+00000000 l    d  .debug_aranges	00000000 .debug_aranges
+00000000 l    d  .debug_info	00000000 .debug_info
+00000000 l    d  .debug_abbrev	00000000 .debug_abbrev
+00000000 l    d  .debug_line	00000000 .debug_line
+00000000 l    d  .debug_frame	00000000 .debug_frame
+00000000 l    d  .debug_str	00000000 .debug_str
+00000000 l    d  .debug_loc	00000000 .debug_loc
+00000000 l    d  .debug_alt_sim_info	00000000 .debug_alt_sim_info
+00000000 l    d  .debug_ranges	00000000 .debug_ranges
+00000000 l    df *ABS*	00000000 ../Bai7_bsp//obj/HAL/src/crt0.o
+00008268 l       .text	00000000 alt_after_alt_main
+00000000 l    df *ABS*	00000000 alt_irq_handler.c
+00000000 l    df *ABS*	00000000 alt_instruction_exception_entry.c
+00000000 l    df *ABS*	00000000 source.c
+0000a9cc l     O .bss	00000004 g_tick_count
+0000a9f8 l     O .bss	0000000c g_time
+0000a9d0 l     O .bss	00000004 g_ticks_done
+0000a9d4 l     O .bss	00000004 g_setting
+0000826c l     F .text	00000040 timer_stop
+000082ac l     F .text	0000005c timer_start
+00008308 l     F .text	0000004c timer_isr
+00008354 l     F .text	000000bc clock_tick
+00008410 l     F .text	00000034 clamp
+00008444 l     F .text	000000e8 hex_show
+0000852c l     F .text	00000094 console_puts
+000085c0 l     F .text	00000078 put2
+00008638 l     F .text	00000194 console_show
+0000a3a0 l     O .rodata	00000009 tag.1881
+000087cc l     F .text	000001bc clock_poll
+0000a3ac l     O .rodata	00000029 banner.1901
+00000000 l    df *ABS*	00000000 lib2-divmod.c
+00000000 l    df *ABS*	00000000 alt_iic.c
+00000000 l    df *ABS*	00000000 alt_iic_isr_register.c
+00000000 l    df *ABS*	00000000 alt_irq_vars.c
+00000000 l    df *ABS*	00000000 alt_load.c
+00008e40 l     F .text	00000068 alt_load_section
+00000000 l    df *ABS*	00000000 alt_main.c
+00000000 l    df *ABS*	00000000 alt_sys_init.c
+00008fa8 l     F .text	00000034 alt_dev_reg
+0000a40c l     O .rwdata	0000002c jtag_uart_0
+00000000 l    df *ABS*	00000000 altera_avalon_jtag_uart_fd.c
+00000000 l    df *ABS*	00000000 altera_avalon_jtag_uart_read.c
+00000000 l    df *ABS*	00000000 altera_avalon_jtag_uart_write.c
+00000000 l    df *ABS*	00000000 altera_avalon_timer_sc.c
+000092a0 l     F .text	00000078 alt_avalon_timer_sc_irq
+00000000 l    df *ABS*	00000000 alt_close.c
+00009394 l     F .text	0000003c alt_get_errno
+00000000 l    df *ABS*	00000000 alt_dcache_flush_all.c
+00000000 l    df *ABS*	00000000 alt_dev.c
+000094c8 l     F .text	0000002c alt_dev_null_write
+00000000 l    df *ABS*	00000000 alt_dev_llist_insert.c
+000094f4 l     F .text	0000003c alt_get_errno
+00000000 l    df *ABS*	00000000 alt_do_ctors.c
+00000000 l    df *ABS*	00000000 alt_do_dtors.c
+00000000 l    df *ABS*	00000000 alt_errno.c
+00000000 l    df *ABS*	00000000 alt_icache_flush_all.c
+00000000 l    df *ABS*	00000000 alt_io_redirect.c
+00009750 l     F .text	000000e4 alt_open_fd
+00000000 l    df *ABS*	00000000 alt_open.c
+000098b0 l     F .text	0000003c alt_get_errno
+000098ec l     F .text	000000ec alt_file_locked
+00000000 l    df *ABS*	00000000 alt_release_fd.c
+00000000 l    df *ABS*	00000000 alt_tick.c
+00000000 l    df *ABS*	00000000 altera_nios2_gen2_irq.c
+00000000 l    df *ABS*	00000000 alt_find_dev.c
+00000000 l    df *ABS*	00000000 alt_find_file.c
+00000000 l    df *ABS*	00000000 alt_get_fd.c
+00000000 l    df *ABS*	00000000 atexit.c
+00000000 l    df *ABS*	00000000 exit.c
+00000000 l    df *ABS*	00000000 int_errno.c
+00000000 l    df *ABS*	00000000 memcmp.c
+00000000 l    df *ABS*	00000000 strlen.c
+00000000 l    df *ABS*	00000000 __atexit.c
+00000000 l    df *ABS*	00000000 __call_atexit.c
+00000000 l    df *ABS*	00000000 impure.c
+0000a5e0 l     O .rwdata	000000e0 impure_data
+00000000 l    df *ABS*	00000000 lib2-mul.c
+00000000 l    df *ABS*	00000000 alt_exit.c
+0000a9e8 g     O .bss	00000004 alt_instruction_exception_handler
+00008f2c g     F .text	0000007c alt_main
+0000aa04 g     O .bss	00000100 alt_irq
+0000a6ec g       *ABS*	00000000 __flash_rwdata_start
+00009d5c g     F .text	00000024 altera_nios2_gen2_irq_init
+00008000 g     F .entry	0000000c __reset
+00008020 g       *ABS*	00000000 __flash_exceptions_start
+0000a9f4 g     O .bss	00000004 errno
+0000a9e0 g     O .bss	00000004 alt_argv
+000126c0 g       *ABS*	00000000 _gp
+0000a460 g     O .rwdata	00000180 alt_fd_list
+00009d80 g     F .text	00000090 alt_find_dev
+00009834 g     F .text	0000007c alt_io_redirect
+0000a3a0 g       *ABS*	00000000 __DTOR_END__
+000096b4 g     F .text	0000009c alt_exception_cause_generated_bad_addr
+00009120 g     F .text	000000ec altera_avalon_jtag_uart_read
+00008000 g       *ABS*	00000000 __alt_mem_onchip_memory2_0
+00008ae4 g     F .text	00000064 .hidden __udivsi3
+0000a6d4 g     O .rwdata	00000004 alt_max_fd
+0000a6e4 g     O .rwdata	00000004 _global_impure_ptr
+0000ab04 g       *ABS*	00000000 __bss_end
+00008d50 g     F .text	000000f0 alt_iic_isr_register
+00009c54 g     F .text	00000108 alt_tick
+00008d04 g     F .text	0000004c alt_ic_irq_enabled
+00009bb8 g     F .text	0000009c alt_alarm_stop
+0000a9d8 g     O .bss	00000004 alt_irq_active
+000080fc g     F .exceptions	000000d4 alt_irq_handler
+0000a438 g     O .rwdata	00000028 alt_dev_null
+000094a8 g     F .text	00000020 alt_dcache_flush_all
+0000a6ec g       *ABS*	00000000 __ram_rwdata_end
+0000a6cc g     O .rwdata	00000008 alt_dev_list
+0000a40c g       *ABS*	00000000 __ram_rodata_end
+00008b48 g     F .text	00000058 .hidden __umodsi3
+0000ab04 g       *ABS*	00000000 end
+000081d0 g     F .exceptions	00000060 alt_instruction_exception_entry
+0000a3a0 g       *ABS*	00000000 __CTOR_LIST__
+00010000 g       *ABS*	00000000 __alt_stack_pointer
+00009318 g     F .text	0000007c alt_avalon_timer_sc_init
+0000920c g     F .text	00000094 altera_avalon_jtag_uart_write
+0000a1b4 g     F .text	00000190 __call_exitprocs
+00008230 g     F .text	0000003c _start
+0000a9ec g     O .bss	00000004 _alt_tick_rate
+0000a9f0 g     O .bss	00000004 _alt_nticks
+00009014 g     F .text	0000004c alt_sys_init
+0000a05c g     F .text	00000158 __register_exitproc
+0000a344 g     F .text	00000028 .hidden __mulsi3
+0000a40c g       *ABS*	00000000 __ram_rwdata_start
+0000a3a0 g       *ABS*	00000000 __ram_rodata_start
+00009060 g     F .text	00000060 altera_avalon_jtag_uart_read_fd
+00009f18 g     F .text	000000c4 alt_get_fd
+0000a010 g     F .text	00000030 memcmp
+0000ab04 g       *ABS*	00000000 __alt_stack_base
+00009e10 g     F .text	00000108 alt_find_file
+00009530 g     F .text	000000a4 alt_dev_llist_insert
+0000a9cc g       *ABS*	00000000 __bss_start
+00008988 g     F .text	00000064 main
+0000a9e4 g     O .bss	00000004 alt_envp
+000090c0 g     F .text	00000060 altera_avalon_jtag_uart_write_fd
+0000a6d8 g     O .rwdata	00000004 alt_errno
+000089ec g     F .text	00000084 .hidden __divsi3
+0000a3a0 g       *ABS*	00000000 __CTOR_END__
+0000a3a0 g       *ABS*	00000000 __flash_rodata_start
+0000a3a0 g       *ABS*	00000000 __DTOR_LIST__
+00008fdc g     F .text	00000038 alt_irq_init
+00009b34 g     F .text	00000084 alt_release_fd
+00009fdc g     F .text	00000014 atexit
+0000a6e8 g     O .rwdata	00000004 _impure_ptr
+0000a9dc g     O .bss	00000004 alt_argc
+00009634 g     F .text	00000060 _do_dtors
+00008020 g       .exceptions	00000000 alt_irq_entry
+0000a6c4 g     O .rwdata	00000008 alt_fs_list
+00008020 g       *ABS*	00000000 __ram_exceptions_start
+00008ba0 g     F .text	00000050 alt_ic_isr_register
+0000a6ec g       *ABS*	00000000 _edata
+0000ab04 g       *ABS*	00000000 _end
+00008230 g       *ABS*	00000000 __ram_exceptions_end
+00008c78 g     F .text	0000008c alt_ic_irq_disable
+00009ff0 g     F .text	00000020 exit
+00008a70 g     F .text	00000074 .hidden __modsi3
+00010000 g       *ABS*	00000000 __alt_data_end
+00008020 g     F .exceptions	00000000 alt_exception
+0000a36c g     F .text	00000034 _exit
+0000a040 g     F .text	0000001c strlen
+000099d8 g     F .text	0000015c open
+00009694 g     F .text	00000020 alt_icache_flush_all
+0000a6c0 g     O .rwdata	00000004 alt_priority_mask
+00008bf0 g     F .text	00000088 alt_ic_irq_enable
+0000a6dc g     O .rwdata	00000008 alt_alarm_list
+000095d4 g     F .text	00000060 _do_ctors
+000093d0 g     F .text	000000d8 close
+00008ea8 g     F .text	00000084 alt_load
+
+
+
+Disassembly of section .entry:
+
+00008000 <__reset>:
+ * Jump to the _start entry point in the .text section if reset code
+ * is allowed or if optimizing for RTL simulation.
+ */
+#if defined(ALT_ALLOW_CODE_AT_RESET) || defined(ALT_SIM_OPTIMIZE)
+    /* Jump to the _start entry point in the .text section. */
+    movhi r1, %hi(_start)
+    8000:	00400034 	movhi	at,0
+    ori r1, r1, %lo(_start)
+    8004:	08608c14 	ori	at,at,33328
+    jmp r1
+    8008:	0800683a 	jmp	at
+	...
+
+Disassembly of section .exceptions:
+
+00008020 <alt_exception>:
+
+#else /* ALT_EXCEPTION_STACK disabled */
+        /* 
+         * Reserve space on normal stack for registers about to be pushed.
+         */
+        addi  sp, sp, -76
+    8020:	deffed04 	addi	sp,sp,-76
+         * documentation for details).
+         *
+         * Leave a gap in the stack frame at 4(sp) for the muldiv handler to
+         * store zero into.
+         */
+        stw   ra,  0(sp)
+    8024:	dfc00015 	stw	ra,0(sp)
+        stw   r1,   8(sp)
+    8028:	d8400215 	stw	at,8(sp)
+        stw   r2,  12(sp)
+    802c:	d8800315 	stw	r2,12(sp)
+        stw   r3,  16(sp)
+    8030:	d8c00415 	stw	r3,16(sp)
+        stw   r4,  20(sp)
+    8034:	d9000515 	stw	r4,20(sp)
+        stw   r5,  24(sp)
+    8038:	d9400615 	stw	r5,24(sp)
+        stw   r6,  28(sp)
+    803c:	d9800715 	stw	r6,28(sp)
+        stw   r7,  32(sp)
+    8040:	d9c00815 	stw	r7,32(sp)
+        rdctl r5, estatus   /* Read early to avoid usage stall */
+    8044:	000b307a 	rdctl	r5,estatus
+        stw   r8,  36(sp)
+    8048:	da000915 	stw	r8,36(sp)
+        stw   r9,  40(sp)
+    804c:	da400a15 	stw	r9,40(sp)
+        stw   r10, 44(sp)
+    8050:	da800b15 	stw	r10,44(sp)
+        stw   r11, 48(sp)
+    8054:	dac00c15 	stw	r11,48(sp)
+        stw   r12, 52(sp)
+    8058:	db000d15 	stw	r12,52(sp)
+        stw   r13, 56(sp)
+    805c:	db400e15 	stw	r13,56(sp)
+        stw   r14, 60(sp)
+    8060:	db800f15 	stw	r14,60(sp)
+        stw   r15, 64(sp)
+    8064:	dbc01015 	stw	r15,64(sp)
+        /*
+         * ea-4 contains the address of the instruction being executed
+         * when the exception occured. For interrupt exceptions, we will
+         * will be re-issue the isntruction. Store it in 72(sp)
+         */
+        stw   r5,  68(sp)  /* estatus */
+    8068:	d9401115 	stw	r5,68(sp)
+        addi  r15, ea, -4  /* instruction that caused exception */
+    806c:	ebffff04 	addi	r15,ea,-4
+        stw   r15,  72(sp)
+    8070:	dbc01215 	stw	r15,72(sp)
+#else
+        /*
+         * Test to see if the exception was a software exception or caused 
+         * by an external interrupt, and vector accordingly.
+         */
+        rdctl r4, ipending
+    8074:	0009313a 	rdctl	r4,ipending
+        andi  r2, r5, 1
+    8078:	2880004c 	andi	r2,r5,1
+        beq   r2, zero, .Lnot_irq
+    807c:	10000326 	beq	r2,zero,808c <alt_exception+0x6c>
+        beq   r4, zero, .Lnot_irq
+    8080:	20000226 	beq	r4,zero,808c <alt_exception+0x6c>
+        /*
+         * Now that all necessary registers have been preserved, call 
+         * alt_irq_handler() to process the interrupts.
+         */
+
+        call alt_irq_handler
+    8084:	00080fc0 	call	80fc <alt_irq_handler>
+
+        .section .exceptions.irqreturn, "xa"
+
+        br    .Lexception_exit
+    8088:	00000706 	br	80a8 <alt_exception+0x88>
+         * upon completion, so we write ea (address of instruction *after*
+         * the one where the exception occured) into 72(sp). The actual
+         * instruction that caused the exception is written in r2, which these
+         * handlers will utilize.
+         */
+        stw ea, 72(sp) /* EA is PC+4 so will skip over instruction causing exception */
+    808c:	df401215 	stw	ea,72(sp)
+.Lunknown_16bit:
+        addi.n r4, r4, 2 /* Need PC+2 to skip over instruction causing exception */
+        stw r4, 72(sp)
+
+#else /* CDX is not Enabled and all instructions are 32bits */
+        ldw r2, -4(ea) /* Instruction value that caused exception */
+    8090:	e8bfff17 	ldw	r2,-4(ea)
+         * debugger is present) or go into an infinite loop since the
+         * handling behavior is undefined; in that case we will not return here.
+         */
+
+        /* Load exception-causing address as first argument (r4) */
+        addi   r4, ea, -4
+    8094:	e93fff04 	addi	r4,ea,-4
+
+        /* Call the instruction-exception entry */
+        call   alt_instruction_exception_entry
+    8098:	00081d00 	call	81d0 <alt_instruction_exception_entry>
+         * instruction
+         *
+         * Return code was 0: Skip. The instruction after the exception is
+         * already stored in 72(sp).
+         */
+        bne   r2, r0, .Lexception_exit
+    809c:	1000021e 	bne	r2,zero,80a8 <alt_exception+0x88>
+
+        /*
+         * Otherwise, modify 72(sp) to re-issue the instruction that caused the
+         * exception.
+         */
+        addi  r15, ea, -4  /* instruction that caused exception */
+    80a0:	ebffff04 	addi	r15,ea,-4
+        stw   r15,  72(sp)
+    80a4:	dbc01215 	stw	r15,72(sp)
+        /* 
+         * Restore the saved registers, so that all general purpose registers 
+         * have been restored to their state at the time the interrupt occured.
+         */
+
+        ldw   r5,  68(sp)
+    80a8:	d9401117 	ldw	r5,68(sp)
+        ldw   ea,  72(sp)  /* This becomes the PC once eret is executed */
+    80ac:	df401217 	ldw	ea,72(sp)
+        ldw   ra,   0(sp)
+    80b0:	dfc00017 	ldw	ra,0(sp)
+
+        wrctl estatus, r5
+    80b4:	2801707a 	wrctl	estatus,r5
+
+        ldw   r1,   8(sp)
+    80b8:	d8400217 	ldw	at,8(sp)
+        ldw   r2,  12(sp)
+    80bc:	d8800317 	ldw	r2,12(sp)
+        ldw   r3,  16(sp)
+    80c0:	d8c00417 	ldw	r3,16(sp)
+        ldw   r4,  20(sp)
+    80c4:	d9000517 	ldw	r4,20(sp)
+        ldw   r5,  24(sp)
+    80c8:	d9400617 	ldw	r5,24(sp)
+        ldw   r6,  28(sp)
+    80cc:	d9800717 	ldw	r6,28(sp)
+        ldw   r7,  32(sp)
+    80d0:	d9c00817 	ldw	r7,32(sp)
+
+#if defined(ALT_EXCEPTION_STACK) && defined(ALT_STACK_CHECK)
+        ldw   et, %gprel(alt_exception_old_stack_limit)(gp)
+#endif
+
+        ldw   r8,  36(sp)
+    80d4:	da000917 	ldw	r8,36(sp)
+        ldw   r9,  40(sp)
+    80d8:	da400a17 	ldw	r9,40(sp)
+        ldw   r10, 44(sp)
+    80dc:	da800b17 	ldw	r10,44(sp)
+        ldw   r11, 48(sp)
+    80e0:	dac00c17 	ldw	r11,48(sp)
+        ldw   r12, 52(sp)
+    80e4:	db000d17 	ldw	r12,52(sp)
+        ldw   r13, 56(sp)
+    80e8:	db400e17 	ldw	r13,56(sp)
+        ldw   r14, 60(sp)
+    80ec:	db800f17 	ldw	r14,60(sp)
+        ldw   r15, 64(sp)
+    80f0:	dbc01017 	ldw	r15,64(sp)
+        stw   et, %gprel(alt_stack_limit_value)(gp)
+        stw   zero, %gprel(alt_exception_old_stack_limit)(gp)
+#endif /* ALT_STACK_CHECK */
+        ldw   sp,  76(sp)
+#else /* ALT_EXCEPTION_STACK disabled */
+        addi  sp, sp, 76
+    80f4:	dec01304 	addi	sp,sp,76
+
+        /*
+         * Return to the interrupted instruction.
+         */
+
+        eret
+    80f8:	ef80083a 	eret
+
+000080fc <alt_irq_handler>:
+ * instruction is present if the macro ALT_CI_INTERRUPT_VECTOR defined.
+ */
+
+void alt_irq_handler (void) __attribute__ ((section (".exceptions")));
+void alt_irq_handler (void)
+{
+    80fc:	defff904 	addi	sp,sp,-28
+    8100:	dfc00615 	stw	ra,24(sp)
+    8104:	df000515 	stw	fp,20(sp)
+    8108:	df000504 	addi	fp,sp,20
+  
+  /*
+   * Notify the operating system that we are at interrupt level.
+   */ 
+  
+  ALT_OS_INT_ENTER();
+    810c:	0001883a 	nop
+#ifndef NIOS2_EIC_PRESENT
+static ALT_INLINE alt_u32 ALT_ALWAYS_INLINE alt_irq_pending (void)
+{
+  alt_u32 active;
+
+  NIOS2_READ_IPENDING (active);
+    8110:	0005313a 	rdctl	r2,ipending
+    8114:	e0bffe15 	stw	r2,-8(fp)
+
+  return active;
+    8118:	e0bffe17 	ldw	r2,-8(fp)
+   * Consider the case where the high priority interupt is asserted during
+   * the interrupt entry sequence for a lower priority interrupt to see why
+   * this is the case.
+   */
+
+  active = alt_irq_pending ();
+    811c:	e0bffb15 	stw	r2,-20(fp)
+
+  do
+  {
+    i = 0;
+    8120:	e03ffd15 	stw	zero,-12(fp)
+    mask = 1;
+    8124:	00800044 	movi	r2,1
+    8128:	e0bffc15 	stw	r2,-16(fp)
+     * called to clear the interrupt condition.
+     */
+
+    do
+    {
+      if (active & mask)
+    812c:	e0fffb17 	ldw	r3,-20(fp)
+    8130:	e0bffc17 	ldw	r2,-16(fp)
+    8134:	1884703a 	and	r2,r3,r2
+    8138:	10001426 	beq	r2,zero,818c <alt_irq_handler+0x90>
+      { 
+#ifdef ALT_ENHANCED_INTERRUPT_API_PRESENT
+        alt_irq[i].handler(alt_irq[i].context); 
+    813c:	00800074 	movhi	r2,1
+    8140:	10aa8104 	addi	r2,r2,-22012
+    8144:	e0fffd17 	ldw	r3,-12(fp)
+    8148:	180690fa 	slli	r3,r3,3
+    814c:	10c5883a 	add	r2,r2,r3
+    8150:	10c00017 	ldw	r3,0(r2)
+    8154:	00800074 	movhi	r2,1
+    8158:	10aa8104 	addi	r2,r2,-22012
+    815c:	e13ffd17 	ldw	r4,-12(fp)
+    8160:	200890fa 	slli	r4,r4,3
+    8164:	1105883a 	add	r2,r2,r4
+    8168:	10800104 	addi	r2,r2,4
+    816c:	10800017 	ldw	r2,0(r2)
+    8170:	1009883a 	mov	r4,r2
+    8174:	183ee83a 	callr	r3
+#else
+        alt_irq[i].handler(alt_irq[i].context, i); 
+#endif
+        break;
+    8178:	0001883a 	nop
+#ifndef NIOS2_EIC_PRESENT
+static ALT_INLINE alt_u32 ALT_ALWAYS_INLINE alt_irq_pending (void)
+{
+  alt_u32 active;
+
+  NIOS2_READ_IPENDING (active);
+    817c:	0005313a 	rdctl	r2,ipending
+    8180:	e0bfff15 	stw	r2,-4(fp)
+
+  return active;
+    8184:	e0bfff17 	ldw	r2,-4(fp)
+    8188:	00000706 	br	81a8 <alt_irq_handler+0xac>
+      }
+      mask <<= 1;
+    818c:	e0bffc17 	ldw	r2,-16(fp)
+    8190:	1085883a 	add	r2,r2,r2
+    8194:	e0bffc15 	stw	r2,-16(fp)
+      i++;
+    8198:	e0bffd17 	ldw	r2,-12(fp)
+    819c:	10800044 	addi	r2,r2,1
+    81a0:	e0bffd15 	stw	r2,-12(fp)
+
+    } while (1);
+    81a4:	003fe106 	br	812c <_gp+0xffff5a6c>
+
+    active = alt_irq_pending ();
+    81a8:	e0bffb15 	stw	r2,-20(fp)
+    
+  } while (active);
+    81ac:	e0bffb17 	ldw	r2,-20(fp)
+    81b0:	103fdb1e 	bne	r2,zero,8120 <_gp+0xffff5a60>
+
+  /*
+   * Notify the operating system that interrupt processing is complete.
+   */ 
+
+  ALT_OS_INT_EXIT();
+    81b4:	0001883a 	nop
+}
+    81b8:	0001883a 	nop
+    81bc:	e037883a 	mov	sp,fp
+    81c0:	dfc00117 	ldw	ra,4(sp)
+    81c4:	df000017 	ldw	fp,0(sp)
+    81c8:	dec00204 	addi	sp,sp,8
+    81cc:	f800283a 	ret
+
+000081d0 <alt_instruction_exception_entry>:
+ * that handler if it has been registered. Absent a handler, it will
+ * break break or hang as discussed below.
+ */
+int 
+alt_instruction_exception_entry (alt_u32 exception_pc)
+{
+    81d0:	defffb04 	addi	sp,sp,-20
+    81d4:	dfc00415 	stw	ra,16(sp)
+    81d8:	df000315 	stw	fp,12(sp)
+    81dc:	df000304 	addi	fp,sp,12
+    81e0:	e13fff15 	stw	r4,-4(fp)
+  cause = ( (cause & NIOS2_EXCEPTION_REG_CAUSE_MASK) >>
+              NIOS2_EXCEPTION_REG_CAUSE_OFST );
+
+  NIOS2_READ_BADADDR(badaddr);
+#else
+  cause = NIOS2_EXCEPTION_CAUSE_NOT_PRESENT;
+    81e4:	00bfffc4 	movi	r2,-1
+    81e8:	e0bffd15 	stw	r2,-12(fp)
+  badaddr = 0;
+    81ec:	e03ffe15 	stw	zero,-8(fp)
+#endif /* NIOS2_HAS_EXTRA_EXCEPTION_INFO */
+
+  if(alt_instruction_exception_handler) {
+    81f0:	d0a0ca17 	ldw	r2,-31960(gp)
+    81f4:	10000726 	beq	r2,zero,8214 <alt_instruction_exception_entry+0x44>
+     * Call handler. Its return value indicates whether the exception-causing
+     * instruction should be re-issued. The code that called us,
+     * alt_eceptions_entry.S, will look at this value and adjust the ea
+     * register as necessary
+     */
+    return alt_instruction_exception_handler(cause, exception_pc, badaddr);
+    81f8:	d0a0ca17 	ldw	r2,-31960(gp)
+    81fc:	e0fffd17 	ldw	r3,-12(fp)
+    8200:	e1bffe17 	ldw	r6,-8(fp)
+    8204:	e17fff17 	ldw	r5,-4(fp)
+    8208:	1809883a 	mov	r4,r3
+    820c:	103ee83a 	callr	r2
+    8210:	00000206 	br	821c <alt_instruction_exception_entry+0x4c>
+   *    (a peripheral which negates its interrupt output before its
+   *    interrupt handler has been executed will cause spurious interrupts)
+   */
+  else {
+#ifdef NIOS2_HAS_DEBUG_STUB
+    NIOS2_BREAK();
+    8214:	003da03a 	break	0
+      ;
+#endif /* NIOS2_HAS_DEBUG_STUB */
+  }
+
+  /* We should not get here. Remove compiler warning. */
+  return NIOS2_EXCEPTION_RETURN_REISSUE_INST;
+    8218:	0005883a 	mov	r2,zero
+}
+    821c:	e037883a 	mov	sp,fp
+    8220:	dfc00117 	ldw	ra,4(sp)
+    8224:	df000017 	ldw	fp,0(sp)
+    8228:	dec00204 	addi	sp,sp,8
+    822c:	f800283a 	ret
+
+Disassembly of section .text:
+
+00008230 <_start>:
+
+    /*
+     * Now that the caches are initialized, set up the stack pointer and global pointer.
+     * The values provided by the linker are assumed to be correctly aligned.
+     */
+    movhi sp, %hi(__alt_stack_pointer)
+    8230:	06c00074 	movhi	sp,1
+    ori sp, sp, %lo(__alt_stack_pointer)
+    8234:	dec00014 	ori	sp,sp,0
+    movhi gp, %hi(_gp)
+    8238:	06800074 	movhi	gp,1
+    ori gp, gp, %lo(_gp)
+    823c:	d689b014 	ori	gp,gp,9920
+ */
+#ifndef ALT_SIM_OPTIMIZE
+    /* Log that the BSS is about to be cleared. */
+    ALT_LOG_PUTS(alt_log_msg_bss)
+
+    movhi r2, %hi(__bss_start)
+    8240:	00800034 	movhi	r2,0
+    ori r2, r2, %lo(__bss_start)
+    8244:	10aa7314 	ori	r2,r2,43468
+
+    movhi r3, %hi(__bss_end)
+    8248:	00c00034 	movhi	r3,0
+    ori r3, r3, %lo(__bss_end)
+    824c:	18eac114 	ori	r3,r3,43780
+
+    beq r2, r3, 1f
+    8250:	10c00326 	beq	r2,r3,8260 <_start+0x30>
+
+0:
+    stw zero, (r2)
+    8254:	10000015 	stw	zero,0(r2)
+    addi r2, r2, 4
+    8258:	10800104 	addi	r2,r2,4
+    bltu r2, r3, 0b
+    825c:	10fffd36 	bltu	r2,r3,8254 <_gp+0xffff5b94>
+     * section aren't defined until alt_load() has been called).
+     */
+    mov   et, zero
+#endif
+
+    call alt_load
+    8260:	0008ea80 	call	8ea8 <alt_load>
+
+    /* Log that alt_main is about to be called. */
+    ALT_LOG_PUTS(alt_log_msg_alt_main)
+
+    /* Call the C entry point. It should never return. */
+    call alt_main
+    8264:	0008f2c0 	call	8f2c <alt_main>
+
+00008268 <alt_after_alt_main>:
+
+    /* Wait in infinite loop in case alt_main does return. */
+alt_after_alt_main:
+    br alt_after_alt_main
+    8268:	003fff06 	br	8268 <_gp+0xffff5ba8>
+
+0000826c <timer_stop>:
+static unsigned int g_ticks_done = 0;   /* so tick main da xu ly     */
+static int          g_setting    = 0;   /* 1 = dang o che do stop    */
+
+/* TIMER */
+static void timer_stop(void)
+{
+    826c:	deffff04 	addi	sp,sp,-4
+    8270:	df000015 	stw	fp,0(sp)
+    8274:	d839883a 	mov	fp,sp
+    IOWR_ALTERA_AVALON_TIMER_CONTROL(TIMER_0_BASE,
+    8278:	00c00204 	movi	r3,8
+    827c:	00800074 	movhi	r2,1
+    8280:	10840104 	addi	r2,r2,4100
+    8284:	10c00035 	stwio	r3,0(r2)
+        ALTERA_AVALON_TIMER_CONTROL_STOP_MSK);
+    IOWR_ALTERA_AVALON_TIMER_STATUS(TIMER_0_BASE, 0);
+    8288:	0007883a 	mov	r3,zero
+    828c:	00800074 	movhi	r2,1
+    8290:	10840004 	addi	r2,r2,4096
+    8294:	10c00035 	stwio	r3,0(r2)
+}
+    8298:	0001883a 	nop
+    829c:	e037883a 	mov	sp,fp
+    82a0:	df000017 	ldw	fp,0(sp)
+    82a4:	dec00104 	addi	sp,sp,4
+    82a8:	f800283a 	ret
+
+000082ac <timer_start>:
+
+static void timer_start(void)
+{
+    82ac:	defffe04 	addi	sp,sp,-8
+    82b0:	dfc00115 	stw	ra,4(sp)
+    82b4:	df000015 	stw	fp,0(sp)
+    82b8:	d839883a 	mov	fp,sp
+    timer_stop();
+    82bc:	000826c0 	call	826c <timer_stop>
+    /* Ghi periodl/periodh -> bo dem duoc nap lai tu dau chu ky */
+    IOWR_ALTERA_AVALON_TIMER_PERIODL(TIMER_0_BASE, TIMER_PERIOD & 0xFFFFu);
+    82c0:	00fc1fd4 	movui	r3,61567
+    82c4:	00800074 	movhi	r2,1
+    82c8:	10840204 	addi	r2,r2,4104
+    82cc:	10c00035 	stwio	r3,0(r2)
+    IOWR_ALTERA_AVALON_TIMER_PERIODH(TIMER_0_BASE, TIMER_PERIOD >> 16);
+    82d0:	00c0be84 	movi	r3,762
+    82d4:	00800074 	movhi	r2,1
+    82d8:	10840304 	addi	r2,r2,4108
+    82dc:	10c00035 	stwio	r3,0(r2)
+    IOWR_ALTERA_AVALON_TIMER_CONTROL(TIMER_0_BASE,
+    82e0:	00c001c4 	movi	r3,7
+    82e4:	00800074 	movhi	r2,1
+    82e8:	10840104 	addi	r2,r2,4100
+    82ec:	10c00035 	stwio	r3,0(r2)
+        ALTERA_AVALON_TIMER_CONTROL_CONT_MSK  |   /* dem lien tuc   */
+        ALTERA_AVALON_TIMER_CONTROL_ITO_MSK   |   /* cho phep ngat  */
+        ALTERA_AVALON_TIMER_CONTROL_START_MSK);   /* bat dau dem    */
+}
+    82f0:	0001883a 	nop
+    82f4:	e037883a 	mov	sp,fp
+    82f8:	dfc00117 	ldw	ra,4(sp)
+    82fc:	df000017 	ldw	fp,0(sp)
+    8300:	dec00204 	addi	sp,sp,8
+    8304:	f800283a 	ret
+
+00008308 <timer_isr>:
+
+static void timer_isr(void *context)
+{
+    8308:	defffe04 	addi	sp,sp,-8
+    830c:	df000115 	stw	fp,4(sp)
+    8310:	df000104 	addi	fp,sp,4
+    8314:	e13fff15 	stw	r4,-4(fp)
+    (void)context;
+    IOWR_ALTERA_AVALON_TIMER_STATUS(TIMER_0_BASE, 0);
+    8318:	0007883a 	mov	r3,zero
+    831c:	00800074 	movhi	r2,1
+    8320:	10840004 	addi	r2,r2,4096
+    8324:	10c00035 	stwio	r3,0(r2)
+    (void)IORD_ALTERA_AVALON_TIMER_STATUS(TIMER_0_BASE);
+    8328:	00800074 	movhi	r2,1
+    832c:	10840004 	addi	r2,r2,4096
+    8330:	10800037 	ldwio	r2,0(r2)
+    g_tick_count++;
+    8334:	d0a0c317 	ldw	r2,-31988(gp)
+    8338:	10800044 	addi	r2,r2,1
+    833c:	d0a0c315 	stw	r2,-31988(gp)
+}
+    8340:	0001883a 	nop
+    8344:	e037883a 	mov	sp,fp
+    8348:	df000017 	ldw	fp,0(sp)
+    834c:	dec00104 	addi	sp,sp,4
+    8350:	f800283a 	ret
+
+00008354 <clock_tick>:
+
+/* DONG HO */
+static void clock_tick(hms_t *t)
+{
+    8354:	defffe04 	addi	sp,sp,-8
+    8358:	df000115 	stw	fp,4(sp)
+    835c:	df000104 	addi	fp,sp,4
+    8360:	e13fff15 	stw	r4,-4(fp)
+    if (++t->sec < 60u)  return;
+    8364:	e0bfff17 	ldw	r2,-4(fp)
+    8368:	10800217 	ldw	r2,8(r2)
+    836c:	10c00044 	addi	r3,r2,1
+    8370:	e0bfff17 	ldw	r2,-4(fp)
+    8374:	10c00215 	stw	r3,8(r2)
+    8378:	e0bfff17 	ldw	r2,-4(fp)
+    837c:	10800217 	ldw	r2,8(r2)
+    8380:	10800f28 	cmpgeui	r2,r2,60
+    8384:	10001926 	beq	r2,zero,83ec <clock_tick+0x98>
+    t->sec = 0;
+    8388:	e0bfff17 	ldw	r2,-4(fp)
+    838c:	10000215 	stw	zero,8(r2)
+    if (++t->min < 60u)  return;
+    8390:	e0bfff17 	ldw	r2,-4(fp)
+    8394:	10800117 	ldw	r2,4(r2)
+    8398:	10c00044 	addi	r3,r2,1
+    839c:	e0bfff17 	ldw	r2,-4(fp)
+    83a0:	10c00115 	stw	r3,4(r2)
+    83a4:	e0bfff17 	ldw	r2,-4(fp)
+    83a8:	10800117 	ldw	r2,4(r2)
+    83ac:	10800f28 	cmpgeui	r2,r2,60
+    83b0:	10001026 	beq	r2,zero,83f4 <clock_tick+0xa0>
+    t->min = 0;
+    83b4:	e0bfff17 	ldw	r2,-4(fp)
+    83b8:	10000115 	stw	zero,4(r2)
+    if (++t->hour < 24u) return;
+    83bc:	e0bfff17 	ldw	r2,-4(fp)
+    83c0:	10800017 	ldw	r2,0(r2)
+    83c4:	10c00044 	addi	r3,r2,1
+    83c8:	e0bfff17 	ldw	r2,-4(fp)
+    83cc:	10c00015 	stw	r3,0(r2)
+    83d0:	e0bfff17 	ldw	r2,-4(fp)
+    83d4:	10800017 	ldw	r2,0(r2)
+    83d8:	10800628 	cmpgeui	r2,r2,24
+    83dc:	10000726 	beq	r2,zero,83fc <clock_tick+0xa8>
+    t->hour = 0;
+    83e0:	e0bfff17 	ldw	r2,-4(fp)
+    83e4:	10000015 	stw	zero,0(r2)
+    83e8:	00000506 	br	8400 <clock_tick+0xac>
+}
+
+/* DONG HO */
+static void clock_tick(hms_t *t)
+{
+    if (++t->sec < 60u)  return;
+    83ec:	0001883a 	nop
+    83f0:	00000306 	br	8400 <clock_tick+0xac>
+    t->sec = 0;
+    if (++t->min < 60u)  return;
+    83f4:	0001883a 	nop
+    83f8:	00000106 	br	8400 <clock_tick+0xac>
+    t->min = 0;
+    if (++t->hour < 24u) return;
+    83fc:	0001883a 	nop
+    t->hour = 0;
+}
+    8400:	e037883a 	mov	sp,fp
+    8404:	df000017 	ldw	fp,0(sp)
+    8408:	dec00104 	addi	sp,sp,4
+    840c:	f800283a 	ret
+
+00008410 <clamp>:
+
+static unsigned int clamp(unsigned int v, unsigned int max)
+{
+    8410:	defffd04 	addi	sp,sp,-12
+    8414:	df000215 	stw	fp,8(sp)
+    8418:	df000204 	addi	fp,sp,8
+    841c:	e13ffe15 	stw	r4,-8(fp)
+    8420:	e17fff15 	stw	r5,-4(fp)
+    return (v > max) ? max : v;
+    8424:	e0ffff17 	ldw	r3,-4(fp)
+    8428:	e0bffe17 	ldw	r2,-8(fp)
+    842c:	1880012e 	bgeu	r3,r2,8434 <clamp+0x24>
+    8430:	1805883a 	mov	r2,r3
+}
+    8434:	e037883a 	mov	sp,fp
+    8438:	df000017 	ldw	fp,0(sp)
+    843c:	dec00104 	addi	sp,sp,4
+    8440:	f800283a 	ret
+
+00008444 <hex_show>:
+
+/* HIEN THI */
+static void hex_show(const hms_t *t)
+{
+    8444:	defffb04 	addi	sp,sp,-20
+    8448:	dfc00415 	stw	ra,16(sp)
+    844c:	df000315 	stw	fp,12(sp)
+    8450:	dc000215 	stw	r16,8(sp)
+    8454:	df000304 	addi	fp,sp,12
+    8458:	e13ffe15 	stw	r4,-8(fp)
+    /* Dong goi 6 so BCD: [3:0]=HEX0 ... [23:20]=HEX5, ghi 1 lan cho ca 6 LED */
+    unsigned int bcd =
+        ((t->hour / 10u) << 20) | ((t->hour % 10u) << 16) |
+    845c:	e0bffe17 	ldw	r2,-8(fp)
+    8460:	10800017 	ldw	r2,0(r2)
+    8464:	01400284 	movi	r5,10
+    8468:	1009883a 	mov	r4,r2
+    846c:	0008ae40 	call	8ae4 <__udivsi3>
+    8470:	1020953a 	slli	r16,r2,20
+    8474:	e0bffe17 	ldw	r2,-8(fp)
+    8478:	10800017 	ldw	r2,0(r2)
+    847c:	01400284 	movi	r5,10
+    8480:	1009883a 	mov	r4,r2
+    8484:	0008b480 	call	8b48 <__umodsi3>
+    8488:	1004943a 	slli	r2,r2,16
+    848c:	80a0b03a 	or	r16,r16,r2
+        ((t->min  / 10u) << 12) | ((t->min  % 10u) <<  8) |
+    8490:	e0bffe17 	ldw	r2,-8(fp)
+    8494:	10800117 	ldw	r2,4(r2)
+    8498:	01400284 	movi	r5,10
+    849c:	1009883a 	mov	r4,r2
+    84a0:	0008ae40 	call	8ae4 <__udivsi3>
+    84a4:	1004933a 	slli	r2,r2,12
+/* HIEN THI */
+static void hex_show(const hms_t *t)
+{
+    /* Dong goi 6 so BCD: [3:0]=HEX0 ... [23:20]=HEX5, ghi 1 lan cho ca 6 LED */
+    unsigned int bcd =
+        ((t->hour / 10u) << 20) | ((t->hour % 10u) << 16) |
+    84a8:	80a0b03a 	or	r16,r16,r2
+        ((t->min  / 10u) << 12) | ((t->min  % 10u) <<  8) |
+    84ac:	e0bffe17 	ldw	r2,-8(fp)
+    84b0:	10800117 	ldw	r2,4(r2)
+    84b4:	01400284 	movi	r5,10
+    84b8:	1009883a 	mov	r4,r2
+    84bc:	0008b480 	call	8b48 <__umodsi3>
+    84c0:	1004923a 	slli	r2,r2,8
+    84c4:	80a0b03a 	or	r16,r16,r2
+        ((t->sec  / 10u) <<  4) |  (t->sec  % 10u);
+    84c8:	e0bffe17 	ldw	r2,-8(fp)
+    84cc:	10800217 	ldw	r2,8(r2)
+    84d0:	01400284 	movi	r5,10
+    84d4:	1009883a 	mov	r4,r2
+    84d8:	0008ae40 	call	8ae4 <__udivsi3>
+    84dc:	1004913a 	slli	r2,r2,4
+static void hex_show(const hms_t *t)
+{
+    /* Dong goi 6 so BCD: [3:0]=HEX0 ... [23:20]=HEX5, ghi 1 lan cho ca 6 LED */
+    unsigned int bcd =
+        ((t->hour / 10u) << 20) | ((t->hour % 10u) << 16) |
+        ((t->min  / 10u) << 12) | ((t->min  % 10u) <<  8) |
+    84e0:	80a0b03a 	or	r16,r16,r2
+        ((t->sec  / 10u) <<  4) |  (t->sec  % 10u);
+    84e4:	e0bffe17 	ldw	r2,-8(fp)
+    84e8:	10800217 	ldw	r2,8(r2)
+    84ec:	01400284 	movi	r5,10
+    84f0:	1009883a 	mov	r4,r2
+    84f4:	0008b480 	call	8b48 <__umodsi3>
+
+/* HIEN THI */
+static void hex_show(const hms_t *t)
+{
+    /* Dong goi 6 so BCD: [3:0]=HEX0 ... [23:20]=HEX5, ghi 1 lan cho ca 6 LED */
+    unsigned int bcd =
+    84f8:	8084b03a 	or	r2,r16,r2
+    84fc:	e0bffd15 	stw	r2,-12(fp)
+        ((t->hour / 10u) << 20) | ((t->hour % 10u) << 16) |
+        ((t->min  / 10u) << 12) | ((t->min  % 10u) <<  8) |
+        ((t->sec  / 10u) <<  4) |  (t->sec  % 10u);
+    IOWR(HEX_DISPLAY_0_BASE, HEX_REG_BCD, bcd);
+    8500:	e0fffd17 	ldw	r3,-12(fp)
+    8504:	00800074 	movhi	r2,1
+    8508:	10841004 	addi	r2,r2,4160
+    850c:	10c00035 	stwio	r3,0(r2)
+}
+    8510:	0001883a 	nop
+    8514:	e6ffff04 	addi	sp,fp,-4
+    8518:	dfc00217 	ldw	ra,8(sp)
+    851c:	df000117 	ldw	fp,4(sp)
+    8520:	dc000017 	ldw	r16,0(sp)
+    8524:	dec00304 	addi	sp,sp,12
+    8528:	f800283a 	ret
+
+0000852c <console_puts>:
+
+static void console_puts(const char *s, int len)
+{
+    852c:	defffb04 	addi	sp,sp,-20
+    8530:	df000415 	stw	fp,16(sp)
+    8534:	df000404 	addi	fp,sp,16
+    8538:	e13ffe15 	stw	r4,-8(fp)
+    853c:	e17fff15 	stw	r5,-4(fp)
+    unsigned int space =
+        (IORD_ALTERA_AVALON_JTAG_UART_CONTROL(JTAG_UART_0_BASE)
+    8540:	00800074 	movhi	r2,1
+    8544:	10840b04 	addi	r2,r2,4140
+    8548:	10800037 	ldwio	r2,0(r2)
+    IOWR(HEX_DISPLAY_0_BASE, HEX_REG_BCD, bcd);
+}
+
+static void console_puts(const char *s, int len)
+{
+    unsigned int space =
+    854c:	1004d43a 	srli	r2,r2,16
+    8550:	e0bffd15 	stw	r2,-12(fp)
+        (IORD_ALTERA_AVALON_JTAG_UART_CONTROL(JTAG_UART_0_BASE)
+         & ALTERA_AVALON_JTAG_UART_CONTROL_WSPACE_MSK)
+        >> ALTERA_AVALON_JTAG_UART_CONTROL_WSPACE_OFST;
+    int i;
+
+    if (space < (unsigned int)len) return;
+    8554:	e0bfff17 	ldw	r2,-4(fp)
+    8558:	e0fffd17 	ldw	r3,-12(fp)
+    855c:	18801336 	bltu	r3,r2,85ac <console_puts+0x80>
+    for (i = 0; i < len; i++)
+    8560:	e03ffc15 	stw	zero,-16(fp)
+    8564:	00000d06 	br	859c <console_puts+0x70>
+        IOWR_ALTERA_AVALON_JTAG_UART_DATA(JTAG_UART_0_BASE, s[i]);
+    8568:	e0bffc17 	ldw	r2,-16(fp)
+    856c:	e0fffe17 	ldw	r3,-8(fp)
+    8570:	1885883a 	add	r2,r3,r2
+    8574:	10800003 	ldbu	r2,0(r2)
+    8578:	10c03fcc 	andi	r3,r2,255
+    857c:	18c0201c 	xori	r3,r3,128
+    8580:	18ffe004 	addi	r3,r3,-128
+    8584:	00800074 	movhi	r2,1
+    8588:	10840a04 	addi	r2,r2,4136
+    858c:	10c00035 	stwio	r3,0(r2)
+         & ALTERA_AVALON_JTAG_UART_CONTROL_WSPACE_MSK)
+        >> ALTERA_AVALON_JTAG_UART_CONTROL_WSPACE_OFST;
+    int i;
+
+    if (space < (unsigned int)len) return;
+    for (i = 0; i < len; i++)
+    8590:	e0bffc17 	ldw	r2,-16(fp)
+    8594:	10800044 	addi	r2,r2,1
+    8598:	e0bffc15 	stw	r2,-16(fp)
+    859c:	e0fffc17 	ldw	r3,-16(fp)
+    85a0:	e0bfff17 	ldw	r2,-4(fp)
+    85a4:	18bff016 	blt	r3,r2,8568 <_gp+0xffff5ea8>
+    85a8:	00000106 	br	85b0 <console_puts+0x84>
+        (IORD_ALTERA_AVALON_JTAG_UART_CONTROL(JTAG_UART_0_BASE)
+         & ALTERA_AVALON_JTAG_UART_CONTROL_WSPACE_MSK)
+        >> ALTERA_AVALON_JTAG_UART_CONTROL_WSPACE_OFST;
+    int i;
+
+    if (space < (unsigned int)len) return;
+    85ac:	0001883a 	nop
+    for (i = 0; i < len; i++)
+        IOWR_ALTERA_AVALON_JTAG_UART_DATA(JTAG_UART_0_BASE, s[i]);
+}
+    85b0:	e037883a 	mov	sp,fp
+    85b4:	df000017 	ldw	fp,0(sp)
+    85b8:	dec00104 	addi	sp,sp,4
+    85bc:	f800283a 	ret
+
+000085c0 <put2>:
+
+static int put2(char *p, unsigned int v)
+{
+    85c0:	defffb04 	addi	sp,sp,-20
+    85c4:	dfc00415 	stw	ra,16(sp)
+    85c8:	df000315 	stw	fp,12(sp)
+    85cc:	dc000215 	stw	r16,8(sp)
+    85d0:	df000304 	addi	fp,sp,12
+    85d4:	e13ffd15 	stw	r4,-12(fp)
+    85d8:	e17ffe15 	stw	r5,-8(fp)
+    p[0] = (char)('0' + v / 10u);
+    85dc:	e0bffe17 	ldw	r2,-8(fp)
+    85e0:	01400284 	movi	r5,10
+    85e4:	1009883a 	mov	r4,r2
+    85e8:	0008ae40 	call	8ae4 <__udivsi3>
+    85ec:	10800c04 	addi	r2,r2,48
+    85f0:	1007883a 	mov	r3,r2
+    85f4:	e0bffd17 	ldw	r2,-12(fp)
+    85f8:	10c00005 	stb	r3,0(r2)
+    p[1] = (char)('0' + v % 10u);
+    85fc:	e0bffd17 	ldw	r2,-12(fp)
+    8600:	14000044 	addi	r16,r2,1
+    8604:	e0bffe17 	ldw	r2,-8(fp)
+    8608:	01400284 	movi	r5,10
+    860c:	1009883a 	mov	r4,r2
+    8610:	0008b480 	call	8b48 <__umodsi3>
+    8614:	10800c04 	addi	r2,r2,48
+    8618:	80800005 	stb	r2,0(r16)
+    return 2;
+    861c:	00800084 	movi	r2,2
+}
+    8620:	e6ffff04 	addi	sp,fp,-4
+    8624:	dfc00217 	ldw	ra,8(sp)
+    8628:	df000117 	ldw	fp,4(sp)
+    862c:	dc000017 	ldw	r16,0(sp)
+    8630:	dec00304 	addi	sp,sp,12
+    8634:	f800283a 	ret
+
+00008638 <console_show>:
+
+static void console_show(const hms_t *t, int setting)
+{
+    8638:	defff404 	addi	sp,sp,-48
+    863c:	dfc00b15 	stw	ra,44(sp)
+    8640:	df000a15 	stw	fp,40(sp)
+    8644:	df000a04 	addi	fp,sp,40
+    8648:	e13ffe15 	stw	r4,-8(fp)
+    864c:	e17fff15 	stw	r5,-4(fp)
+    static const char tag[] = "[CHINH] ";
+    char buf[24];
+    int n = 0, i;
+    8650:	e03ff615 	stw	zero,-40(fp)
+
+    if (setting)
+    8654:	e0bfff17 	ldw	r2,-4(fp)
+    8658:	10001926 	beq	r2,zero,86c0 <console_show+0x88>
+        for (i = 0; tag[i] != '\0'; i++) buf[n++] = tag[i];
+    865c:	e03ff715 	stw	zero,-36(fp)
+    8660:	00000e06 	br	869c <console_show+0x64>
+    8664:	e0fff617 	ldw	r3,-40(fp)
+    8668:	18800044 	addi	r2,r3,1
+    866c:	e0bff615 	stw	r2,-40(fp)
+    8670:	00800074 	movhi	r2,1
+    8674:	10a8e804 	addi	r2,r2,-23648
+    8678:	e13ff717 	ldw	r4,-36(fp)
+    867c:	1105883a 	add	r2,r2,r4
+    8680:	11000003 	ldbu	r4,0(r2)
+    8684:	e0bff804 	addi	r2,fp,-32
+    8688:	10c5883a 	add	r2,r2,r3
+    868c:	11000005 	stb	r4,0(r2)
+    8690:	e0bff717 	ldw	r2,-36(fp)
+    8694:	10800044 	addi	r2,r2,1
+    8698:	e0bff715 	stw	r2,-36(fp)
+    869c:	00800074 	movhi	r2,1
+    86a0:	10a8e804 	addi	r2,r2,-23648
+    86a4:	e0fff717 	ldw	r3,-36(fp)
+    86a8:	10c5883a 	add	r2,r2,r3
+    86ac:	10800003 	ldbu	r2,0(r2)
+    86b0:	10803fcc 	andi	r2,r2,255
+    86b4:	1080201c 	xori	r2,r2,128
+    86b8:	10bfe004 	addi	r2,r2,-128
+    86bc:	103fe91e 	bne	r2,zero,8664 <_gp+0xffff5fa4>
+    n += put2(&buf[n], t->hour);  buf[n++] = ':';
+    86c0:	e0fff804 	addi	r3,fp,-32
+    86c4:	e0bff617 	ldw	r2,-40(fp)
+    86c8:	1887883a 	add	r3,r3,r2
+    86cc:	e0bffe17 	ldw	r2,-8(fp)
+    86d0:	10800017 	ldw	r2,0(r2)
+    86d4:	100b883a 	mov	r5,r2
+    86d8:	1809883a 	mov	r4,r3
+    86dc:	00085c00 	call	85c0 <put2>
+    86e0:	1007883a 	mov	r3,r2
+    86e4:	e0bff617 	ldw	r2,-40(fp)
+    86e8:	10c5883a 	add	r2,r2,r3
+    86ec:	e0bff615 	stw	r2,-40(fp)
+    86f0:	e0bff617 	ldw	r2,-40(fp)
+    86f4:	10c00044 	addi	r3,r2,1
+    86f8:	e0fff615 	stw	r3,-40(fp)
+    86fc:	e0fff804 	addi	r3,fp,-32
+    8700:	1885883a 	add	r2,r3,r2
+    8704:	00c00e84 	movi	r3,58
+    8708:	10c00005 	stb	r3,0(r2)
+    n += put2(&buf[n], t->min);   buf[n++] = ':';
+    870c:	e0fff804 	addi	r3,fp,-32
+    8710:	e0bff617 	ldw	r2,-40(fp)
+    8714:	1887883a 	add	r3,r3,r2
+    8718:	e0bffe17 	ldw	r2,-8(fp)
+    871c:	10800117 	ldw	r2,4(r2)
+    8720:	100b883a 	mov	r5,r2
+    8724:	1809883a 	mov	r4,r3
+    8728:	00085c00 	call	85c0 <put2>
+    872c:	1007883a 	mov	r3,r2
+    8730:	e0bff617 	ldw	r2,-40(fp)
+    8734:	10c5883a 	add	r2,r2,r3
+    8738:	e0bff615 	stw	r2,-40(fp)
+    873c:	e0bff617 	ldw	r2,-40(fp)
+    8740:	10c00044 	addi	r3,r2,1
+    8744:	e0fff615 	stw	r3,-40(fp)
+    8748:	e0fff804 	addi	r3,fp,-32
+    874c:	1885883a 	add	r2,r3,r2
+    8750:	00c00e84 	movi	r3,58
+    8754:	10c00005 	stb	r3,0(r2)
+    n += put2(&buf[n], t->sec);   buf[n++] = '\n';
+    8758:	e0fff804 	addi	r3,fp,-32
+    875c:	e0bff617 	ldw	r2,-40(fp)
+    8760:	1887883a 	add	r3,r3,r2
+    8764:	e0bffe17 	ldw	r2,-8(fp)
+    8768:	10800217 	ldw	r2,8(r2)
+    876c:	100b883a 	mov	r5,r2
+    8770:	1809883a 	mov	r4,r3
+    8774:	00085c00 	call	85c0 <put2>
+    8778:	1007883a 	mov	r3,r2
+    877c:	e0bff617 	ldw	r2,-40(fp)
+    8780:	10c5883a 	add	r2,r2,r3
+    8784:	e0bff615 	stw	r2,-40(fp)
+    8788:	e0bff617 	ldw	r2,-40(fp)
+    878c:	10c00044 	addi	r3,r2,1
+    8790:	e0fff615 	stw	r3,-40(fp)
+    8794:	e0fff804 	addi	r3,fp,-32
+    8798:	1885883a 	add	r2,r3,r2
+    879c:	00c00284 	movi	r3,10
+    87a0:	10c00005 	stb	r3,0(r2)
+    console_puts(buf, n);
+    87a4:	e0bff804 	addi	r2,fp,-32
+    87a8:	e17ff617 	ldw	r5,-40(fp)
+    87ac:	1009883a 	mov	r4,r2
+    87b0:	000852c0 	call	852c <console_puts>
+}
+    87b4:	0001883a 	nop
+    87b8:	e037883a 	mov	sp,fp
+    87bc:	dfc00117 	ldw	ra,4(sp)
+    87c0:	df000017 	ldw	fp,0(sp)
+    87c4:	dec00204 	addi	sp,sp,8
+    87c8:	f800283a 	ret
+
+000087cc <clock_poll>:
+
+/* VONG LAP CHINH */
+static void clock_poll(void)
+{
+    87cc:	defff804 	addi	sp,sp,-32
+    87d0:	dfc00715 	stw	ra,28(sp)
+    87d4:	df000615 	stw	fp,24(sp)
+    87d8:	df000604 	addi	fp,sp,24
+    unsigned int sw = IORD(SWITCHES_0_BASE, SW_REG_DATA) & SW_ALL_MSK;
+    87dc:	00800074 	movhi	r2,1
+    87e0:	10840c04 	addi	r2,r2,4144
+    87e4:	10800037 	ldwio	r2,0(r2)
+    87e8:	1080ffcc 	andi	r2,r2,1023
+    87ec:	e0bffb15 	stw	r2,-20(fp)
+    unsigned int v  = sw & SW_VALUE_MSK;
+    87f0:	e0bffb17 	ldw	r2,-20(fp)
+    87f4:	10800fcc 	andi	r2,r2,63
+    87f8:	e0bffc15 	stw	r2,-16(fp)
+    hms_t before    = g_time;
+    87fc:	00800074 	movhi	r2,1
+    8800:	10aa7e04 	addi	r2,r2,-22024
+    8804:	10c00017 	ldw	r3,0(r2)
+    8808:	e0fffd15 	stw	r3,-12(fp)
+    880c:	10c00117 	ldw	r3,4(r2)
+    8810:	e0fffe15 	stw	r3,-8(fp)
+    8814:	10800217 	ldw	r2,8(r2)
+    8818:	e0bfff15 	stw	r2,-4(fp)
+    int mode_changed = 0;
+    881c:	e03ffa15 	stw	zero,-24(fp)
+
+    if (sw & SW_MODE_SET) {
+    8820:	e0bffb17 	ldw	r2,-20(fp)
+    8824:	1080800c 	andi	r2,r2,512
+    8828:	10002626 	beq	r2,zero,88c4 <clock_poll+0xf8>
+        /* ---------- CHE DO STOP ---------- */
+        if (!g_setting) {
+    882c:	d0a0c517 	ldw	r2,-31980(gp)
+    8830:	1000051e 	bne	r2,zero,8848 <clock_poll+0x7c>
+            g_setting = 1;
+    8834:	00800044 	movi	r2,1
+    8838:	d0a0c515 	stw	r2,-31980(gp)
+            timer_stop();
+    883c:	000826c0 	call	826c <timer_stop>
+            mode_changed = 1;
+    8840:	00800044 	movi	r2,1
+    8844:	e0bffa15 	stw	r2,-24(fp)
+        }
+        if (sw & SW_SEL_HOUR) g_time.hour = clamp(v, 23u);
+    8848:	e0bffb17 	ldw	r2,-20(fp)
+    884c:	1080400c 	andi	r2,r2,256
+    8850:	10000726 	beq	r2,zero,8870 <clock_poll+0xa4>
+    8854:	014005c4 	movi	r5,23
+    8858:	e13ffc17 	ldw	r4,-16(fp)
+    885c:	00084100 	call	8410 <clamp>
+    8860:	1007883a 	mov	r3,r2
+    8864:	00800074 	movhi	r2,1
+    8868:	10aa7e04 	addi	r2,r2,-22024
+    886c:	10c00015 	stw	r3,0(r2)
+        if (sw & SW_SEL_MIN)  g_time.min  = clamp(v, 59u);
+    8870:	e0bffb17 	ldw	r2,-20(fp)
+    8874:	1080200c 	andi	r2,r2,128
+    8878:	10000726 	beq	r2,zero,8898 <clock_poll+0xcc>
+    887c:	01400ec4 	movi	r5,59
+    8880:	e13ffc17 	ldw	r4,-16(fp)
+    8884:	00084100 	call	8410 <clamp>
+    8888:	1007883a 	mov	r3,r2
+    888c:	00800074 	movhi	r2,1
+    8890:	10aa7e04 	addi	r2,r2,-22024
+    8894:	10c00115 	stw	r3,4(r2)
+        if (sw & SW_SEL_SEC)  g_time.sec  = clamp(v, 59u);
+    8898:	e0bffb17 	ldw	r2,-20(fp)
+    889c:	1080100c 	andi	r2,r2,64
+    88a0:	10001a26 	beq	r2,zero,890c <clock_poll+0x140>
+    88a4:	01400ec4 	movi	r5,59
+    88a8:	e13ffc17 	ldw	r4,-16(fp)
+    88ac:	00084100 	call	8410 <clamp>
+    88b0:	1007883a 	mov	r3,r2
+    88b4:	00800074 	movhi	r2,1
+    88b8:	10aa7e04 	addi	r2,r2,-22024
+    88bc:	10c00215 	stw	r3,8(r2)
+    88c0:	00001206 	br	890c <clock_poll+0x140>
+    } else {
+        /* ---------- CHE DO RUN ---------- */
+        if (g_setting) {
+    88c4:	d0a0c517 	ldw	r2,-31980(gp)
+    88c8:	10000d26 	beq	r2,zero,8900 <clock_poll+0x134>
+            g_setting = 0;
+    88cc:	d020c515 	stw	zero,-31980(gp)
+            g_ticks_done = g_tick_count;
+    88d0:	d0a0c317 	ldw	r2,-31988(gp)
+    88d4:	d0a0c415 	stw	r2,-31984(gp)
+            timer_start();
+    88d8:	00082ac0 	call	82ac <timer_start>
+            mode_changed = 1;
+    88dc:	00800044 	movi	r2,1
+    88e0:	e0bffa15 	stw	r2,-24(fp)
+        }
+        while (g_ticks_done != g_tick_count) {
+    88e4:	00000606 	br	8900 <clock_poll+0x134>
+            g_ticks_done++;
+    88e8:	d0a0c417 	ldw	r2,-31984(gp)
+    88ec:	10800044 	addi	r2,r2,1
+    88f0:	d0a0c415 	stw	r2,-31984(gp)
+            clock_tick(&g_time);
+    88f4:	01000074 	movhi	r4,1
+    88f8:	212a7e04 	addi	r4,r4,-22024
+    88fc:	00083540 	call	8354 <clock_tick>
+            g_setting = 0;
+            g_ticks_done = g_tick_count;
+            timer_start();
+            mode_changed = 1;
+        }
+        while (g_ticks_done != g_tick_count) {
+    8900:	d0e0c417 	ldw	r3,-31984(gp)
+    8904:	d0a0c317 	ldw	r2,-31988(gp)
+    8908:	18bff71e 	bne	r3,r2,88e8 <_gp+0xffff6228>
+            g_ticks_done++;
+            clock_tick(&g_time);
+        }
+    }
+
+    if (mode_changed ||
+    890c:	e0bffa17 	ldw	r2,-24(fp)
+    8910:	10000f1e 	bne	r2,zero,8950 <clock_poll+0x184>
+        before.hour != g_time.hour ||
+    8914:	e0fffd17 	ldw	r3,-12(fp)
+    8918:	00800074 	movhi	r2,1
+    891c:	10aa7e04 	addi	r2,r2,-22024
+    8920:	10800017 	ldw	r2,0(r2)
+            g_ticks_done++;
+            clock_tick(&g_time);
+        }
+    }
+
+    if (mode_changed ||
+    8924:	18800a1e 	bne	r3,r2,8950 <clock_poll+0x184>
+        before.hour != g_time.hour ||
+        before.min  != g_time.min  ||
+    8928:	e0fffe17 	ldw	r3,-8(fp)
+    892c:	00800074 	movhi	r2,1
+    8930:	10aa7e04 	addi	r2,r2,-22024
+    8934:	10800117 	ldw	r2,4(r2)
+            clock_tick(&g_time);
+        }
+    }
+
+    if (mode_changed ||
+        before.hour != g_time.hour ||
+    8938:	1880051e 	bne	r3,r2,8950 <clock_poll+0x184>
+        before.min  != g_time.min  ||
+        before.sec  != g_time.sec) {
+    893c:	e0ffff17 	ldw	r3,-4(fp)
+    8940:	00800074 	movhi	r2,1
+    8944:	10aa7e04 	addi	r2,r2,-22024
+    8948:	10800217 	ldw	r2,8(r2)
+        }
+    }
+
+    if (mode_changed ||
+        before.hour != g_time.hour ||
+        before.min  != g_time.min  ||
+    894c:	18800826 	beq	r3,r2,8970 <clock_poll+0x1a4>
+        before.sec  != g_time.sec) {
+        hex_show(&g_time);
+    8950:	01000074 	movhi	r4,1
+    8954:	212a7e04 	addi	r4,r4,-22024
+    8958:	00084440 	call	8444 <hex_show>
+        console_show(&g_time, g_setting);
+    895c:	d0a0c517 	ldw	r2,-31980(gp)
+    8960:	100b883a 	mov	r5,r2
+    8964:	01000074 	movhi	r4,1
+    8968:	212a7e04 	addi	r4,r4,-22024
+    896c:	00086380 	call	8638 <console_show>
+    }
+}
+    8970:	0001883a 	nop
+    8974:	e037883a 	mov	sp,fp
+    8978:	dfc00117 	ldw	ra,4(sp)
+    897c:	df000017 	ldw	fp,0(sp)
+    8980:	dec00204 	addi	sp,sp,8
+    8984:	f800283a 	ret
+
+00008988 <main>:
+
+int main(void)
+{
+    8988:	defffd04 	addi	sp,sp,-12
+    898c:	dfc00215 	stw	ra,8(sp)
+    8990:	df000115 	stw	fp,4(sp)
+    8994:	df000104 	addi	fp,sp,4
+    static const char banner[] = "Bai 7 - Dong ho Nios II (SW9: run/stop)\n";
+
+    hex_show(&g_time);
+    8998:	01000074 	movhi	r4,1
+    899c:	212a7e04 	addi	r4,r4,-22024
+    89a0:	00084440 	call	8444 <hex_show>
+    console_puts(banner, (int)sizeof(banner) - 1);
+    89a4:	01400a04 	movi	r5,40
+    89a8:	01000074 	movhi	r4,1
+    89ac:	2128eb04 	addi	r4,r4,-23636
+    89b0:	000852c0 	call	852c <console_puts>
+    console_show(&g_time, 0);
+    89b4:	000b883a 	mov	r5,zero
+    89b8:	01000074 	movhi	r4,1
+    89bc:	212a7e04 	addi	r4,r4,-22024
+    89c0:	00086380 	call	8638 <console_show>
+
+    alt_ic_isr_register(TIMER_0_IRQ_INTERRUPT_CONTROLLER_ID, TIMER_0_IRQ,
+    89c4:	d8000015 	stw	zero,0(sp)
+    89c8:	000f883a 	mov	r7,zero
+    89cc:	01800074 	movhi	r6,1
+    89d0:	31a0c204 	addi	r6,r6,-31992
+    89d4:	01400044 	movi	r5,1
+    89d8:	0009883a 	mov	r4,zero
+    89dc:	0008ba00 	call	8ba0 <alt_ic_isr_register>
+                        timer_isr, (void *)0, (void *)0);
+    timer_start();
+    89e0:	00082ac0 	call	82ac <timer_start>
+
+    while (1)
+        clock_poll();
+    89e4:	00087cc0 	call	87cc <clock_poll>
+    89e8:	003ffe06 	br	89e4 <_gp+0xffff6324>
+
+000089ec <__divsi3>:
+    89ec:	20001b16 	blt	r4,zero,8a5c <__divsi3+0x70>
+    89f0:	000f883a 	mov	r7,zero
+    89f4:	28001616 	blt	r5,zero,8a50 <__divsi3+0x64>
+    89f8:	200d883a 	mov	r6,r4
+    89fc:	29001a2e 	bgeu	r5,r4,8a68 <__divsi3+0x7c>
+    8a00:	00800804 	movi	r2,32
+    8a04:	00c00044 	movi	r3,1
+    8a08:	00000106 	br	8a10 <__divsi3+0x24>
+    8a0c:	10000d26 	beq	r2,zero,8a44 <__divsi3+0x58>
+    8a10:	294b883a 	add	r5,r5,r5
+    8a14:	10bfffc4 	addi	r2,r2,-1
+    8a18:	18c7883a 	add	r3,r3,r3
+    8a1c:	293ffb36 	bltu	r5,r4,8a0c <_gp+0xffff634c>
+    8a20:	0005883a 	mov	r2,zero
+    8a24:	18000726 	beq	r3,zero,8a44 <__divsi3+0x58>
+    8a28:	0005883a 	mov	r2,zero
+    8a2c:	31400236 	bltu	r6,r5,8a38 <__divsi3+0x4c>
+    8a30:	314dc83a 	sub	r6,r6,r5
+    8a34:	10c4b03a 	or	r2,r2,r3
+    8a38:	1806d07a 	srli	r3,r3,1
+    8a3c:	280ad07a 	srli	r5,r5,1
+    8a40:	183ffa1e 	bne	r3,zero,8a2c <_gp+0xffff636c>
+    8a44:	38000126 	beq	r7,zero,8a4c <__divsi3+0x60>
+    8a48:	0085c83a 	sub	r2,zero,r2
+    8a4c:	f800283a 	ret
+    8a50:	014bc83a 	sub	r5,zero,r5
+    8a54:	39c0005c 	xori	r7,r7,1
+    8a58:	003fe706 	br	89f8 <_gp+0xffff6338>
+    8a5c:	0109c83a 	sub	r4,zero,r4
+    8a60:	01c00044 	movi	r7,1
+    8a64:	003fe306 	br	89f4 <_gp+0xffff6334>
+    8a68:	00c00044 	movi	r3,1
+    8a6c:	003fee06 	br	8a28 <_gp+0xffff6368>
+
+00008a70 <__modsi3>:
+    8a70:	20001716 	blt	r4,zero,8ad0 <__modsi3+0x60>
+    8a74:	000f883a 	mov	r7,zero
+    8a78:	2005883a 	mov	r2,r4
+    8a7c:	28001216 	blt	r5,zero,8ac8 <__modsi3+0x58>
+    8a80:	2900162e 	bgeu	r5,r4,8adc <__modsi3+0x6c>
+    8a84:	01800804 	movi	r6,32
+    8a88:	00c00044 	movi	r3,1
+    8a8c:	00000106 	br	8a94 <__modsi3+0x24>
+    8a90:	30000a26 	beq	r6,zero,8abc <__modsi3+0x4c>
+    8a94:	294b883a 	add	r5,r5,r5
+    8a98:	31bfffc4 	addi	r6,r6,-1
+    8a9c:	18c7883a 	add	r3,r3,r3
+    8aa0:	293ffb36 	bltu	r5,r4,8a90 <_gp+0xffff63d0>
+    8aa4:	18000526 	beq	r3,zero,8abc <__modsi3+0x4c>
+    8aa8:	1806d07a 	srli	r3,r3,1
+    8aac:	11400136 	bltu	r2,r5,8ab4 <__modsi3+0x44>
+    8ab0:	1145c83a 	sub	r2,r2,r5
+    8ab4:	280ad07a 	srli	r5,r5,1
+    8ab8:	183ffb1e 	bne	r3,zero,8aa8 <_gp+0xffff63e8>
+    8abc:	38000126 	beq	r7,zero,8ac4 <__modsi3+0x54>
+    8ac0:	0085c83a 	sub	r2,zero,r2
+    8ac4:	f800283a 	ret
+    8ac8:	014bc83a 	sub	r5,zero,r5
+    8acc:	003fec06 	br	8a80 <_gp+0xffff63c0>
+    8ad0:	0109c83a 	sub	r4,zero,r4
+    8ad4:	01c00044 	movi	r7,1
+    8ad8:	003fe706 	br	8a78 <_gp+0xffff63b8>
+    8adc:	00c00044 	movi	r3,1
+    8ae0:	003ff106 	br	8aa8 <_gp+0xffff63e8>
+
+00008ae4 <__udivsi3>:
+    8ae4:	200d883a 	mov	r6,r4
+    8ae8:	2900152e 	bgeu	r5,r4,8b40 <__udivsi3+0x5c>
+    8aec:	28001416 	blt	r5,zero,8b40 <__udivsi3+0x5c>
+    8af0:	00800804 	movi	r2,32
+    8af4:	00c00044 	movi	r3,1
+    8af8:	00000206 	br	8b04 <__udivsi3+0x20>
+    8afc:	10000e26 	beq	r2,zero,8b38 <__udivsi3+0x54>
+    8b00:	28000516 	blt	r5,zero,8b18 <__udivsi3+0x34>
+    8b04:	294b883a 	add	r5,r5,r5
+    8b08:	10bfffc4 	addi	r2,r2,-1
+    8b0c:	18c7883a 	add	r3,r3,r3
+    8b10:	293ffa36 	bltu	r5,r4,8afc <_gp+0xffff643c>
+    8b14:	18000826 	beq	r3,zero,8b38 <__udivsi3+0x54>
+    8b18:	0005883a 	mov	r2,zero
+    8b1c:	31400236 	bltu	r6,r5,8b28 <__udivsi3+0x44>
+    8b20:	314dc83a 	sub	r6,r6,r5
+    8b24:	10c4b03a 	or	r2,r2,r3
+    8b28:	1806d07a 	srli	r3,r3,1
+    8b2c:	280ad07a 	srli	r5,r5,1
+    8b30:	183ffa1e 	bne	r3,zero,8b1c <_gp+0xffff645c>
+    8b34:	f800283a 	ret
+    8b38:	0005883a 	mov	r2,zero
+    8b3c:	f800283a 	ret
+    8b40:	00c00044 	movi	r3,1
+    8b44:	003ff406 	br	8b18 <_gp+0xffff6458>
+
+00008b48 <__umodsi3>:
+    8b48:	2005883a 	mov	r2,r4
+    8b4c:	2900122e 	bgeu	r5,r4,8b98 <__umodsi3+0x50>
+    8b50:	28001116 	blt	r5,zero,8b98 <__umodsi3+0x50>
+    8b54:	01800804 	movi	r6,32
+    8b58:	00c00044 	movi	r3,1
+    8b5c:	00000206 	br	8b68 <__umodsi3+0x20>
+    8b60:	30000c26 	beq	r6,zero,8b94 <__umodsi3+0x4c>
+    8b64:	28000516 	blt	r5,zero,8b7c <__umodsi3+0x34>
+    8b68:	294b883a 	add	r5,r5,r5
+    8b6c:	31bfffc4 	addi	r6,r6,-1
+    8b70:	18c7883a 	add	r3,r3,r3
+    8b74:	293ffa36 	bltu	r5,r4,8b60 <_gp+0xffff64a0>
+    8b78:	18000626 	beq	r3,zero,8b94 <__umodsi3+0x4c>
+    8b7c:	1806d07a 	srli	r3,r3,1
+    8b80:	11400136 	bltu	r2,r5,8b88 <__umodsi3+0x40>
+    8b84:	1145c83a 	sub	r2,r2,r5
+    8b88:	280ad07a 	srli	r5,r5,1
+    8b8c:	183ffb1e 	bne	r3,zero,8b7c <_gp+0xffff64bc>
+    8b90:	f800283a 	ret
+    8b94:	f800283a 	ret
+    8b98:	00c00044 	movi	r3,1
+    8b9c:	003ff706 	br	8b7c <_gp+0xffff64bc>
+
+00008ba0 <alt_ic_isr_register>:
+  * @param irq              IRQ number
+  * @return                 0 if successful, else error (-1)
+  */
+int alt_ic_isr_register(alt_u32 ic_id, alt_u32 irq, alt_isr_func isr, 
+  void *isr_context, void *flags)
+{
+    8ba0:	defff904 	addi	sp,sp,-28
+    8ba4:	dfc00615 	stw	ra,24(sp)
+    8ba8:	df000515 	stw	fp,20(sp)
+    8bac:	df000504 	addi	fp,sp,20
+    8bb0:	e13ffc15 	stw	r4,-16(fp)
+    8bb4:	e17ffd15 	stw	r5,-12(fp)
+    8bb8:	e1bffe15 	stw	r6,-8(fp)
+    8bbc:	e1ffff15 	stw	r7,-4(fp)
+    return alt_iic_isr_register(ic_id, irq, isr, isr_context, flags);
+    8bc0:	e0800217 	ldw	r2,8(fp)
+    8bc4:	d8800015 	stw	r2,0(sp)
+    8bc8:	e1ffff17 	ldw	r7,-4(fp)
+    8bcc:	e1bffe17 	ldw	r6,-8(fp)
+    8bd0:	e17ffd17 	ldw	r5,-12(fp)
+    8bd4:	e13ffc17 	ldw	r4,-16(fp)
+    8bd8:	0008d500 	call	8d50 <alt_iic_isr_register>
+}  
+    8bdc:	e037883a 	mov	sp,fp
+    8be0:	dfc00117 	ldw	ra,4(sp)
+    8be4:	df000017 	ldw	fp,0(sp)
+    8be8:	dec00204 	addi	sp,sp,8
+    8bec:	f800283a 	ret
+
+00008bf0 <alt_ic_irq_enable>:
+  * @param ic_id            Ignored.
+  * @param irq              IRQ number
+  * @return                 0 if successful, else error (-1)
+  */
+int alt_ic_irq_enable (alt_u32 ic_id, alt_u32 irq)
+{
+    8bf0:	defff904 	addi	sp,sp,-28
+    8bf4:	df000615 	stw	fp,24(sp)
+    8bf8:	df000604 	addi	fp,sp,24
+    8bfc:	e13ffe15 	stw	r4,-8(fp)
+    8c00:	e17fff15 	stw	r5,-4(fp)
+    8c04:	e0bfff17 	ldw	r2,-4(fp)
+    8c08:	e0bffa15 	stw	r2,-24(fp)
+static ALT_INLINE alt_irq_context ALT_ALWAYS_INLINE 
+       alt_irq_disable_all (void)
+{
+  alt_irq_context context;
+
+  NIOS2_READ_STATUS (context);
+    8c0c:	0005303a 	rdctl	r2,status
+    8c10:	e0bffb15 	stw	r2,-20(fp)
+
+  NIOS2_WRITE_STATUS (context & ~NIOS2_STATUS_PIE_MSK);
+    8c14:	e0fffb17 	ldw	r3,-20(fp)
+    8c18:	00bfff84 	movi	r2,-2
+    8c1c:	1884703a 	and	r2,r3,r2
+    8c20:	1001703a 	wrctl	status,r2
+  
+  return context;
+    8c24:	e0bffb17 	ldw	r2,-20(fp)
+static ALT_INLINE int ALT_ALWAYS_INLINE alt_irq_enable (alt_u32 id)
+{
+  alt_irq_context  status;
+  extern volatile alt_u32 alt_irq_active;
+
+  status = alt_irq_disable_all ();
+    8c28:	e0bffc15 	stw	r2,-16(fp)
+
+  alt_irq_active |= (1 << id);
+    8c2c:	00c00044 	movi	r3,1
+    8c30:	e0bffa17 	ldw	r2,-24(fp)
+    8c34:	1884983a 	sll	r2,r3,r2
+    8c38:	1007883a 	mov	r3,r2
+    8c3c:	d0a0c617 	ldw	r2,-31976(gp)
+    8c40:	1884b03a 	or	r2,r3,r2
+    8c44:	d0a0c615 	stw	r2,-31976(gp)
+  NIOS2_WRITE_IENABLE (alt_irq_active);
+    8c48:	d0a0c617 	ldw	r2,-31976(gp)
+    8c4c:	100170fa 	wrctl	ienable,r2
+    8c50:	e0bffc17 	ldw	r2,-16(fp)
+    8c54:	e0bffd15 	stw	r2,-12(fp)
+  status &= ~NIOS2_STATUS_PIE_MSK;
+  status |= (context & NIOS2_STATUS_PIE_MSK);
+  
+  NIOS2_WRITE_STATUS (status);
+#else
+  NIOS2_WRITE_STATUS (context);
+    8c58:	e0bffd17 	ldw	r2,-12(fp)
+    8c5c:	1001703a 	wrctl	status,r2
+
+  alt_irq_enable_all(status);
+
+  return 0;
+    8c60:	0005883a 	mov	r2,zero
+    return alt_irq_enable(irq);
+    8c64:	0001883a 	nop
+}
+    8c68:	e037883a 	mov	sp,fp
+    8c6c:	df000017 	ldw	fp,0(sp)
+    8c70:	dec00104 	addi	sp,sp,4
+    8c74:	f800283a 	ret
+
+00008c78 <alt_ic_irq_disable>:
+  * @param ic_id            Ignored.
+  * @param irq              IRQ number
+  * @return                 0 if successful, else error (-1)
+  */
+int alt_ic_irq_disable(alt_u32 ic_id, alt_u32 irq)
+{
+    8c78:	defff904 	addi	sp,sp,-28
+    8c7c:	df000615 	stw	fp,24(sp)
+    8c80:	df000604 	addi	fp,sp,24
+    8c84:	e13ffe15 	stw	r4,-8(fp)
+    8c88:	e17fff15 	stw	r5,-4(fp)
+    8c8c:	e0bfff17 	ldw	r2,-4(fp)
+    8c90:	e0bffa15 	stw	r2,-24(fp)
+static ALT_INLINE alt_irq_context ALT_ALWAYS_INLINE 
+       alt_irq_disable_all (void)
+{
+  alt_irq_context context;
+
+  NIOS2_READ_STATUS (context);
+    8c94:	0005303a 	rdctl	r2,status
+    8c98:	e0bffb15 	stw	r2,-20(fp)
+
+  NIOS2_WRITE_STATUS (context & ~NIOS2_STATUS_PIE_MSK);
+    8c9c:	e0fffb17 	ldw	r3,-20(fp)
+    8ca0:	00bfff84 	movi	r2,-2
+    8ca4:	1884703a 	and	r2,r3,r2
+    8ca8:	1001703a 	wrctl	status,r2
+  
+  return context;
+    8cac:	e0bffb17 	ldw	r2,-20(fp)
+static ALT_INLINE int ALT_ALWAYS_INLINE alt_irq_disable (alt_u32 id)
+{
+  alt_irq_context  status;
+  extern volatile alt_u32 alt_irq_active;
+
+  status = alt_irq_disable_all ();
+    8cb0:	e0bffc15 	stw	r2,-16(fp)
+
+  alt_irq_active &= ~(1 << id);
+    8cb4:	00c00044 	movi	r3,1
+    8cb8:	e0bffa17 	ldw	r2,-24(fp)
+    8cbc:	1884983a 	sll	r2,r3,r2
+    8cc0:	0084303a 	nor	r2,zero,r2
+    8cc4:	1007883a 	mov	r3,r2
+    8cc8:	d0a0c617 	ldw	r2,-31976(gp)
+    8ccc:	1884703a 	and	r2,r3,r2
+    8cd0:	d0a0c615 	stw	r2,-31976(gp)
+  NIOS2_WRITE_IENABLE (alt_irq_active);
+    8cd4:	d0a0c617 	ldw	r2,-31976(gp)
+    8cd8:	100170fa 	wrctl	ienable,r2
+    8cdc:	e0bffc17 	ldw	r2,-16(fp)
+    8ce0:	e0bffd15 	stw	r2,-12(fp)
+  status &= ~NIOS2_STATUS_PIE_MSK;
+  status |= (context & NIOS2_STATUS_PIE_MSK);
+  
+  NIOS2_WRITE_STATUS (status);
+#else
+  NIOS2_WRITE_STATUS (context);
+    8ce4:	e0bffd17 	ldw	r2,-12(fp)
+    8ce8:	1001703a 	wrctl	status,r2
+
+  alt_irq_enable_all(status);
+
+  return 0;
+    8cec:	0005883a 	mov	r2,zero
+    return alt_irq_disable(irq);
+    8cf0:	0001883a 	nop
+}
+    8cf4:	e037883a 	mov	sp,fp
+    8cf8:	df000017 	ldw	fp,0(sp)
+    8cfc:	dec00104 	addi	sp,sp,4
+    8d00:	f800283a 	ret
+
+00008d04 <alt_ic_irq_enabled>:
+  * @param irq              IRQ number
+  * @return                 Zero if corresponding interrupt is disabled and
+  *                         non-zero otherwise.
+  */
+alt_u32 alt_ic_irq_enabled(alt_u32 ic_id, alt_u32 irq)
+{
+    8d04:	defffc04 	addi	sp,sp,-16
+    8d08:	df000315 	stw	fp,12(sp)
+    8d0c:	df000304 	addi	fp,sp,12
+    8d10:	e13ffe15 	stw	r4,-8(fp)
+    8d14:	e17fff15 	stw	r5,-4(fp)
+    alt_u32 irq_enabled;
+
+    NIOS2_READ_IENABLE(irq_enabled);
+    8d18:	000530fa 	rdctl	r2,ienable
+    8d1c:	e0bffd15 	stw	r2,-12(fp)
+
+    return (irq_enabled & (1 << irq)) ? 1: 0;
+    8d20:	00c00044 	movi	r3,1
+    8d24:	e0bfff17 	ldw	r2,-4(fp)
+    8d28:	1884983a 	sll	r2,r3,r2
+    8d2c:	1007883a 	mov	r3,r2
+    8d30:	e0bffd17 	ldw	r2,-12(fp)
+    8d34:	1884703a 	and	r2,r3,r2
+    8d38:	1004c03a 	cmpne	r2,r2,zero
+    8d3c:	10803fcc 	andi	r2,r2,255
+}
+    8d40:	e037883a 	mov	sp,fp
+    8d44:	df000017 	ldw	fp,0(sp)
+    8d48:	dec00104 	addi	sp,sp,4
+    8d4c:	f800283a 	ret
+
+00008d50 <alt_iic_isr_register>:
+  * @param flags            
+  * @return                 0 if successful, else error (-1)
+  */
+int alt_iic_isr_register(alt_u32 ic_id, alt_u32 irq, alt_isr_func isr, 
+  void *isr_context, void *flags)
+{
+    8d50:	defff504 	addi	sp,sp,-44
+    8d54:	dfc00a15 	stw	ra,40(sp)
+    8d58:	df000915 	stw	fp,36(sp)
+    8d5c:	df000904 	addi	fp,sp,36
+    8d60:	e13ffc15 	stw	r4,-16(fp)
+    8d64:	e17ffd15 	stw	r5,-12(fp)
+    8d68:	e1bffe15 	stw	r6,-8(fp)
+    8d6c:	e1ffff15 	stw	r7,-4(fp)
+  int rc = -EINVAL;  
+    8d70:	00bffa84 	movi	r2,-22
+    8d74:	e0bff715 	stw	r2,-36(fp)
+  int id = irq;             /* IRQ interpreted as the interrupt ID. */
+    8d78:	e0bffd17 	ldw	r2,-12(fp)
+    8d7c:	e0bff815 	stw	r2,-32(fp)
+  alt_irq_context status;
+
+  if (id < ALT_NIRQ)
+    8d80:	e0bff817 	ldw	r2,-32(fp)
+    8d84:	10800808 	cmpgei	r2,r2,32
+    8d88:	1000271e 	bne	r2,zero,8e28 <alt_iic_isr_register+0xd8>
+static ALT_INLINE alt_irq_context ALT_ALWAYS_INLINE 
+       alt_irq_disable_all (void)
+{
+  alt_irq_context context;
+
+  NIOS2_READ_STATUS (context);
+    8d8c:	0005303a 	rdctl	r2,status
+    8d90:	e0bffb15 	stw	r2,-20(fp)
+
+  NIOS2_WRITE_STATUS (context & ~NIOS2_STATUS_PIE_MSK);
+    8d94:	e0fffb17 	ldw	r3,-20(fp)
+    8d98:	00bfff84 	movi	r2,-2
+    8d9c:	1884703a 	and	r2,r3,r2
+    8da0:	1001703a 	wrctl	status,r2
+  
+  return context;
+    8da4:	e0bffb17 	ldw	r2,-20(fp)
+     * interrupts are disabled while the handler tables are updated to ensure
+     * that an interrupt doesn't occur while the tables are in an inconsistant
+     * state.
+     */
+
+    status = alt_irq_disable_all();
+    8da8:	e0bffa15 	stw	r2,-24(fp)
+
+    alt_irq[id].handler = isr;
+    8dac:	00800074 	movhi	r2,1
+    8db0:	10aa8104 	addi	r2,r2,-22012
+    8db4:	e0fff817 	ldw	r3,-32(fp)
+    8db8:	180690fa 	slli	r3,r3,3
+    8dbc:	10c5883a 	add	r2,r2,r3
+    8dc0:	e0fffe17 	ldw	r3,-8(fp)
+    8dc4:	10c00015 	stw	r3,0(r2)
+    alt_irq[id].context = isr_context;
+    8dc8:	00800074 	movhi	r2,1
+    8dcc:	10aa8104 	addi	r2,r2,-22012
+    8dd0:	e0fff817 	ldw	r3,-32(fp)
+    8dd4:	180690fa 	slli	r3,r3,3
+    8dd8:	10c5883a 	add	r2,r2,r3
+    8ddc:	10800104 	addi	r2,r2,4
+    8de0:	e0ffff17 	ldw	r3,-4(fp)
+    8de4:	10c00015 	stw	r3,0(r2)
+
+    rc = (isr) ? alt_ic_irq_enable(ic_id, id) : alt_ic_irq_disable(ic_id, id);
+    8de8:	e0bffe17 	ldw	r2,-8(fp)
+    8dec:	10000526 	beq	r2,zero,8e04 <alt_iic_isr_register+0xb4>
+    8df0:	e0bff817 	ldw	r2,-32(fp)
+    8df4:	100b883a 	mov	r5,r2
+    8df8:	e13ffc17 	ldw	r4,-16(fp)
+    8dfc:	0008bf00 	call	8bf0 <alt_ic_irq_enable>
+    8e00:	00000406 	br	8e14 <alt_iic_isr_register+0xc4>
+    8e04:	e0bff817 	ldw	r2,-32(fp)
+    8e08:	100b883a 	mov	r5,r2
+    8e0c:	e13ffc17 	ldw	r4,-16(fp)
+    8e10:	0008c780 	call	8c78 <alt_ic_irq_disable>
+    8e14:	e0bff715 	stw	r2,-36(fp)
+    8e18:	e0bffa17 	ldw	r2,-24(fp)
+    8e1c:	e0bff915 	stw	r2,-28(fp)
+  status &= ~NIOS2_STATUS_PIE_MSK;
+  status |= (context & NIOS2_STATUS_PIE_MSK);
+  
+  NIOS2_WRITE_STATUS (status);
+#else
+  NIOS2_WRITE_STATUS (context);
+    8e20:	e0bff917 	ldw	r2,-28(fp)
+    8e24:	1001703a 	wrctl	status,r2
+
+    alt_irq_enable_all(status);
+  }
+
+  return rc; 
+    8e28:	e0bff717 	ldw	r2,-36(fp)
+}
+    8e2c:	e037883a 	mov	sp,fp
+    8e30:	dfc00117 	ldw	ra,4(sp)
+    8e34:	df000017 	ldw	fp,0(sp)
+    8e38:	dec00204 	addi	sp,sp,8
+    8e3c:	f800283a 	ret
+
+00008e40 <alt_load_section>:
+ */
+
+static void ALT_INLINE alt_load_section (alt_u32* from, 
+                                         alt_u32* to, 
+                                         alt_u32* end)
+{
+    8e40:	defffc04 	addi	sp,sp,-16
+    8e44:	df000315 	stw	fp,12(sp)
+    8e48:	df000304 	addi	fp,sp,12
+    8e4c:	e13ffd15 	stw	r4,-12(fp)
+    8e50:	e17ffe15 	stw	r5,-8(fp)
+    8e54:	e1bfff15 	stw	r6,-4(fp)
+  if (to != from)
+    8e58:	e0fffe17 	ldw	r3,-8(fp)
+    8e5c:	e0bffd17 	ldw	r2,-12(fp)
+    8e60:	18800c26 	beq	r3,r2,8e94 <alt_load_section+0x54>
+  {
+    while( to != end )
+    8e64:	00000806 	br	8e88 <alt_load_section+0x48>
+    {
+      *to++ = *from++;
+    8e68:	e0bffe17 	ldw	r2,-8(fp)
+    8e6c:	10c00104 	addi	r3,r2,4
+    8e70:	e0fffe15 	stw	r3,-8(fp)
+    8e74:	e0fffd17 	ldw	r3,-12(fp)
+    8e78:	19000104 	addi	r4,r3,4
+    8e7c:	e13ffd15 	stw	r4,-12(fp)
+    8e80:	18c00017 	ldw	r3,0(r3)
+    8e84:	10c00015 	stw	r3,0(r2)
+                                         alt_u32* to, 
+                                         alt_u32* end)
+{
+  if (to != from)
+  {
+    while( to != end )
+    8e88:	e0fffe17 	ldw	r3,-8(fp)
+    8e8c:	e0bfff17 	ldw	r2,-4(fp)
+    8e90:	18bff51e 	bne	r3,r2,8e68 <_gp+0xffff67a8>
+    {
+      *to++ = *from++;
+    }
+  }
+}
+    8e94:	0001883a 	nop
+    8e98:	e037883a 	mov	sp,fp
+    8e9c:	df000017 	ldw	fp,0(sp)
+    8ea0:	dec00104 	addi	sp,sp,4
+    8ea4:	f800283a 	ret
+
+00008ea8 <alt_load>:
+ * there is no bootloader, so this application is responsible for loading to
+ * RAM any sections that are required.
+ */  
+
+void alt_load (void)
+{
+    8ea8:	defffe04 	addi	sp,sp,-8
+    8eac:	dfc00115 	stw	ra,4(sp)
+    8eb0:	df000015 	stw	fp,0(sp)
+    8eb4:	d839883a 	mov	fp,sp
+  /* 
+   * Copy the .rwdata section. 
+   */
+
+  alt_load_section (&__flash_rwdata_start, 
+    8eb8:	01800074 	movhi	r6,1
+    8ebc:	31a9bb04 	addi	r6,r6,-22804
+    8ec0:	01400074 	movhi	r5,1
+    8ec4:	29690304 	addi	r5,r5,-23540
+    8ec8:	01000074 	movhi	r4,1
+    8ecc:	2129bb04 	addi	r4,r4,-22804
+    8ed0:	0008e400 	call	8e40 <alt_load_section>
+
+  /*
+   * Copy the exception handler.
+   */
+
+  alt_load_section (&__flash_exceptions_start, 
+    8ed4:	01800074 	movhi	r6,1
+    8ed8:	31a08c04 	addi	r6,r6,-32208
+    8edc:	01400074 	movhi	r5,1
+    8ee0:	29600804 	addi	r5,r5,-32736
+    8ee4:	01000074 	movhi	r4,1
+    8ee8:	21200804 	addi	r4,r4,-32736
+    8eec:	0008e400 	call	8e40 <alt_load_section>
+
+  /*
+   * Copy the .rodata section.
+   */
+
+  alt_load_section (&__flash_rodata_start, 
+    8ef0:	01800074 	movhi	r6,1
+    8ef4:	31a90304 	addi	r6,r6,-23540
+    8ef8:	01400074 	movhi	r5,1
+    8efc:	2968e804 	addi	r5,r5,-23648
+    8f00:	01000074 	movhi	r4,1
+    8f04:	2128e804 	addi	r4,r4,-23648
+    8f08:	0008e400 	call	8e40 <alt_load_section>
+  
+  /*
+   * Now ensure that the caches are in synch.
+   */
+  
+  alt_dcache_flush_all();
+    8f0c:	00094a80 	call	94a8 <alt_dcache_flush_all>
+  alt_icache_flush_all();
+    8f10:	00096940 	call	9694 <alt_icache_flush_all>
+}
+    8f14:	0001883a 	nop
+    8f18:	e037883a 	mov	sp,fp
+    8f1c:	dfc00117 	ldw	ra,4(sp)
+    8f20:	df000017 	ldw	fp,0(sp)
+    8f24:	dec00204 	addi	sp,sp,8
+    8f28:	f800283a 	ret
+
+00008f2c <alt_main>:
+ * devices/filesystems/components in the system; and call the entry point for
+ * the users application, i.e. main().
+ */
+
+void alt_main (void)
+{
+    8f2c:	defffd04 	addi	sp,sp,-12
+    8f30:	dfc00215 	stw	ra,8(sp)
+    8f34:	df000115 	stw	fp,4(sp)
+    8f38:	df000104 	addi	fp,sp,4
+#endif
+
+  /* ALT LOG - please see HAL/sys/alt_log_printf.h for details */
+  ALT_LOG_PRINT_BOOT("[alt_main.c] Entering alt_main, calling alt_irq_init.\r\n");
+  /* Initialize the interrupt controller. */
+  alt_irq_init (NULL);
+    8f3c:	0009883a 	mov	r4,zero
+    8f40:	0008fdc0 	call	8fdc <alt_irq_init>
+
+  /* Initialize the operating system */
+  ALT_LOG_PRINT_BOOT("[alt_main.c] Done alt_irq_init, calling alt_os_init.\r\n");
+  ALT_OS_INIT();
+    8f44:	0001883a 	nop
+  ALT_LOG_PRINT_BOOT("[alt_main.c] Done OS Init, calling alt_sem_create.\r\n");
+  ALT_SEM_CREATE (&alt_fd_list_lock, 1);
+
+  /* Initialize the device drivers/software components. */
+  ALT_LOG_PRINT_BOOT("[alt_main.c] Calling alt_sys_init.\r\n");
+  alt_sys_init();
+    8f48:	00090140 	call	9014 <alt_sys_init>
+   * devices be present (not equal to /dev/null) and if direct drivers
+   * aren't being used.
+   */
+
+    ALT_LOG_PRINT_BOOT("[alt_main.c] Redirecting IO.\r\n");
+    alt_io_redirect(ALT_STDOUT, ALT_STDIN, ALT_STDERR);
+    8f4c:	01800074 	movhi	r6,1
+    8f50:	31a8f604 	addi	r6,r6,-23592
+    8f54:	01400074 	movhi	r5,1
+    8f58:	2968f604 	addi	r5,r5,-23592
+    8f5c:	01000074 	movhi	r4,1
+    8f60:	2128f604 	addi	r4,r4,-23592
+    8f64:	00098340 	call	9834 <alt_io_redirect>
+  /* 
+   * Call the C++ constructors 
+   */
+
+  ALT_LOG_PRINT_BOOT("[alt_main.c] Calling C++ constructors.\r\n");
+  _do_ctors ();
+    8f68:	00095d40 	call	95d4 <_do_ctors>
+   * redefined as _exit()). This is in the interest of reducing code footprint,
+   * in that the atexit() overhead is removed when it's not needed.
+   */
+
+  ALT_LOG_PRINT_BOOT("[alt_main.c] Calling atexit.\r\n");
+  atexit (_do_dtors);
+    8f6c:	01000074 	movhi	r4,1
+    8f70:	21258d04 	addi	r4,r4,-27084
+    8f74:	0009fdc0 	call	9fdc <atexit>
+  ALT_LOG_PRINT_BOOT("[alt_main.c] Calling main.\r\n");
+
+#ifdef ALT_NO_EXIT
+  main (alt_argc, alt_argv, alt_envp);
+#else
+  result = main (alt_argc, alt_argv, alt_envp);
+    8f78:	d0a0c717 	ldw	r2,-31972(gp)
+    8f7c:	d0e0c817 	ldw	r3,-31968(gp)
+    8f80:	d120c917 	ldw	r4,-31964(gp)
+    8f84:	200d883a 	mov	r6,r4
+    8f88:	180b883a 	mov	r5,r3
+    8f8c:	1009883a 	mov	r4,r2
+    8f90:	00089880 	call	8988 <main>
+    8f94:	e0bfff15 	stw	r2,-4(fp)
+  close(STDOUT_FILENO);
+    8f98:	01000044 	movi	r4,1
+    8f9c:	00093d00 	call	93d0 <close>
+  exit (result);
+    8fa0:	e13fff17 	ldw	r4,-4(fp)
+    8fa4:	0009ff00 	call	9ff0 <exit>
+
+00008fa8 <alt_dev_reg>:
+ */
+
+extern int alt_fs_reg  (alt_dev* dev); 
+
+static ALT_INLINE int alt_dev_reg (alt_dev* dev)
+{
+    8fa8:	defffd04 	addi	sp,sp,-12
+    8fac:	dfc00215 	stw	ra,8(sp)
+    8fb0:	df000115 	stw	fp,4(sp)
+    8fb4:	df000104 	addi	fp,sp,4
+    8fb8:	e13fff15 	stw	r4,-4(fp)
+  extern alt_llist alt_dev_list;
+
+  return alt_dev_llist_insert ((alt_dev_llist*) dev, &alt_dev_list);
+    8fbc:	d1600304 	addi	r5,gp,-32756
+    8fc0:	e13fff17 	ldw	r4,-4(fp)
+    8fc4:	00095300 	call	9530 <alt_dev_llist_insert>
+}
+    8fc8:	e037883a 	mov	sp,fp
+    8fcc:	dfc00117 	ldw	ra,4(sp)
+    8fd0:	df000017 	ldw	fp,0(sp)
+    8fd4:	dec00204 	addi	sp,sp,8
+    8fd8:	f800283a 	ret
+
+00008fdc <alt_irq_init>:
+ * The "base" parameter is ignored and only
+ * present for backwards-compatibility.
+ */
+
+void alt_irq_init ( const void* base )
+{
+    8fdc:	defffd04 	addi	sp,sp,-12
+    8fe0:	dfc00215 	stw	ra,8(sp)
+    8fe4:	df000115 	stw	fp,4(sp)
+    8fe8:	df000104 	addi	fp,sp,4
+    8fec:	e13fff15 	stw	r4,-4(fp)
+    ALTERA_NIOS2_GEN2_IRQ_INIT ( NIOS2_GEN2_0, nios2_gen2_0);
+    8ff0:	0009d5c0 	call	9d5c <altera_nios2_gen2_irq_init>
+ * alt_irq_cpu_enable_interrupts() enables the CPU to start taking interrupts.
+ */
+static ALT_INLINE void ALT_ALWAYS_INLINE 
+       alt_irq_cpu_enable_interrupts (void)
+{
+    NIOS2_WRITE_STATUS(NIOS2_STATUS_PIE_MSK
+    8ff4:	00800044 	movi	r2,1
+    8ff8:	1001703a 	wrctl	status,r2
+    alt_irq_cpu_enable_interrupts();
+}
+    8ffc:	0001883a 	nop
+    9000:	e037883a 	mov	sp,fp
+    9004:	dfc00117 	ldw	ra,4(sp)
+    9008:	df000017 	ldw	fp,0(sp)
+    900c:	dec00204 	addi	sp,sp,8
+    9010:	f800283a 	ret
+
+00009014 <alt_sys_init>:
+ * Initialize the non-interrupt controller devices.
+ * Called after alt_irq_init().
+ */
+
+void alt_sys_init( void )
+{
+    9014:	defffe04 	addi	sp,sp,-8
+    9018:	dfc00115 	stw	ra,4(sp)
+    901c:	df000015 	stw	fp,0(sp)
+    9020:	d839883a 	mov	fp,sp
+    ALTERA_AVALON_TIMER_INIT ( TIMER_0, timer_0);
+    9024:	01c0fa04 	movi	r7,1000
+    9028:	01800044 	movi	r6,1
+    902c:	000b883a 	mov	r5,zero
+    9030:	01000074 	movhi	r4,1
+    9034:	21040004 	addi	r4,r4,4096
+    9038:	00093180 	call	9318 <alt_avalon_timer_sc_init>
+    ALTERA_AVALON_JTAG_UART_INIT ( JTAG_UART_0, jtag_uart_0);
+    903c:	01000074 	movhi	r4,1
+    9040:	21290304 	addi	r4,r4,-23540
+    9044:	0008fa80 	call	8fa8 <alt_dev_reg>
+}
+    9048:	0001883a 	nop
+    904c:	e037883a 	mov	sp,fp
+    9050:	dfc00117 	ldw	ra,4(sp)
+    9054:	df000017 	ldw	fp,0(sp)
+    9058:	dec00204 	addi	sp,sp,8
+    905c:	f800283a 	ret
+
+00009060 <altera_avalon_jtag_uart_read_fd>:
+ *
+ */
+
+int 
+altera_avalon_jtag_uart_read_fd(alt_fd* fd, char* buffer, int space)
+{
+    9060:	defffa04 	addi	sp,sp,-24
+    9064:	dfc00515 	stw	ra,20(sp)
+    9068:	df000415 	stw	fp,16(sp)
+    906c:	df000404 	addi	fp,sp,16
+    9070:	e13ffd15 	stw	r4,-12(fp)
+    9074:	e17ffe15 	stw	r5,-8(fp)
+    9078:	e1bfff15 	stw	r6,-4(fp)
+    altera_avalon_jtag_uart_dev* dev = (altera_avalon_jtag_uart_dev*) fd->dev; 
+    907c:	e0bffd17 	ldw	r2,-12(fp)
+    9080:	10800017 	ldw	r2,0(r2)
+    9084:	e0bffc15 	stw	r2,-16(fp)
+
+    return altera_avalon_jtag_uart_read(&dev->state, buffer, space,
+    9088:	e0bffc17 	ldw	r2,-16(fp)
+    908c:	10c00a04 	addi	r3,r2,40
+    9090:	e0bffd17 	ldw	r2,-12(fp)
+    9094:	10800217 	ldw	r2,8(r2)
+    9098:	100f883a 	mov	r7,r2
+    909c:	e1bfff17 	ldw	r6,-4(fp)
+    90a0:	e17ffe17 	ldw	r5,-8(fp)
+    90a4:	1809883a 	mov	r4,r3
+    90a8:	00091200 	call	9120 <altera_avalon_jtag_uart_read>
+      fd->fd_flags);
+}
+    90ac:	e037883a 	mov	sp,fp
+    90b0:	dfc00117 	ldw	ra,4(sp)
+    90b4:	df000017 	ldw	fp,0(sp)
+    90b8:	dec00204 	addi	sp,sp,8
+    90bc:	f800283a 	ret
+
+000090c0 <altera_avalon_jtag_uart_write_fd>:
+
+int 
+altera_avalon_jtag_uart_write_fd(alt_fd* fd, const char* buffer, int space)
+{
+    90c0:	defffa04 	addi	sp,sp,-24
+    90c4:	dfc00515 	stw	ra,20(sp)
+    90c8:	df000415 	stw	fp,16(sp)
+    90cc:	df000404 	addi	fp,sp,16
+    90d0:	e13ffd15 	stw	r4,-12(fp)
+    90d4:	e17ffe15 	stw	r5,-8(fp)
+    90d8:	e1bfff15 	stw	r6,-4(fp)
+    altera_avalon_jtag_uart_dev* dev = (altera_avalon_jtag_uart_dev*) fd->dev; 
+    90dc:	e0bffd17 	ldw	r2,-12(fp)
+    90e0:	10800017 	ldw	r2,0(r2)
+    90e4:	e0bffc15 	stw	r2,-16(fp)
+
+    return altera_avalon_jtag_uart_write(&dev->state, buffer, space,
+    90e8:	e0bffc17 	ldw	r2,-16(fp)
+    90ec:	10c00a04 	addi	r3,r2,40
+    90f0:	e0bffd17 	ldw	r2,-12(fp)
+    90f4:	10800217 	ldw	r2,8(r2)
+    90f8:	100f883a 	mov	r7,r2
+    90fc:	e1bfff17 	ldw	r6,-4(fp)
+    9100:	e17ffe17 	ldw	r5,-8(fp)
+    9104:	1809883a 	mov	r4,r3
+    9108:	000920c0 	call	920c <altera_avalon_jtag_uart_write>
+      fd->fd_flags);
+}
+    910c:	e037883a 	mov	sp,fp
+    9110:	dfc00117 	ldw	ra,4(sp)
+    9114:	df000017 	ldw	fp,0(sp)
+    9118:	dec00204 	addi	sp,sp,8
+    911c:	f800283a 	ret
+
+00009120 <altera_avalon_jtag_uart_read>:
+ */
+
+int 
+altera_avalon_jtag_uart_read(altera_avalon_jtag_uart_state* sp, 
+  char* buffer, int space, int flags)
+{
+    9120:	defff704 	addi	sp,sp,-36
+    9124:	df000815 	stw	fp,32(sp)
+    9128:	df000804 	addi	fp,sp,32
+    912c:	e13ffc15 	stw	r4,-16(fp)
+    9130:	e17ffd15 	stw	r5,-12(fp)
+    9134:	e1bffe15 	stw	r6,-8(fp)
+    9138:	e1ffff15 	stw	r7,-4(fp)
+  unsigned int base = sp->base;
+    913c:	e0bffc17 	ldw	r2,-16(fp)
+    9140:	10800017 	ldw	r2,0(r2)
+    9144:	e0bff915 	stw	r2,-28(fp)
+
+  char * ptr = buffer;
+    9148:	e0bffd17 	ldw	r2,-12(fp)
+    914c:	e0bff815 	stw	r2,-32(fp)
+  char * end = buffer + space;
+    9150:	e0bffe17 	ldw	r2,-8(fp)
+    9154:	e0fffd17 	ldw	r3,-12(fp)
+    9158:	1885883a 	add	r2,r3,r2
+    915c:	e0bffa15 	stw	r2,-24(fp)
+
+  while (ptr < end)
+    9160:	00001206 	br	91ac <altera_avalon_jtag_uart_read+0x8c>
+  {
+    unsigned int data = IORD_ALTERA_AVALON_JTAG_UART_DATA(base);
+    9164:	e0bff917 	ldw	r2,-28(fp)
+    9168:	10800037 	ldwio	r2,0(r2)
+    916c:	e0bffb15 	stw	r2,-20(fp)
+
+    if (data & ALTERA_AVALON_JTAG_UART_DATA_RVALID_MSK)
+    9170:	e0bffb17 	ldw	r2,-20(fp)
+    9174:	10a0000c 	andi	r2,r2,32768
+    9178:	10000626 	beq	r2,zero,9194 <altera_avalon_jtag_uart_read+0x74>
+      *ptr++ = (data & ALTERA_AVALON_JTAG_UART_DATA_DATA_MSK) >> ALTERA_AVALON_JTAG_UART_DATA_DATA_OFST;
+    917c:	e0bff817 	ldw	r2,-32(fp)
+    9180:	10c00044 	addi	r3,r2,1
+    9184:	e0fff815 	stw	r3,-32(fp)
+    9188:	e0fffb17 	ldw	r3,-20(fp)
+    918c:	10c00005 	stb	r3,0(r2)
+    9190:	00000606 	br	91ac <altera_avalon_jtag_uart_read+0x8c>
+    else if (ptr != buffer)
+    9194:	e0fff817 	ldw	r3,-32(fp)
+    9198:	e0bffd17 	ldw	r2,-12(fp)
+    919c:	1880071e 	bne	r3,r2,91bc <altera_avalon_jtag_uart_read+0x9c>
+      break;
+    else if(flags & O_NONBLOCK)
+    91a0:	e0bfff17 	ldw	r2,-4(fp)
+    91a4:	1090000c 	andi	r2,r2,16384
+    91a8:	1000061e 	bne	r2,zero,91c4 <altera_avalon_jtag_uart_read+0xa4>
+  unsigned int base = sp->base;
+
+  char * ptr = buffer;
+  char * end = buffer + space;
+
+  while (ptr < end)
+    91ac:	e0fff817 	ldw	r3,-32(fp)
+    91b0:	e0bffa17 	ldw	r2,-24(fp)
+    91b4:	18bfeb36 	bltu	r3,r2,9164 <_gp+0xffff6aa4>
+    91b8:	00000306 	br	91c8 <altera_avalon_jtag_uart_read+0xa8>
+    unsigned int data = IORD_ALTERA_AVALON_JTAG_UART_DATA(base);
+
+    if (data & ALTERA_AVALON_JTAG_UART_DATA_RVALID_MSK)
+      *ptr++ = (data & ALTERA_AVALON_JTAG_UART_DATA_DATA_MSK) >> ALTERA_AVALON_JTAG_UART_DATA_DATA_OFST;
+    else if (ptr != buffer)
+      break;
+    91bc:	0001883a 	nop
+    91c0:	00000106 	br	91c8 <altera_avalon_jtag_uart_read+0xa8>
+    else if(flags & O_NONBLOCK)
+      break;   
+    91c4:	0001883a 	nop
+    
+  }
+
+  if (ptr != buffer)
+    91c8:	e0fff817 	ldw	r3,-32(fp)
+    91cc:	e0bffd17 	ldw	r2,-12(fp)
+    91d0:	18800426 	beq	r3,r2,91e4 <altera_avalon_jtag_uart_read+0xc4>
+    return ptr - buffer;
+    91d4:	e0fff817 	ldw	r3,-32(fp)
+    91d8:	e0bffd17 	ldw	r2,-12(fp)
+    91dc:	1885c83a 	sub	r2,r3,r2
+    91e0:	00000606 	br	91fc <altera_avalon_jtag_uart_read+0xdc>
+  else if (flags & O_NONBLOCK)
+    91e4:	e0bfff17 	ldw	r2,-4(fp)
+    91e8:	1090000c 	andi	r2,r2,16384
+    91ec:	10000226 	beq	r2,zero,91f8 <altera_avalon_jtag_uart_read+0xd8>
+    return -EWOULDBLOCK;
+    91f0:	00bffd44 	movi	r2,-11
+    91f4:	00000106 	br	91fc <altera_avalon_jtag_uart_read+0xdc>
+  else
+    return -EIO;
+    91f8:	00bffec4 	movi	r2,-5
+}
+    91fc:	e037883a 	mov	sp,fp
+    9200:	df000017 	ldw	fp,0(sp)
+    9204:	dec00104 	addi	sp,sp,4
+    9208:	f800283a 	ret
+
+0000920c <altera_avalon_jtag_uart_write>:
+ * one FIFOs worth of data.  But you said you didn't want to use interrupts :-)
+ */
+
+int altera_avalon_jtag_uart_write(altera_avalon_jtag_uart_state* sp, 
+  const char * ptr, int count, int flags)
+{
+    920c:	defff904 	addi	sp,sp,-28
+    9210:	df000615 	stw	fp,24(sp)
+    9214:	df000604 	addi	fp,sp,24
+    9218:	e13ffc15 	stw	r4,-16(fp)
+    921c:	e17ffd15 	stw	r5,-12(fp)
+    9220:	e1bffe15 	stw	r6,-8(fp)
+    9224:	e1ffff15 	stw	r7,-4(fp)
+  unsigned int base = sp->base;
+    9228:	e0bffc17 	ldw	r2,-16(fp)
+    922c:	10800017 	ldw	r2,0(r2)
+    9230:	e0bffa15 	stw	r2,-24(fp)
+
+  const char * end = ptr + count;
+    9234:	e0bffe17 	ldw	r2,-8(fp)
+    9238:	e0fffd17 	ldw	r3,-12(fp)
+    923c:	1885883a 	add	r2,r3,r2
+    9240:	e0bffb15 	stw	r2,-20(fp)
+
+  while (ptr < end)
+    9244:	00000e06 	br	9280 <altera_avalon_jtag_uart_write+0x74>
+    if ((IORD_ALTERA_AVALON_JTAG_UART_CONTROL(base) & ALTERA_AVALON_JTAG_UART_CONTROL_WSPACE_MSK) != 0)
+    9248:	e0bffa17 	ldw	r2,-24(fp)
+    924c:	10800104 	addi	r2,r2,4
+    9250:	10800037 	ldwio	r2,0(r2)
+    9254:	10bfffec 	andhi	r2,r2,65535
+    9258:	10000926 	beq	r2,zero,9280 <altera_avalon_jtag_uart_write+0x74>
+      IOWR_ALTERA_AVALON_JTAG_UART_DATA(base, *ptr++);
+    925c:	e0fffa17 	ldw	r3,-24(fp)
+    9260:	e0bffd17 	ldw	r2,-12(fp)
+    9264:	11000044 	addi	r4,r2,1
+    9268:	e13ffd15 	stw	r4,-12(fp)
+    926c:	10800003 	ldbu	r2,0(r2)
+    9270:	10803fcc 	andi	r2,r2,255
+    9274:	1080201c 	xori	r2,r2,128
+    9278:	10bfe004 	addi	r2,r2,-128
+    927c:	18800035 	stwio	r2,0(r3)
+{
+  unsigned int base = sp->base;
+
+  const char * end = ptr + count;
+
+  while (ptr < end)
+    9280:	e0fffd17 	ldw	r3,-12(fp)
+    9284:	e0bffb17 	ldw	r2,-20(fp)
+    9288:	18bfef36 	bltu	r3,r2,9248 <_gp+0xffff6b88>
+    if ((IORD_ALTERA_AVALON_JTAG_UART_CONTROL(base) & ALTERA_AVALON_JTAG_UART_CONTROL_WSPACE_MSK) != 0)
+      IOWR_ALTERA_AVALON_JTAG_UART_DATA(base, *ptr++);
+
+  return count;
+    928c:	e0bffe17 	ldw	r2,-8(fp)
+}
+    9290:	e037883a 	mov	sp,fp
+    9294:	df000017 	ldw	fp,0(sp)
+    9298:	dec00104 	addi	sp,sp,4
+    929c:	f800283a 	ret
+
+000092a0 <alt_avalon_timer_sc_irq>:
+#ifdef ALT_ENHANCED_INTERRUPT_API_PRESENT
+static void alt_avalon_timer_sc_irq (void* base)
+#else
+static void alt_avalon_timer_sc_irq (void* base, alt_u32 id)
+#endif
+{
+    92a0:	defffa04 	addi	sp,sp,-24
+    92a4:	dfc00515 	stw	ra,20(sp)
+    92a8:	df000415 	stw	fp,16(sp)
+    92ac:	df000404 	addi	fp,sp,16
+    92b0:	e13fff15 	stw	r4,-4(fp)
+  alt_irq_context cpu_sr;
+  
+  /* clear the interrupt */
+  IOWR_ALTERA_AVALON_TIMER_STATUS (base, 0);
+    92b4:	0007883a 	mov	r3,zero
+    92b8:	e0bfff17 	ldw	r2,-4(fp)
+    92bc:	10c00035 	stwio	r3,0(r2)
+  /* 
+   * Dummy read to ensure IRQ is negated before the ISR returns.
+   * The control register is read because reading the status
+   * register has side-effects per the register map documentation.
+   */
+  IORD_ALTERA_AVALON_TIMER_CONTROL (base);
+    92c0:	e0bfff17 	ldw	r2,-4(fp)
+    92c4:	10800104 	addi	r2,r2,4
+    92c8:	10800037 	ldwio	r2,0(r2)
+static ALT_INLINE alt_irq_context ALT_ALWAYS_INLINE 
+       alt_irq_disable_all (void)
+{
+  alt_irq_context context;
+
+  NIOS2_READ_STATUS (context);
+    92cc:	0005303a 	rdctl	r2,status
+    92d0:	e0bffd15 	stw	r2,-12(fp)
+
+  NIOS2_WRITE_STATUS (context & ~NIOS2_STATUS_PIE_MSK);
+    92d4:	e0fffd17 	ldw	r3,-12(fp)
+    92d8:	00bfff84 	movi	r2,-2
+    92dc:	1884703a 	and	r2,r3,r2
+    92e0:	1001703a 	wrctl	status,r2
+  
+  return context;
+    92e4:	e0bffd17 	ldw	r2,-12(fp)
+
+  /* 
+   * Notify the system of a clock tick. disable interrupts 
+   * during this time to safely support ISR preemption
+   */
+  cpu_sr = alt_irq_disable_all();
+    92e8:	e0bffc15 	stw	r2,-16(fp)
+  alt_tick ();
+    92ec:	0009c540 	call	9c54 <alt_tick>
+    92f0:	e0bffc17 	ldw	r2,-16(fp)
+    92f4:	e0bffe15 	stw	r2,-8(fp)
+  status &= ~NIOS2_STATUS_PIE_MSK;
+  status |= (context & NIOS2_STATUS_PIE_MSK);
+  
+  NIOS2_WRITE_STATUS (status);
+#else
+  NIOS2_WRITE_STATUS (context);
+    92f8:	e0bffe17 	ldw	r2,-8(fp)
+    92fc:	1001703a 	wrctl	status,r2
+  alt_irq_enable_all(cpu_sr);
+}
+    9300:	0001883a 	nop
+    9304:	e037883a 	mov	sp,fp
+    9308:	dfc00117 	ldw	ra,4(sp)
+    930c:	df000017 	ldw	fp,0(sp)
+    9310:	dec00204 	addi	sp,sp,8
+    9314:	f800283a 	ret
+
+00009318 <alt_avalon_timer_sc_init>:
+ * auto-generated alt_sys_init() function.
+ */
+
+void alt_avalon_timer_sc_init (void* base, alt_u32 irq_controller_id, 
+                                alt_u32 irq, alt_u32 freq)
+{
+    9318:	defff804 	addi	sp,sp,-32
+    931c:	dfc00715 	stw	ra,28(sp)
+    9320:	df000615 	stw	fp,24(sp)
+    9324:	df000604 	addi	fp,sp,24
+    9328:	e13ffc15 	stw	r4,-16(fp)
+    932c:	e17ffd15 	stw	r5,-12(fp)
+    9330:	e1bffe15 	stw	r6,-8(fp)
+    9334:	e1ffff15 	stw	r7,-4(fp)
+    9338:	e0bfff17 	ldw	r2,-4(fp)
+    933c:	e0bffb15 	stw	r2,-20(fp)
+ * in order to initialise the value of the clock frequency.
+ */
+
+static ALT_INLINE int ALT_ALWAYS_INLINE alt_sysclk_init (alt_u32 nticks)
+{
+  if (! _alt_tick_rate)
+    9340:	d0a0cb17 	ldw	r2,-31956(gp)
+    9344:	1000021e 	bne	r2,zero,9350 <alt_avalon_timer_sc_init+0x38>
+  {
+    _alt_tick_rate = nticks;
+    9348:	e0bffb17 	ldw	r2,-20(fp)
+    934c:	d0a0cb15 	stw	r2,-31956(gp)
+  
+  alt_sysclk_init (freq);
+  
+  /* set to free running mode */
+  
+  IOWR_ALTERA_AVALON_TIMER_CONTROL (base, 
+    9350:	e0bffc17 	ldw	r2,-16(fp)
+    9354:	10800104 	addi	r2,r2,4
+    9358:	00c001c4 	movi	r3,7
+    935c:	10c00035 	stwio	r3,0(r2)
+            ALTERA_AVALON_TIMER_CONTROL_CONT_MSK |
+            ALTERA_AVALON_TIMER_CONTROL_START_MSK);
+
+  /* register the interrupt handler, and enable the interrupt */
+#ifdef ALT_ENHANCED_INTERRUPT_API_PRESENT
+  alt_ic_isr_register(irq_controller_id, irq, alt_avalon_timer_sc_irq, 
+    9360:	d8000015 	stw	zero,0(sp)
+    9364:	e1fffc17 	ldw	r7,-16(fp)
+    9368:	01800074 	movhi	r6,1
+    936c:	31a4a804 	addi	r6,r6,-28000
+    9370:	e17ffe17 	ldw	r5,-8(fp)
+    9374:	e13ffd17 	ldw	r4,-12(fp)
+    9378:	0008ba00 	call	8ba0 <alt_ic_isr_register>
+                      base, NULL);
+#else
+  alt_irq_register (irq, base, alt_avalon_timer_sc_irq);
+#endif  
+}
+    937c:	0001883a 	nop
+    9380:	e037883a 	mov	sp,fp
+    9384:	dfc00117 	ldw	ra,4(sp)
+    9388:	df000017 	ldw	fp,0(sp)
+    938c:	dec00204 	addi	sp,sp,8
+    9390:	f800283a 	ret
+
+00009394 <alt_get_errno>:
+#undef errno
+
+extern int errno;
+
+static ALT_INLINE int* alt_get_errno(void)
+{
+    9394:	defffe04 	addi	sp,sp,-8
+    9398:	dfc00115 	stw	ra,4(sp)
+    939c:	df000015 	stw	fp,0(sp)
+    93a0:	d839883a 	mov	fp,sp
+  return ((alt_errno) ? alt_errno() : &errno);
+    93a4:	d0a00617 	ldw	r2,-32744(gp)
+    93a8:	10000326 	beq	r2,zero,93b8 <alt_get_errno+0x24>
+    93ac:	d0a00617 	ldw	r2,-32744(gp)
+    93b0:	103ee83a 	callr	r2
+    93b4:	00000106 	br	93bc <alt_get_errno+0x28>
+    93b8:	d0a0cd04 	addi	r2,gp,-31948
+}
+    93bc:	e037883a 	mov	sp,fp
+    93c0:	dfc00117 	ldw	ra,4(sp)
+    93c4:	df000017 	ldw	fp,0(sp)
+    93c8:	dec00204 	addi	sp,sp,8
+    93cc:	f800283a 	ret
+
+000093d0 <close>:
+ *
+ * ALT_CLOSE is mapped onto the close() system call in alt_syscall.h
+ */
+ 
+int ALT_CLOSE (int fildes)
+{
+    93d0:	defffb04 	addi	sp,sp,-20
+    93d4:	dfc00415 	stw	ra,16(sp)
+    93d8:	df000315 	stw	fp,12(sp)
+    93dc:	df000304 	addi	fp,sp,12
+    93e0:	e13fff15 	stw	r4,-4(fp)
+   * A common error case is that when the file descriptor was created, the call
+   * to open() failed resulting in a negative file descriptor. This is trapped
+   * below so that we don't try and process an invalid file descriptor.
+   */
+
+  fd = (fildes < 0) ? NULL : &alt_fd_list[fildes];
+    93e4:	e0bfff17 	ldw	r2,-4(fp)
+    93e8:	10000816 	blt	r2,zero,940c <close+0x3c>
+    93ec:	01400304 	movi	r5,12
+    93f0:	e13fff17 	ldw	r4,-4(fp)
+    93f4:	000a3440 	call	a344 <__mulsi3>
+    93f8:	1007883a 	mov	r3,r2
+    93fc:	00800074 	movhi	r2,1
+    9400:	10a91804 	addi	r2,r2,-23456
+    9404:	1885883a 	add	r2,r3,r2
+    9408:	00000106 	br	9410 <close+0x40>
+    940c:	0005883a 	mov	r2,zero
+    9410:	e0bffd15 	stw	r2,-12(fp)
+
+  if (fd)
+    9414:	e0bffd17 	ldw	r2,-12(fp)
+    9418:	10001926 	beq	r2,zero,9480 <close+0xb0>
+    /*
+     * If the associated file system/device has a close function, call it so 
+     * that any necessary cleanup code can run.
+     */
+
+    rval = (fd->dev->close) ? fd->dev->close(fd) : 0;
+    941c:	e0bffd17 	ldw	r2,-12(fp)
+    9420:	10800017 	ldw	r2,0(r2)
+    9424:	10800417 	ldw	r2,16(r2)
+    9428:	10000626 	beq	r2,zero,9444 <close+0x74>
+    942c:	e0bffd17 	ldw	r2,-12(fp)
+    9430:	10800017 	ldw	r2,0(r2)
+    9434:	10800417 	ldw	r2,16(r2)
+    9438:	e13ffd17 	ldw	r4,-12(fp)
+    943c:	103ee83a 	callr	r2
+    9440:	00000106 	br	9448 <close+0x78>
+    9444:	0005883a 	mov	r2,zero
+    9448:	e0bffe15 	stw	r2,-8(fp)
+
+    /* Free the file descriptor structure and return. */
+
+    alt_release_fd (fildes);
+    944c:	e13fff17 	ldw	r4,-4(fp)
+    9450:	0009b340 	call	9b34 <alt_release_fd>
+    if (rval < 0)
+    9454:	e0bffe17 	ldw	r2,-8(fp)
+    9458:	1000070e 	bge	r2,zero,9478 <close+0xa8>
+    {
+      ALT_ERRNO = -rval;
+    945c:	00093940 	call	9394 <alt_get_errno>
+    9460:	1007883a 	mov	r3,r2
+    9464:	e0bffe17 	ldw	r2,-8(fp)
+    9468:	0085c83a 	sub	r2,zero,r2
+    946c:	18800015 	stw	r2,0(r3)
+      return -1;
+    9470:	00bfffc4 	movi	r2,-1
+    9474:	00000706 	br	9494 <close+0xc4>
+    }
+    return 0;
+    9478:	0005883a 	mov	r2,zero
+    947c:	00000506 	br	9494 <close+0xc4>
+  }
+  else
+  {
+    ALT_ERRNO = EBADFD;
+    9480:	00093940 	call	9394 <alt_get_errno>
+    9484:	1007883a 	mov	r3,r2
+    9488:	00801444 	movi	r2,81
+    948c:	18800015 	stw	r2,0(r3)
+    return -1;
+    9490:	00bfffc4 	movi	r2,-1
+  }
+}
+    9494:	e037883a 	mov	sp,fp
+    9498:	dfc00117 	ldw	ra,4(sp)
+    949c:	df000017 	ldw	fp,0(sp)
+    94a0:	dec00204 	addi	sp,sp,8
+    94a4:	f800283a 	ret
+
+000094a8 <alt_dcache_flush_all>:
+/*
+ * alt_dcache_flush_all() is called to flush the entire data cache.
+ */
+
+void alt_dcache_flush_all (void)
+{
+    94a8:	deffff04 	addi	sp,sp,-4
+    94ac:	df000015 	stw	fp,0(sp)
+    94b0:	d839883a 	mov	fp,sp
+  for (i = (char*) 0; i < (char*) NIOS2_DCACHE_SIZE; i+= NIOS2_DCACHE_LINE_SIZE)
+  { 
+    __asm__ volatile ("flushd (%0)" :: "r" (i));
+  }
+#endif /* NIOS2_DCACHE_SIZE > 0 */
+}
+    94b4:	0001883a 	nop
+    94b8:	e037883a 	mov	sp,fp
+    94bc:	df000017 	ldw	fp,0(sp)
+    94c0:	dec00104 	addi	sp,sp,4
+    94c4:	f800283a 	ret
+
+000094c8 <alt_dev_null_write>:
+ * by the alt_dev_null device. It simple discards all data passed to it, and
+ * indicates that the data has been successfully transmitted.
+ */
+
+static int alt_dev_null_write (alt_fd* fd, const char* ptr, int len)
+{
+    94c8:	defffc04 	addi	sp,sp,-16
+    94cc:	df000315 	stw	fp,12(sp)
+    94d0:	df000304 	addi	fp,sp,12
+    94d4:	e13ffd15 	stw	r4,-12(fp)
+    94d8:	e17ffe15 	stw	r5,-8(fp)
+    94dc:	e1bfff15 	stw	r6,-4(fp)
+  return len;
+    94e0:	e0bfff17 	ldw	r2,-4(fp)
+}
+    94e4:	e037883a 	mov	sp,fp
+    94e8:	df000017 	ldw	fp,0(sp)
+    94ec:	dec00104 	addi	sp,sp,4
+    94f0:	f800283a 	ret
+
+000094f4 <alt_get_errno>:
+#undef errno
+
+extern int errno;
+
+static ALT_INLINE int* alt_get_errno(void)
+{
+    94f4:	defffe04 	addi	sp,sp,-8
+    94f8:	dfc00115 	stw	ra,4(sp)
+    94fc:	df000015 	stw	fp,0(sp)
+    9500:	d839883a 	mov	fp,sp
+  return ((alt_errno) ? alt_errno() : &errno);
+    9504:	d0a00617 	ldw	r2,-32744(gp)
+    9508:	10000326 	beq	r2,zero,9518 <alt_get_errno+0x24>
+    950c:	d0a00617 	ldw	r2,-32744(gp)
+    9510:	103ee83a 	callr	r2
+    9514:	00000106 	br	951c <alt_get_errno+0x28>
+    9518:	d0a0cd04 	addi	r2,gp,-31948
+}
+    951c:	e037883a 	mov	sp,fp
+    9520:	dfc00117 	ldw	ra,4(sp)
+    9524:	df000017 	ldw	fp,0(sp)
+    9528:	dec00204 	addi	sp,sp,8
+    952c:	f800283a 	ret
+
+00009530 <alt_dev_llist_insert>:
+/*
+ *
+ */
+
+int alt_dev_llist_insert (alt_dev_llist* dev, alt_llist* list)
+{
+    9530:	defffa04 	addi	sp,sp,-24
+    9534:	dfc00515 	stw	ra,20(sp)
+    9538:	df000415 	stw	fp,16(sp)
+    953c:	df000404 	addi	fp,sp,16
+    9540:	e13ffe15 	stw	r4,-8(fp)
+    9544:	e17fff15 	stw	r5,-4(fp)
+  /*
+   * check that the device exists, and that it has a valid name.
+   */
+
+  if (!dev || !dev->name)
+    9548:	e0bffe17 	ldw	r2,-8(fp)
+    954c:	10000326 	beq	r2,zero,955c <alt_dev_llist_insert+0x2c>
+    9550:	e0bffe17 	ldw	r2,-8(fp)
+    9554:	10800217 	ldw	r2,8(r2)
+    9558:	1000061e 	bne	r2,zero,9574 <alt_dev_llist_insert+0x44>
+  {
+    ALT_ERRNO = EINVAL;
+    955c:	00094f40 	call	94f4 <alt_get_errno>
+    9560:	1007883a 	mov	r3,r2
+    9564:	00800584 	movi	r2,22
+    9568:	18800015 	stw	r2,0(r3)
+    return -EINVAL;
+    956c:	00bffa84 	movi	r2,-22
+    9570:	00001306 	br	95c0 <alt_dev_llist_insert+0x90>
+  
+  /*
+   * register the device.
+   */
+  
+  alt_llist_insert(list, &dev->llist);
+    9574:	e0bffe17 	ldw	r2,-8(fp)
+    9578:	e0ffff17 	ldw	r3,-4(fp)
+    957c:	e0fffc15 	stw	r3,-16(fp)
+    9580:	e0bffd15 	stw	r2,-12(fp)
+ */
+
+static ALT_INLINE void ALT_ALWAYS_INLINE alt_llist_insert(alt_llist* list, 
+                alt_llist* entry)
+{
+  entry->previous = list;
+    9584:	e0bffd17 	ldw	r2,-12(fp)
+    9588:	e0fffc17 	ldw	r3,-16(fp)
+    958c:	10c00115 	stw	r3,4(r2)
+  entry->next     = list->next;
+    9590:	e0bffc17 	ldw	r2,-16(fp)
+    9594:	10c00017 	ldw	r3,0(r2)
+    9598:	e0bffd17 	ldw	r2,-12(fp)
+    959c:	10c00015 	stw	r3,0(r2)
+
+  list->next->previous = entry;
+    95a0:	e0bffc17 	ldw	r2,-16(fp)
+    95a4:	10800017 	ldw	r2,0(r2)
+    95a8:	e0fffd17 	ldw	r3,-12(fp)
+    95ac:	10c00115 	stw	r3,4(r2)
+  list->next           = entry;
+    95b0:	e0bffc17 	ldw	r2,-16(fp)
+    95b4:	e0fffd17 	ldw	r3,-12(fp)
+    95b8:	10c00015 	stw	r3,0(r2)
+
+  return 0;  
+    95bc:	0005883a 	mov	r2,zero
+}
+    95c0:	e037883a 	mov	sp,fp
+    95c4:	dfc00117 	ldw	ra,4(sp)
+    95c8:	df000017 	ldw	fp,0(sp)
+    95cc:	dec00204 	addi	sp,sp,8
+    95d0:	f800283a 	ret
+
+000095d4 <_do_ctors>:
+/*
+ * Run the C++ static constructors.
+ */
+
+void _do_ctors(void)
+{
+    95d4:	defffd04 	addi	sp,sp,-12
+    95d8:	dfc00215 	stw	ra,8(sp)
+    95dc:	df000115 	stw	fp,4(sp)
+    95e0:	df000104 	addi	fp,sp,4
+  constructor* ctor;
+
+  for (ctor = &__CTOR_END__[-1]; ctor >= __CTOR_LIST__; ctor--)
+    95e4:	00800074 	movhi	r2,1
+    95e8:	10a8e704 	addi	r2,r2,-23652
+    95ec:	e0bfff15 	stw	r2,-4(fp)
+    95f0:	00000606 	br	960c <_do_ctors+0x38>
+        (*ctor) (); 
+    95f4:	e0bfff17 	ldw	r2,-4(fp)
+    95f8:	10800017 	ldw	r2,0(r2)
+    95fc:	103ee83a 	callr	r2
+
+void _do_ctors(void)
+{
+  constructor* ctor;
+
+  for (ctor = &__CTOR_END__[-1]; ctor >= __CTOR_LIST__; ctor--)
+    9600:	e0bfff17 	ldw	r2,-4(fp)
+    9604:	10bfff04 	addi	r2,r2,-4
+    9608:	e0bfff15 	stw	r2,-4(fp)
+    960c:	e0ffff17 	ldw	r3,-4(fp)
+    9610:	00800074 	movhi	r2,1
+    9614:	10a8e804 	addi	r2,r2,-23648
+    9618:	18bff62e 	bgeu	r3,r2,95f4 <_gp+0xffff6f34>
+        (*ctor) (); 
+}
+    961c:	0001883a 	nop
+    9620:	e037883a 	mov	sp,fp
+    9624:	dfc00117 	ldw	ra,4(sp)
+    9628:	df000017 	ldw	fp,0(sp)
+    962c:	dec00204 	addi	sp,sp,8
+    9630:	f800283a 	ret
+
+00009634 <_do_dtors>:
+/*
+ * Run the C++ static destructors.
+ */
+
+void _do_dtors(void)
+{
+    9634:	defffd04 	addi	sp,sp,-12
+    9638:	dfc00215 	stw	ra,8(sp)
+    963c:	df000115 	stw	fp,4(sp)
+    9640:	df000104 	addi	fp,sp,4
+  destructor* dtor;
+
+  for (dtor = &__DTOR_END__[-1]; dtor >= __DTOR_LIST__; dtor--)
+    9644:	00800074 	movhi	r2,1
+    9648:	10a8e704 	addi	r2,r2,-23652
+    964c:	e0bfff15 	stw	r2,-4(fp)
+    9650:	00000606 	br	966c <_do_dtors+0x38>
+        (*dtor) (); 
+    9654:	e0bfff17 	ldw	r2,-4(fp)
+    9658:	10800017 	ldw	r2,0(r2)
+    965c:	103ee83a 	callr	r2
+
+void _do_dtors(void)
+{
+  destructor* dtor;
+
+  for (dtor = &__DTOR_END__[-1]; dtor >= __DTOR_LIST__; dtor--)
+    9660:	e0bfff17 	ldw	r2,-4(fp)
+    9664:	10bfff04 	addi	r2,r2,-4
+    9668:	e0bfff15 	stw	r2,-4(fp)
+    966c:	e0ffff17 	ldw	r3,-4(fp)
+    9670:	00800074 	movhi	r2,1
+    9674:	10a8e804 	addi	r2,r2,-23648
+    9678:	18bff62e 	bgeu	r3,r2,9654 <_gp+0xffff6f94>
+        (*dtor) (); 
+}
+    967c:	0001883a 	nop
+    9680:	e037883a 	mov	sp,fp
+    9684:	dfc00117 	ldw	ra,4(sp)
+    9688:	df000017 	ldw	fp,0(sp)
+    968c:	dec00204 	addi	sp,sp,8
+    9690:	f800283a 	ret
+
+00009694 <alt_icache_flush_all>:
+/*
+ * alt_icache_flush_all() is called to flush the entire instruction cache.
+ */
+
+void alt_icache_flush_all (void)
+{
+    9694:	deffff04 	addi	sp,sp,-4
+    9698:	df000015 	stw	fp,0(sp)
+    969c:	d839883a 	mov	fp,sp
+#if NIOS2_ICACHE_SIZE > 0
+  alt_icache_flush (0, NIOS2_ICACHE_SIZE);
+#endif
+}
+    96a0:	0001883a 	nop
+    96a4:	e037883a 	mov	sp,fp
+    96a8:	df000017 	ldw	fp,0(sp)
+    96ac:	dec00104 	addi	sp,sp,4
+    96b0:	f800283a 	ret
+
+000096b4 <alt_exception_cause_generated_bad_addr>:
+ * Return: 1: BADADDR (bad_addr argument to handler) is valid
+ *         0: BADADDR is not valid
+ */
+int 
+alt_exception_cause_generated_bad_addr(alt_exception_cause cause)
+{
+    96b4:	defffe04 	addi	sp,sp,-8
+    96b8:	df000115 	stw	fp,4(sp)
+    96bc:	df000104 	addi	fp,sp,4
+    96c0:	e13fff15 	stw	r4,-4(fp)
+  switch (cause) {
+    96c4:	e0bfff17 	ldw	r2,-4(fp)
+    96c8:	10bffe84 	addi	r2,r2,-6
+    96cc:	10c00428 	cmpgeui	r3,r2,16
+    96d0:	18001a1e 	bne	r3,zero,973c <alt_exception_cause_generated_bad_addr+0x88>
+    96d4:	100690ba 	slli	r3,r2,2
+    96d8:	00800074 	movhi	r2,1
+    96dc:	10a5bb04 	addi	r2,r2,-26900
+    96e0:	1885883a 	add	r2,r3,r2
+    96e4:	10800017 	ldw	r2,0(r2)
+    96e8:	1000683a 	jmp	r2
+    96ec:	0000972c 	andhi	zero,zero,604
+    96f0:	0000972c 	andhi	zero,zero,604
+    96f4:	0000973c 	xorhi	zero,zero,604
+    96f8:	0000973c 	xorhi	zero,zero,604
+    96fc:	0000973c 	xorhi	zero,zero,604
+    9700:	0000972c 	andhi	zero,zero,604
+    9704:	00009734 	movhi	zero,604
+    9708:	0000973c 	xorhi	zero,zero,604
+    970c:	0000972c 	andhi	zero,zero,604
+    9710:	0000972c 	andhi	zero,zero,604
+    9714:	0000973c 	xorhi	zero,zero,604
+    9718:	0000972c 	andhi	zero,zero,604
+    971c:	00009734 	movhi	zero,604
+    9720:	0000973c 	xorhi	zero,zero,604
+    9724:	0000973c 	xorhi	zero,zero,604
+    9728:	0000972c 	andhi	zero,zero,604
+  case NIOS2_EXCEPTION_MISALIGNED_TARGET_PC:
+  case NIOS2_EXCEPTION_TLB_READ_PERM_VIOLATION:
+  case NIOS2_EXCEPTION_TLB_WRITE_PERM_VIOLATION:
+  case NIOS2_EXCEPTION_MPU_DATA_REGION_VIOLATION:
+  case NIOS2_EXCEPTION_ECC_DATA_ERR:
+    return 1;
+    972c:	00800044 	movi	r2,1
+    9730:	00000306 	br	9740 <alt_exception_cause_generated_bad_addr+0x8c>
+
+  case NIOS2_EXCEPTION_TLB_MISS:
+  case NIOS2_EXCEPTION_ECC_TLB_ERR:
+    return 0;
+    9734:	0005883a 	mov	r2,zero
+    9738:	00000106 	br	9740 <alt_exception_cause_generated_bad_addr+0x8c>
+
+  default:
+    return 0;
+    973c:	0005883a 	mov	r2,zero
+  }
+}
+    9740:	e037883a 	mov	sp,fp
+    9744:	df000017 	ldw	fp,0(sp)
+    9748:	dec00104 	addi	sp,sp,4
+    974c:	f800283a 	ret
+
+00009750 <alt_open_fd>:
+ * If the device can not be succesfully opened, then the input file descriptor
+ * remains unchanged.
+ */
+
+static void alt_open_fd(alt_fd* fd, const char* name, int flags, int mode)
+{
+    9750:	defff804 	addi	sp,sp,-32
+    9754:	dfc00715 	stw	ra,28(sp)
+    9758:	df000615 	stw	fp,24(sp)
+    975c:	dc000515 	stw	r16,20(sp)
+    9760:	df000604 	addi	fp,sp,24
+    9764:	e13ffb15 	stw	r4,-20(fp)
+    9768:	e17ffc15 	stw	r5,-16(fp)
+    976c:	e1bffd15 	stw	r6,-12(fp)
+    9770:	e1fffe15 	stw	r7,-8(fp)
+  int old;
+
+  old = open (name, flags, mode);
+    9774:	e1bffe17 	ldw	r6,-8(fp)
+    9778:	e17ffd17 	ldw	r5,-12(fp)
+    977c:	e13ffc17 	ldw	r4,-16(fp)
+    9780:	00099d80 	call	99d8 <open>
+    9784:	e0bffa15 	stw	r2,-24(fp)
+
+  if (old >= 0)
+    9788:	e0bffa17 	ldw	r2,-24(fp)
+    978c:	10002216 	blt	r2,zero,9818 <alt_open_fd+0xc8>
+  {
+    fd->dev      = alt_fd_list[old].dev;
+    9790:	04000074 	movhi	r16,1
+    9794:	84291804 	addi	r16,r16,-23456
+    9798:	e0bffa17 	ldw	r2,-24(fp)
+    979c:	01400304 	movi	r5,12
+    97a0:	1009883a 	mov	r4,r2
+    97a4:	000a3440 	call	a344 <__mulsi3>
+    97a8:	8085883a 	add	r2,r16,r2
+    97ac:	10c00017 	ldw	r3,0(r2)
+    97b0:	e0bffb17 	ldw	r2,-20(fp)
+    97b4:	10c00015 	stw	r3,0(r2)
+    fd->priv     = alt_fd_list[old].priv;
+    97b8:	04000074 	movhi	r16,1
+    97bc:	84291804 	addi	r16,r16,-23456
+    97c0:	e0bffa17 	ldw	r2,-24(fp)
+    97c4:	01400304 	movi	r5,12
+    97c8:	1009883a 	mov	r4,r2
+    97cc:	000a3440 	call	a344 <__mulsi3>
+    97d0:	8085883a 	add	r2,r16,r2
+    97d4:	10800104 	addi	r2,r2,4
+    97d8:	10c00017 	ldw	r3,0(r2)
+    97dc:	e0bffb17 	ldw	r2,-20(fp)
+    97e0:	10c00115 	stw	r3,4(r2)
+    fd->fd_flags = alt_fd_list[old].fd_flags;
+    97e4:	04000074 	movhi	r16,1
+    97e8:	84291804 	addi	r16,r16,-23456
+    97ec:	e0bffa17 	ldw	r2,-24(fp)
+    97f0:	01400304 	movi	r5,12
+    97f4:	1009883a 	mov	r4,r2
+    97f8:	000a3440 	call	a344 <__mulsi3>
+    97fc:	8085883a 	add	r2,r16,r2
+    9800:	10800204 	addi	r2,r2,8
+    9804:	10c00017 	ldw	r3,0(r2)
+    9808:	e0bffb17 	ldw	r2,-20(fp)
+    980c:	10c00215 	stw	r3,8(r2)
+
+    alt_release_fd (old);
+    9810:	e13ffa17 	ldw	r4,-24(fp)
+    9814:	0009b340 	call	9b34 <alt_release_fd>
+  }
+} 
+    9818:	0001883a 	nop
+    981c:	e6ffff04 	addi	sp,fp,-4
+    9820:	dfc00217 	ldw	ra,8(sp)
+    9824:	df000117 	ldw	fp,4(sp)
+    9828:	dc000017 	ldw	r16,0(sp)
+    982c:	dec00304 	addi	sp,sp,12
+    9830:	f800283a 	ret
+
+00009834 <alt_io_redirect>:
+ */
+ 
+void alt_io_redirect(const char* stdout_dev, 
+                     const char* stdin_dev, 
+                     const char* stderr_dev)
+{
+    9834:	defffb04 	addi	sp,sp,-20
+    9838:	dfc00415 	stw	ra,16(sp)
+    983c:	df000315 	stw	fp,12(sp)
+    9840:	df000304 	addi	fp,sp,12
+    9844:	e13ffd15 	stw	r4,-12(fp)
+    9848:	e17ffe15 	stw	r5,-8(fp)
+    984c:	e1bfff15 	stw	r6,-4(fp)
+  /* Redirect the channels */
+
+  alt_open_fd (&alt_fd_list[STDOUT_FILENO], stdout_dev, O_WRONLY, 0777);
+    9850:	01c07fc4 	movi	r7,511
+    9854:	01800044 	movi	r6,1
+    9858:	e17ffd17 	ldw	r5,-12(fp)
+    985c:	01000074 	movhi	r4,1
+    9860:	21291b04 	addi	r4,r4,-23444
+    9864:	00097500 	call	9750 <alt_open_fd>
+  alt_open_fd (&alt_fd_list[STDIN_FILENO], stdin_dev, O_RDONLY, 0777);
+    9868:	01c07fc4 	movi	r7,511
+    986c:	000d883a 	mov	r6,zero
+    9870:	e17ffe17 	ldw	r5,-8(fp)
+    9874:	01000074 	movhi	r4,1
+    9878:	21291804 	addi	r4,r4,-23456
+    987c:	00097500 	call	9750 <alt_open_fd>
+  alt_open_fd (&alt_fd_list[STDERR_FILENO], stderr_dev, O_WRONLY, 0777);
+    9880:	01c07fc4 	movi	r7,511
+    9884:	01800044 	movi	r6,1
+    9888:	e17fff17 	ldw	r5,-4(fp)
+    988c:	01000074 	movhi	r4,1
+    9890:	21291e04 	addi	r4,r4,-23432
+    9894:	00097500 	call	9750 <alt_open_fd>
+}  
+    9898:	0001883a 	nop
+    989c:	e037883a 	mov	sp,fp
+    98a0:	dfc00117 	ldw	ra,4(sp)
+    98a4:	df000017 	ldw	fp,0(sp)
+    98a8:	dec00204 	addi	sp,sp,8
+    98ac:	f800283a 	ret
+
+000098b0 <alt_get_errno>:
+#undef errno
+
+extern int errno;
+
+static ALT_INLINE int* alt_get_errno(void)
+{
+    98b0:	defffe04 	addi	sp,sp,-8
+    98b4:	dfc00115 	stw	ra,4(sp)
+    98b8:	df000015 	stw	fp,0(sp)
+    98bc:	d839883a 	mov	fp,sp
+  return ((alt_errno) ? alt_errno() : &errno);
+    98c0:	d0a00617 	ldw	r2,-32744(gp)
+    98c4:	10000326 	beq	r2,zero,98d4 <alt_get_errno+0x24>
+    98c8:	d0a00617 	ldw	r2,-32744(gp)
+    98cc:	103ee83a 	callr	r2
+    98d0:	00000106 	br	98d8 <alt_get_errno+0x28>
+    98d4:	d0a0cd04 	addi	r2,gp,-31948
+}
+    98d8:	e037883a 	mov	sp,fp
+    98dc:	dfc00117 	ldw	ra,4(sp)
+    98e0:	df000017 	ldw	fp,0(sp)
+    98e4:	dec00204 	addi	sp,sp,8
+    98e8:	f800283a 	ret
+
+000098ec <alt_file_locked>:
+ * performed for devices. Filesystems are required to handle the ioctl() call
+ * themselves, and report the error from the filesystems open() function. 
+ */ 
+
+static int alt_file_locked (alt_fd* fd)
+{
+    98ec:	defffb04 	addi	sp,sp,-20
+    98f0:	dfc00415 	stw	ra,16(sp)
+    98f4:	df000315 	stw	fp,12(sp)
+    98f8:	dc000215 	stw	r16,8(sp)
+    98fc:	df000304 	addi	fp,sp,12
+    9900:	e13ffe15 	stw	r4,-8(fp)
+
+  /*
+   * Mark the file descriptor as belonging to a device.
+   */
+
+  fd->fd_flags |= ALT_FD_DEV;
+    9904:	e0bffe17 	ldw	r2,-8(fp)
+    9908:	10800217 	ldw	r2,8(r2)
+    990c:	10d00034 	orhi	r3,r2,16384
+    9910:	e0bffe17 	ldw	r2,-8(fp)
+    9914:	10c00215 	stw	r3,8(r2)
+  /*
+   * Loop through all current file descriptors searching for one that's locked
+   * for exclusive access. If a match is found, generate an error.
+   */
+
+  for (i = 0; i <= alt_max_fd; i++)
+    9918:	e03ffd15 	stw	zero,-12(fp)
+    991c:	00002306 	br	99ac <alt_file_locked+0xc0>
+  {
+    if ((alt_fd_list[i].dev == fd->dev) &&
+    9920:	04000074 	movhi	r16,1
+    9924:	84291804 	addi	r16,r16,-23456
+    9928:	e0bffd17 	ldw	r2,-12(fp)
+    992c:	01400304 	movi	r5,12
+    9930:	1009883a 	mov	r4,r2
+    9934:	000a3440 	call	a344 <__mulsi3>
+    9938:	8085883a 	add	r2,r16,r2
+    993c:	10c00017 	ldw	r3,0(r2)
+    9940:	e0bffe17 	ldw	r2,-8(fp)
+    9944:	10800017 	ldw	r2,0(r2)
+    9948:	1880151e 	bne	r3,r2,99a0 <alt_file_locked+0xb4>
+        (alt_fd_list[i].fd_flags & ALT_FD_EXCL) &&
+    994c:	04000074 	movhi	r16,1
+    9950:	84291804 	addi	r16,r16,-23456
+    9954:	e0bffd17 	ldw	r2,-12(fp)
+    9958:	01400304 	movi	r5,12
+    995c:	1009883a 	mov	r4,r2
+    9960:	000a3440 	call	a344 <__mulsi3>
+    9964:	8085883a 	add	r2,r16,r2
+    9968:	10800204 	addi	r2,r2,8
+    996c:	10800017 	ldw	r2,0(r2)
+   * for exclusive access. If a match is found, generate an error.
+   */
+
+  for (i = 0; i <= alt_max_fd; i++)
+  {
+    if ((alt_fd_list[i].dev == fd->dev) &&
+    9970:	10000b0e 	bge	r2,zero,99a0 <alt_file_locked+0xb4>
+        (alt_fd_list[i].fd_flags & ALT_FD_EXCL) &&
+        (&alt_fd_list[i] != fd))
+    9974:	01400304 	movi	r5,12
+    9978:	e13ffd17 	ldw	r4,-12(fp)
+    997c:	000a3440 	call	a344 <__mulsi3>
+    9980:	1007883a 	mov	r3,r2
+    9984:	00800074 	movhi	r2,1
+    9988:	10a91804 	addi	r2,r2,-23456
+    998c:	1887883a 	add	r3,r3,r2
+   */
+
+  for (i = 0; i <= alt_max_fd; i++)
+  {
+    if ((alt_fd_list[i].dev == fd->dev) &&
+        (alt_fd_list[i].fd_flags & ALT_FD_EXCL) &&
+    9990:	e0bffe17 	ldw	r2,-8(fp)
+    9994:	18800226 	beq	r3,r2,99a0 <alt_file_locked+0xb4>
+        (&alt_fd_list[i] != fd))
+    {
+      return -EACCES;
+    9998:	00bffcc4 	movi	r2,-13
+    999c:	00000806 	br	99c0 <alt_file_locked+0xd4>
+  /*
+   * Loop through all current file descriptors searching for one that's locked
+   * for exclusive access. If a match is found, generate an error.
+   */
+
+  for (i = 0; i <= alt_max_fd; i++)
+    99a0:	e0bffd17 	ldw	r2,-12(fp)
+    99a4:	10800044 	addi	r2,r2,1
+    99a8:	e0bffd15 	stw	r2,-12(fp)
+    99ac:	d0a00517 	ldw	r2,-32748(gp)
+    99b0:	1007883a 	mov	r3,r2
+    99b4:	e0bffd17 	ldw	r2,-12(fp)
+    99b8:	18bfd92e 	bgeu	r3,r2,9920 <_gp+0xffff7260>
+    }
+  }
+  
+  /* The device is not locked */
+ 
+  return 0;
+    99bc:	0005883a 	mov	r2,zero
+}
+    99c0:	e6ffff04 	addi	sp,fp,-4
+    99c4:	dfc00217 	ldw	ra,8(sp)
+    99c8:	df000117 	ldw	fp,4(sp)
+    99cc:	dc000017 	ldw	r16,0(sp)
+    99d0:	dec00304 	addi	sp,sp,12
+    99d4:	f800283a 	ret
+
+000099d8 <open>:
+ *
+ * ALT_OPEN is mapped onto the open() system call in alt_syscall.h
+ */
+ 
+int ALT_OPEN (const char* file, int flags, int mode)
+{ 
+    99d8:	defff604 	addi	sp,sp,-40
+    99dc:	dfc00915 	stw	ra,36(sp)
+    99e0:	df000815 	stw	fp,32(sp)
+    99e4:	df000804 	addi	fp,sp,32
+    99e8:	e13ffd15 	stw	r4,-12(fp)
+    99ec:	e17ffe15 	stw	r5,-8(fp)
+    99f0:	e1bfff15 	stw	r6,-4(fp)
+  alt_dev* dev;
+  alt_fd*  fd;
+  int index  = -1;
+    99f4:	00bfffc4 	movi	r2,-1
+    99f8:	e0bff915 	stw	r2,-28(fp)
+  int status = -ENODEV;
+    99fc:	00bffb44 	movi	r2,-19
+    9a00:	e0bffa15 	stw	r2,-24(fp)
+  int isafs = 0;
+    9a04:	e03ffb15 	stw	zero,-20(fp)
+  /* 
+   * Check the device list, to see if a device with a matching name is 
+   * registered.
+   */
+  
+  if (!(dev = alt_find_dev (file, &alt_dev_list)))
+    9a08:	d1600304 	addi	r5,gp,-32756
+    9a0c:	e13ffd17 	ldw	r4,-12(fp)
+    9a10:	0009d800 	call	9d80 <alt_find_dev>
+    9a14:	e0bff815 	stw	r2,-32(fp)
+    9a18:	e0bff817 	ldw	r2,-32(fp)
+    9a1c:	1000051e 	bne	r2,zero,9a34 <open+0x5c>
+  {
+    /* No matching device, so try the filesystem list */
+
+    dev   = alt_find_file (file);
+    9a20:	e13ffd17 	ldw	r4,-12(fp)
+    9a24:	0009e100 	call	9e10 <alt_find_file>
+    9a28:	e0bff815 	stw	r2,-32(fp)
+    isafs = 1;
+    9a2c:	00800044 	movi	r2,1
+    9a30:	e0bffb15 	stw	r2,-20(fp)
+
+  /* 
+   * If a matching device or filesystem is found, allocate a file descriptor. 
+   */
+
+  if (dev)
+    9a34:	e0bff817 	ldw	r2,-32(fp)
+    9a38:	10002b26 	beq	r2,zero,9ae8 <open+0x110>
+  {
+    if ((index = alt_get_fd (dev)) < 0)
+    9a3c:	e13ff817 	ldw	r4,-32(fp)
+    9a40:	0009f180 	call	9f18 <alt_get_fd>
+    9a44:	e0bff915 	stw	r2,-28(fp)
+    9a48:	e0bff917 	ldw	r2,-28(fp)
+    9a4c:	1000030e 	bge	r2,zero,9a5c <open+0x84>
+    {
+      status = index;
+    9a50:	e0bff917 	ldw	r2,-28(fp)
+    9a54:	e0bffa15 	stw	r2,-24(fp)
+    9a58:	00002506 	br	9af0 <open+0x118>
+    }
+    else
+    {
+      fd = &alt_fd_list[index];
+    9a5c:	01400304 	movi	r5,12
+    9a60:	e13ff917 	ldw	r4,-28(fp)
+    9a64:	000a3440 	call	a344 <__mulsi3>
+    9a68:	1007883a 	mov	r3,r2
+    9a6c:	00800074 	movhi	r2,1
+    9a70:	10a91804 	addi	r2,r2,-23456
+    9a74:	1885883a 	add	r2,r3,r2
+    9a78:	e0bffc15 	stw	r2,-16(fp)
+      fd->fd_flags = (flags & ~ALT_FD_FLAGS_MASK);
+    9a7c:	e0fffe17 	ldw	r3,-8(fp)
+    9a80:	00900034 	movhi	r2,16384
+    9a84:	10bfffc4 	addi	r2,r2,-1
+    9a88:	1886703a 	and	r3,r3,r2
+    9a8c:	e0bffc17 	ldw	r2,-16(fp)
+    9a90:	10c00215 	stw	r3,8(r2)
+      
+      /* If this is a device, ensure it isn't already locked */
+
+      if (isafs || ((status = alt_file_locked (fd)) >= 0))
+    9a94:	e0bffb17 	ldw	r2,-20(fp)
+    9a98:	1000051e 	bne	r2,zero,9ab0 <open+0xd8>
+    9a9c:	e13ffc17 	ldw	r4,-16(fp)
+    9aa0:	00098ec0 	call	98ec <alt_file_locked>
+    9aa4:	e0bffa15 	stw	r2,-24(fp)
+    9aa8:	e0bffa17 	ldw	r2,-24(fp)
+    9aac:	10001016 	blt	r2,zero,9af0 <open+0x118>
+        /* 
+         * If the device or filesystem provides an open() callback function,
+         * call it now to perform any device/filesystem specific operations.
+         */
+    
+        status = (dev->open) ? dev->open(fd, file, flags, mode): 0;
+    9ab0:	e0bff817 	ldw	r2,-32(fp)
+    9ab4:	10800317 	ldw	r2,12(r2)
+    9ab8:	10000826 	beq	r2,zero,9adc <open+0x104>
+    9abc:	e0bff817 	ldw	r2,-32(fp)
+    9ac0:	10800317 	ldw	r2,12(r2)
+    9ac4:	e1ffff17 	ldw	r7,-4(fp)
+    9ac8:	e1bffe17 	ldw	r6,-8(fp)
+    9acc:	e17ffd17 	ldw	r5,-12(fp)
+    9ad0:	e13ffc17 	ldw	r4,-16(fp)
+    9ad4:	103ee83a 	callr	r2
+    9ad8:	00000106 	br	9ae0 <open+0x108>
+    9adc:	0005883a 	mov	r2,zero
+    9ae0:	e0bffa15 	stw	r2,-24(fp)
+    9ae4:	00000206 	br	9af0 <open+0x118>
+      }
+    }
+  }
+  else
+  {
+    status = -ENODEV;
+    9ae8:	00bffb44 	movi	r2,-19
+    9aec:	e0bffa15 	stw	r2,-24(fp)
+  }
+
+  /* Allocation failed, so clean up and return an error */ 
+
+  if (status < 0)
+    9af0:	e0bffa17 	ldw	r2,-24(fp)
+    9af4:	1000090e 	bge	r2,zero,9b1c <open+0x144>
+  {
+    alt_release_fd (index);  
+    9af8:	e13ff917 	ldw	r4,-28(fp)
+    9afc:	0009b340 	call	9b34 <alt_release_fd>
+    ALT_ERRNO = -status;
+    9b00:	00098b00 	call	98b0 <alt_get_errno>
+    9b04:	1007883a 	mov	r3,r2
+    9b08:	e0bffa17 	ldw	r2,-24(fp)
+    9b0c:	0085c83a 	sub	r2,zero,r2
+    9b10:	18800015 	stw	r2,0(r3)
+    return -1;
+    9b14:	00bfffc4 	movi	r2,-1
+    9b18:	00000106 	br	9b20 <open+0x148>
+  }
+  
+  /* return the reference upon success */
+
+  return index;
+    9b1c:	e0bff917 	ldw	r2,-28(fp)
+}
+    9b20:	e037883a 	mov	sp,fp
+    9b24:	dfc00117 	ldw	ra,4(sp)
+    9b28:	df000017 	ldw	fp,0(sp)
+    9b2c:	dec00204 	addi	sp,sp,8
+    9b30:	f800283a 	ret
+
+00009b34 <alt_release_fd>:
+ * File descriptors correcponding to standard in, standard out and standard 
+ * error cannont be released backed to the pool. They are always reserved.
+ */
+
+void alt_release_fd (int fd)
+{
+    9b34:	defffc04 	addi	sp,sp,-16
+    9b38:	dfc00315 	stw	ra,12(sp)
+    9b3c:	df000215 	stw	fp,8(sp)
+    9b40:	dc000115 	stw	r16,4(sp)
+    9b44:	df000204 	addi	fp,sp,8
+    9b48:	e13ffe15 	stw	r4,-8(fp)
+  if (fd > 2)
+    9b4c:	e0bffe17 	ldw	r2,-8(fp)
+    9b50:	108000d0 	cmplti	r2,r2,3
+    9b54:	1000111e 	bne	r2,zero,9b9c <alt_release_fd+0x68>
+  {
+    alt_fd_list[fd].fd_flags = 0;
+    9b58:	04000074 	movhi	r16,1
+    9b5c:	84291804 	addi	r16,r16,-23456
+    9b60:	e0bffe17 	ldw	r2,-8(fp)
+    9b64:	01400304 	movi	r5,12
+    9b68:	1009883a 	mov	r4,r2
+    9b6c:	000a3440 	call	a344 <__mulsi3>
+    9b70:	8085883a 	add	r2,r16,r2
+    9b74:	10800204 	addi	r2,r2,8
+    9b78:	10000015 	stw	zero,0(r2)
+    alt_fd_list[fd].dev      = 0;
+    9b7c:	04000074 	movhi	r16,1
+    9b80:	84291804 	addi	r16,r16,-23456
+    9b84:	e0bffe17 	ldw	r2,-8(fp)
+    9b88:	01400304 	movi	r5,12
+    9b8c:	1009883a 	mov	r4,r2
+    9b90:	000a3440 	call	a344 <__mulsi3>
+    9b94:	8085883a 	add	r2,r16,r2
+    9b98:	10000015 	stw	zero,0(r2)
+  }
+}
+    9b9c:	0001883a 	nop
+    9ba0:	e6ffff04 	addi	sp,fp,-4
+    9ba4:	dfc00217 	ldw	ra,8(sp)
+    9ba8:	df000117 	ldw	fp,4(sp)
+    9bac:	dc000017 	ldw	r16,0(sp)
+    9bb0:	dec00304 	addi	sp,sp,12
+    9bb4:	f800283a 	ret
+
+00009bb8 <alt_alarm_stop>:
+ * alarms. Alternatively an alarm can unregister itself by returning zero when 
+ * the alarm executes.
+ */
+
+void alt_alarm_stop (alt_alarm* alarm)
+{
+    9bb8:	defffa04 	addi	sp,sp,-24
+    9bbc:	df000515 	stw	fp,20(sp)
+    9bc0:	df000504 	addi	fp,sp,20
+    9bc4:	e13fff15 	stw	r4,-4(fp)
+static ALT_INLINE alt_irq_context ALT_ALWAYS_INLINE 
+       alt_irq_disable_all (void)
+{
+  alt_irq_context context;
+
+  NIOS2_READ_STATUS (context);
+    9bc8:	0005303a 	rdctl	r2,status
+    9bcc:	e0bffc15 	stw	r2,-16(fp)
+
+  NIOS2_WRITE_STATUS (context & ~NIOS2_STATUS_PIE_MSK);
+    9bd0:	e0fffc17 	ldw	r3,-16(fp)
+    9bd4:	00bfff84 	movi	r2,-2
+    9bd8:	1884703a 	and	r2,r3,r2
+    9bdc:	1001703a 	wrctl	status,r2
+  
+  return context;
+    9be0:	e0bffc17 	ldw	r2,-16(fp)
+  alt_irq_context irq_context;
+
+  irq_context = alt_irq_disable_all();
+    9be4:	e0bffb15 	stw	r2,-20(fp)
+  alt_llist_remove (&alarm->llist);
+    9be8:	e0bfff17 	ldw	r2,-4(fp)
+    9bec:	e0bffd15 	stw	r2,-12(fp)
+ * input argument is the element to remove.
+ */
+     
+static ALT_INLINE void ALT_ALWAYS_INLINE alt_llist_remove(alt_llist* entry)
+{
+  entry->next->previous = entry->previous;
+    9bf0:	e0bffd17 	ldw	r2,-12(fp)
+    9bf4:	10800017 	ldw	r2,0(r2)
+    9bf8:	e0fffd17 	ldw	r3,-12(fp)
+    9bfc:	18c00117 	ldw	r3,4(r3)
+    9c00:	10c00115 	stw	r3,4(r2)
+  entry->previous->next = entry->next;
+    9c04:	e0bffd17 	ldw	r2,-12(fp)
+    9c08:	10800117 	ldw	r2,4(r2)
+    9c0c:	e0fffd17 	ldw	r3,-12(fp)
+    9c10:	18c00017 	ldw	r3,0(r3)
+    9c14:	10c00015 	stw	r3,0(r2)
+  /* 
+   * Set the entry to point to itself, so that any further calls to
+   * alt_llist_remove() are harmless.
+   */
+
+  entry->previous = entry;
+    9c18:	e0bffd17 	ldw	r2,-12(fp)
+    9c1c:	e0fffd17 	ldw	r3,-12(fp)
+    9c20:	10c00115 	stw	r3,4(r2)
+  entry->next     = entry;
+    9c24:	e0bffd17 	ldw	r2,-12(fp)
+    9c28:	e0fffd17 	ldw	r3,-12(fp)
+    9c2c:	10c00015 	stw	r3,0(r2)
+    9c30:	e0bffb17 	ldw	r2,-20(fp)
+    9c34:	e0bffe15 	stw	r2,-8(fp)
+  status &= ~NIOS2_STATUS_PIE_MSK;
+  status |= (context & NIOS2_STATUS_PIE_MSK);
+  
+  NIOS2_WRITE_STATUS (status);
+#else
+  NIOS2_WRITE_STATUS (context);
+    9c38:	e0bffe17 	ldw	r2,-8(fp)
+    9c3c:	1001703a 	wrctl	status,r2
+  alt_irq_enable_all (irq_context);
+}
+    9c40:	0001883a 	nop
+    9c44:	e037883a 	mov	sp,fp
+    9c48:	df000017 	ldw	fp,0(sp)
+    9c4c:	dec00104 	addi	sp,sp,4
+    9c50:	f800283a 	ret
+
+00009c54 <alt_tick>:
+ * 
+ * alt_tick() is expected to run at interrupt level.
+ */
+
+void alt_tick (void)
+{
+    9c54:	defffb04 	addi	sp,sp,-20
+    9c58:	dfc00415 	stw	ra,16(sp)
+    9c5c:	df000315 	stw	fp,12(sp)
+    9c60:	df000304 	addi	fp,sp,12
+  alt_alarm* next;
+  alt_alarm* alarm = (alt_alarm*) alt_alarm_list.next;
+    9c64:	d0a00717 	ldw	r2,-32740(gp)
+    9c68:	e0bffd15 	stw	r2,-12(fp)
+
+  alt_u32    next_callback;
+
+  /* update the tick counter */
+
+  _alt_nticks++;
+    9c6c:	d0a0cc17 	ldw	r2,-31952(gp)
+    9c70:	10800044 	addi	r2,r2,1
+    9c74:	d0a0cc15 	stw	r2,-31952(gp)
+
+  /* process the registered callbacks */
+
+  while (alarm != (alt_alarm*) &alt_alarm_list)
+    9c78:	00002e06 	br	9d34 <alt_tick+0xe0>
+  {
+    next = (alt_alarm*) alarm->llist.next;
+    9c7c:	e0bffd17 	ldw	r2,-12(fp)
+    9c80:	10800017 	ldw	r2,0(r2)
+    9c84:	e0bffe15 	stw	r2,-8(fp)
+    /* 
+     * Upon the tick-counter rolling over it is safe to clear the 
+     * roll-over flag; once the flag is cleared this (or subsequnt)
+     * tick events are enabled to generate an alarm event. 
+     */
+    if ((alarm->rollover) && (_alt_nticks == 0))
+    9c88:	e0bffd17 	ldw	r2,-12(fp)
+    9c8c:	10800403 	ldbu	r2,16(r2)
+    9c90:	10803fcc 	andi	r2,r2,255
+    9c94:	10000426 	beq	r2,zero,9ca8 <alt_tick+0x54>
+    9c98:	d0a0cc17 	ldw	r2,-31952(gp)
+    9c9c:	1000021e 	bne	r2,zero,9ca8 <alt_tick+0x54>
+    {
+      alarm->rollover = 0;
+    9ca0:	e0bffd17 	ldw	r2,-12(fp)
+    9ca4:	10000405 	stb	zero,16(r2)
+    }
+    
+    /* if the alarm period has expired, make the callback */    
+    if ((alarm->time <= _alt_nticks) && (alarm->rollover == 0))
+    9ca8:	e0bffd17 	ldw	r2,-12(fp)
+    9cac:	10800217 	ldw	r2,8(r2)
+    9cb0:	d0e0cc17 	ldw	r3,-31952(gp)
+    9cb4:	18801d36 	bltu	r3,r2,9d2c <alt_tick+0xd8>
+    9cb8:	e0bffd17 	ldw	r2,-12(fp)
+    9cbc:	10800403 	ldbu	r2,16(r2)
+    9cc0:	10803fcc 	andi	r2,r2,255
+    9cc4:	1000191e 	bne	r2,zero,9d2c <alt_tick+0xd8>
+    {
+      next_callback = alarm->callback (alarm->context);
+    9cc8:	e0bffd17 	ldw	r2,-12(fp)
+    9ccc:	10800317 	ldw	r2,12(r2)
+    9cd0:	e0fffd17 	ldw	r3,-12(fp)
+    9cd4:	18c00517 	ldw	r3,20(r3)
+    9cd8:	1809883a 	mov	r4,r3
+    9cdc:	103ee83a 	callr	r2
+    9ce0:	e0bfff15 	stw	r2,-4(fp)
+
+      /* deactivate the alarm if the return value is zero */
+
+      if (next_callback == 0)
+    9ce4:	e0bfff17 	ldw	r2,-4(fp)
+    9ce8:	1000031e 	bne	r2,zero,9cf8 <alt_tick+0xa4>
+      {
+        alt_alarm_stop (alarm);
+    9cec:	e13ffd17 	ldw	r4,-12(fp)
+    9cf0:	0009bb80 	call	9bb8 <alt_alarm_stop>
+    9cf4:	00000d06 	br	9d2c <alt_tick+0xd8>
+      }
+      else
+      {
+        alarm->time += next_callback;
+    9cf8:	e0bffd17 	ldw	r2,-12(fp)
+    9cfc:	10c00217 	ldw	r3,8(r2)
+    9d00:	e0bfff17 	ldw	r2,-4(fp)
+    9d04:	1887883a 	add	r3,r3,r2
+    9d08:	e0bffd17 	ldw	r2,-12(fp)
+    9d0c:	10c00215 	stw	r3,8(r2)
+        /* 
+         * If the desired alarm time causes a roll-over, set the rollover
+         * flag. This will prevent the subsequent tick event from causing
+         * an alarm too early.
+         */
+        if(alarm->time < _alt_nticks)
+    9d10:	e0bffd17 	ldw	r2,-12(fp)
+    9d14:	10c00217 	ldw	r3,8(r2)
+    9d18:	d0a0cc17 	ldw	r2,-31952(gp)
+    9d1c:	1880032e 	bgeu	r3,r2,9d2c <alt_tick+0xd8>
+        {
+          alarm->rollover = 1;
+    9d20:	e0bffd17 	ldw	r2,-12(fp)
+    9d24:	00c00044 	movi	r3,1
+    9d28:	10c00405 	stb	r3,16(r2)
+        }
+      }
+    }
+    alarm = next;
+    9d2c:	e0bffe17 	ldw	r2,-8(fp)
+    9d30:	e0bffd15 	stw	r2,-12(fp)
+
+  _alt_nticks++;
+
+  /* process the registered callbacks */
+
+  while (alarm != (alt_alarm*) &alt_alarm_list)
+    9d34:	e0fffd17 	ldw	r3,-12(fp)
+    9d38:	d0a00704 	addi	r2,gp,-32740
+    9d3c:	18bfcf1e 	bne	r3,r2,9c7c <_gp+0xffff75bc>
+
+  /* 
+   * Update the operating system specific timer facilities.
+   */
+
+  ALT_OS_TIME_TICK();
+    9d40:	0001883a 	nop
+}
+    9d44:	0001883a 	nop
+    9d48:	e037883a 	mov	sp,fp
+    9d4c:	dfc00117 	ldw	ra,4(sp)
+    9d50:	df000017 	ldw	fp,0(sp)
+    9d54:	dec00204 	addi	sp,sp,8
+    9d58:	f800283a 	ret
+
+00009d5c <altera_nios2_gen2_irq_init>:
+/*
+ * To initialize the internal interrupt controller, just clear the IENABLE
+ * register so that all possible IRQs are disabled.
+ */
+void altera_nios2_gen2_irq_init(void) 
+{
+    9d5c:	deffff04 	addi	sp,sp,-4
+    9d60:	df000015 	stw	fp,0(sp)
+    9d64:	d839883a 	mov	fp,sp
+    NIOS2_WRITE_IENABLE(0);
+    9d68:	000170fa 	wrctl	ienable,zero
+}
+    9d6c:	0001883a 	nop
+    9d70:	e037883a 	mov	sp,fp
+    9d74:	df000017 	ldw	fp,0(sp)
+    9d78:	dec00104 	addi	sp,sp,4
+    9d7c:	f800283a 	ret
+
+00009d80 <alt_find_dev>:
+ * "name" must be an exact match for the devices registered name for a match to
+ * be found.
+ */
+ 
+alt_dev* alt_find_dev(const char* name, alt_llist* llist)
+{
+    9d80:	defffa04 	addi	sp,sp,-24
+    9d84:	dfc00515 	stw	ra,20(sp)
+    9d88:	df000415 	stw	fp,16(sp)
+    9d8c:	df000404 	addi	fp,sp,16
+    9d90:	e13ffe15 	stw	r4,-8(fp)
+    9d94:	e17fff15 	stw	r5,-4(fp)
+  alt_dev* next = (alt_dev*) llist->next;
+    9d98:	e0bfff17 	ldw	r2,-4(fp)
+    9d9c:	10800017 	ldw	r2,0(r2)
+    9da0:	e0bffc15 	stw	r2,-16(fp)
+  alt_32 len;
+
+  len  = strlen(name) + 1;
+    9da4:	e13ffe17 	ldw	r4,-8(fp)
+    9da8:	000a0400 	call	a040 <strlen>
+    9dac:	10800044 	addi	r2,r2,1
+    9db0:	e0bffd15 	stw	r2,-12(fp)
+  /*
+   * Check each list entry in turn, until a match is found, or we reach the
+   * end of the list (i.e. next winds up pointing back to the list head).
+   */ 
+
+  while (next != (alt_dev*) llist)
+    9db4:	00000d06 	br	9dec <alt_find_dev+0x6c>
+    /* 
+     * memcmp() is used here rather than strcmp() in order to reduce the size
+     * of the executable.
+     */
+
+    if (!memcmp (next->name, name, len))
+    9db8:	e0bffc17 	ldw	r2,-16(fp)
+    9dbc:	10800217 	ldw	r2,8(r2)
+    9dc0:	e0fffd17 	ldw	r3,-12(fp)
+    9dc4:	180d883a 	mov	r6,r3
+    9dc8:	e17ffe17 	ldw	r5,-8(fp)
+    9dcc:	1009883a 	mov	r4,r2
+    9dd0:	000a0100 	call	a010 <memcmp>
+    9dd4:	1000021e 	bne	r2,zero,9de0 <alt_find_dev+0x60>
+    {
+      /* match found */
+
+      return next;
+    9dd8:	e0bffc17 	ldw	r2,-16(fp)
+    9ddc:	00000706 	br	9dfc <alt_find_dev+0x7c>
+    }
+    next = (alt_dev*) next->llist.next;
+    9de0:	e0bffc17 	ldw	r2,-16(fp)
+    9de4:	10800017 	ldw	r2,0(r2)
+    9de8:	e0bffc15 	stw	r2,-16(fp)
+  /*
+   * Check each list entry in turn, until a match is found, or we reach the
+   * end of the list (i.e. next winds up pointing back to the list head).
+   */ 
+
+  while (next != (alt_dev*) llist)
+    9dec:	e0fffc17 	ldw	r3,-16(fp)
+    9df0:	e0bfff17 	ldw	r2,-4(fp)
+    9df4:	18bff01e 	bne	r3,r2,9db8 <_gp+0xffff76f8>
+    next = (alt_dev*) next->llist.next;
+  }
+  
+  /* No match found */
+  
+  return NULL;
+    9df8:	0005883a 	mov	r2,zero
+}
+    9dfc:	e037883a 	mov	sp,fp
+    9e00:	dfc00117 	ldw	ra,4(sp)
+    9e04:	df000017 	ldw	fp,0(sp)
+    9e08:	dec00204 	addi	sp,sp,8
+    9e0c:	f800283a 	ret
+
+00009e10 <alt_find_file>:
+ * either '/' or '\0' is the prefix of the filename. For example the filename:
+ * "/myfilesystem/junk.txt" would match: "/myfilesystem", but not: "/myfile". 
+ */
+ 
+alt_dev* alt_find_file (const char* name)
+{
+    9e10:	defffb04 	addi	sp,sp,-20
+    9e14:	dfc00415 	stw	ra,16(sp)
+    9e18:	df000315 	stw	fp,12(sp)
+    9e1c:	df000304 	addi	fp,sp,12
+    9e20:	e13fff15 	stw	r4,-4(fp)
+  alt_dev* next = (alt_dev*) alt_fs_list.next;   
+    9e24:	d0a00117 	ldw	r2,-32764(gp)
+    9e28:	e0bffd15 	stw	r2,-12(fp)
+  /*
+   * Check each list entry in turn, until a match is found, or we reach the
+   * end of the list (i.e. next winds up pointing back to the list head).
+   */ 
+ 
+  while (next != (alt_dev*) &alt_fs_list)
+    9e2c:	00003106 	br	9ef4 <alt_find_file+0xe4>
+  {
+    len = strlen(next->name);
+    9e30:	e0bffd17 	ldw	r2,-12(fp)
+    9e34:	10800217 	ldw	r2,8(r2)
+    9e38:	1009883a 	mov	r4,r2
+    9e3c:	000a0400 	call	a040 <strlen>
+    9e40:	e0bffe15 	stw	r2,-8(fp)
+    
+    if (next->name[len-1] == '/')
+    9e44:	e0bffd17 	ldw	r2,-12(fp)
+    9e48:	10c00217 	ldw	r3,8(r2)
+    9e4c:	e0bffe17 	ldw	r2,-8(fp)
+    9e50:	10bfffc4 	addi	r2,r2,-1
+    9e54:	1885883a 	add	r2,r3,r2
+    9e58:	10800003 	ldbu	r2,0(r2)
+    9e5c:	10803fcc 	andi	r2,r2,255
+    9e60:	1080201c 	xori	r2,r2,128
+    9e64:	10bfe004 	addi	r2,r2,-128
+    9e68:	10800bd8 	cmpnei	r2,r2,47
+    9e6c:	1000031e 	bne	r2,zero,9e7c <alt_find_file+0x6c>
+    {
+      len -= 1;
+    9e70:	e0bffe17 	ldw	r2,-8(fp)
+    9e74:	10bfffc4 	addi	r2,r2,-1
+    9e78:	e0bffe15 	stw	r2,-8(fp)
+    }
+
+    if (((name[len] == '/') || (name[len] == '\0')) && 
+    9e7c:	e0bffe17 	ldw	r2,-8(fp)
+    9e80:	e0ffff17 	ldw	r3,-4(fp)
+    9e84:	1885883a 	add	r2,r3,r2
+    9e88:	10800003 	ldbu	r2,0(r2)
+    9e8c:	10803fcc 	andi	r2,r2,255
+    9e90:	1080201c 	xori	r2,r2,128
+    9e94:	10bfe004 	addi	r2,r2,-128
+    9e98:	10800be0 	cmpeqi	r2,r2,47
+    9e9c:	1000081e 	bne	r2,zero,9ec0 <alt_find_file+0xb0>
+    9ea0:	e0bffe17 	ldw	r2,-8(fp)
+    9ea4:	e0ffff17 	ldw	r3,-4(fp)
+    9ea8:	1885883a 	add	r2,r3,r2
+    9eac:	10800003 	ldbu	r2,0(r2)
+    9eb0:	10803fcc 	andi	r2,r2,255
+    9eb4:	1080201c 	xori	r2,r2,128
+    9eb8:	10bfe004 	addi	r2,r2,-128
+    9ebc:	10000a1e 	bne	r2,zero,9ee8 <alt_find_file+0xd8>
+        !memcmp (next->name, name, len))
+    9ec0:	e0bffd17 	ldw	r2,-12(fp)
+    9ec4:	10800217 	ldw	r2,8(r2)
+    9ec8:	e0fffe17 	ldw	r3,-8(fp)
+    9ecc:	180d883a 	mov	r6,r3
+    9ed0:	e17fff17 	ldw	r5,-4(fp)
+    9ed4:	1009883a 	mov	r4,r2
+    9ed8:	000a0100 	call	a010 <memcmp>
+    if (next->name[len-1] == '/')
+    {
+      len -= 1;
+    }
+
+    if (((name[len] == '/') || (name[len] == '\0')) && 
+    9edc:	1000021e 	bne	r2,zero,9ee8 <alt_find_file+0xd8>
+        !memcmp (next->name, name, len))
+    {
+      /* match found */
+
+      return next;
+    9ee0:	e0bffd17 	ldw	r2,-12(fp)
+    9ee4:	00000706 	br	9f04 <alt_find_file+0xf4>
+    }
+    next = (alt_dev*) next->llist.next;
+    9ee8:	e0bffd17 	ldw	r2,-12(fp)
+    9eec:	10800017 	ldw	r2,0(r2)
+    9ef0:	e0bffd15 	stw	r2,-12(fp)
+  /*
+   * Check each list entry in turn, until a match is found, or we reach the
+   * end of the list (i.e. next winds up pointing back to the list head).
+   */ 
+ 
+  while (next != (alt_dev*) &alt_fs_list)
+    9ef4:	e0fffd17 	ldw	r3,-12(fp)
+    9ef8:	d0a00104 	addi	r2,gp,-32764
+    9efc:	18bfcc1e 	bne	r3,r2,9e30 <_gp+0xffff7770>
+    next = (alt_dev*) next->llist.next;
+  }
+  
+  /* No match found */
+  
+  return NULL;     
+    9f00:	0005883a 	mov	r2,zero
+}
+    9f04:	e037883a 	mov	sp,fp
+    9f08:	dfc00117 	ldw	ra,4(sp)
+    9f0c:	df000017 	ldw	fp,0(sp)
+    9f10:	dec00204 	addi	sp,sp,8
+    9f14:	f800283a 	ret
+
+00009f18 <alt_get_fd>:
+ * the offset of the file descriptor within the file descriptor array). A
+ * negative value indicates failure.
+ */
+
+int alt_get_fd (alt_dev* dev)
+{
+    9f18:	defffa04 	addi	sp,sp,-24
+    9f1c:	dfc00515 	stw	ra,20(sp)
+    9f20:	df000415 	stw	fp,16(sp)
+    9f24:	dc000315 	stw	r16,12(sp)
+    9f28:	df000404 	addi	fp,sp,16
+    9f2c:	e13ffe15 	stw	r4,-8(fp)
+  alt_32 i;
+  int rc = -EMFILE;
+    9f30:	00bffa04 	movi	r2,-24
+    9f34:	e0bffd15 	stw	r2,-12(fp)
+   * indicates the highest file descriptor ever allocated. This is used to
+   * improve efficency when searching the file descriptor list, and 
+   * therefore reduce contention on the alt_fd_list_lock semaphore. 
+   */
+
+  for (i = 0; i < ALT_MAX_FD; i++)
+    9f38:	e03ffc15 	stw	zero,-16(fp)
+    9f3c:	00001d06 	br	9fb4 <alt_get_fd+0x9c>
+  {
+    if (!alt_fd_list[i].dev)
+    9f40:	04000074 	movhi	r16,1
+    9f44:	84291804 	addi	r16,r16,-23456
+    9f48:	e0bffc17 	ldw	r2,-16(fp)
+    9f4c:	01400304 	movi	r5,12
+    9f50:	1009883a 	mov	r4,r2
+    9f54:	000a3440 	call	a344 <__mulsi3>
+    9f58:	8085883a 	add	r2,r16,r2
+    9f5c:	10800017 	ldw	r2,0(r2)
+    9f60:	1000111e 	bne	r2,zero,9fa8 <alt_get_fd+0x90>
+    {
+      alt_fd_list[i].dev = dev;
+    9f64:	04000074 	movhi	r16,1
+    9f68:	84291804 	addi	r16,r16,-23456
+    9f6c:	e0bffc17 	ldw	r2,-16(fp)
+    9f70:	01400304 	movi	r5,12
+    9f74:	1009883a 	mov	r4,r2
+    9f78:	000a3440 	call	a344 <__mulsi3>
+    9f7c:	8085883a 	add	r2,r16,r2
+    9f80:	e0fffe17 	ldw	r3,-8(fp)
+    9f84:	10c00015 	stw	r3,0(r2)
+      if (i > alt_max_fd)
+    9f88:	d0e00517 	ldw	r3,-32748(gp)
+    9f8c:	e0bffc17 	ldw	r2,-16(fp)
+    9f90:	1880020e 	bge	r3,r2,9f9c <alt_get_fd+0x84>
+      {
+        alt_max_fd = i;
+    9f94:	e0bffc17 	ldw	r2,-16(fp)
+    9f98:	d0a00515 	stw	r2,-32748(gp)
+      }
+      rc = i;
+    9f9c:	e0bffc17 	ldw	r2,-16(fp)
+    9fa0:	e0bffd15 	stw	r2,-12(fp)
+      goto alt_get_fd_exit;
+    9fa4:	00000606 	br	9fc0 <alt_get_fd+0xa8>
+   * indicates the highest file descriptor ever allocated. This is used to
+   * improve efficency when searching the file descriptor list, and 
+   * therefore reduce contention on the alt_fd_list_lock semaphore. 
+   */
+
+  for (i = 0; i < ALT_MAX_FD; i++)
+    9fa8:	e0bffc17 	ldw	r2,-16(fp)
+    9fac:	10800044 	addi	r2,r2,1
+    9fb0:	e0bffc15 	stw	r2,-16(fp)
+    9fb4:	e0bffc17 	ldw	r2,-16(fp)
+    9fb8:	10800810 	cmplti	r2,r2,32
+    9fbc:	103fe01e 	bne	r2,zero,9f40 <_gp+0xffff7880>
+   * file descriptor pool.
+   */
+
+  ALT_SEM_POST(alt_fd_list_lock);
+
+  return rc;
+    9fc0:	e0bffd17 	ldw	r2,-12(fp)
+}
+    9fc4:	e6ffff04 	addi	sp,fp,-4
+    9fc8:	dfc00217 	ldw	ra,8(sp)
+    9fcc:	df000117 	ldw	fp,4(sp)
+    9fd0:	dc000017 	ldw	r16,0(sp)
+    9fd4:	dec00304 	addi	sp,sp,12
+    9fd8:	f800283a 	ret
+
+00009fdc <atexit>:
+    9fdc:	200b883a 	mov	r5,r4
+    9fe0:	000f883a 	mov	r7,zero
+    9fe4:	000d883a 	mov	r6,zero
+    9fe8:	0009883a 	mov	r4,zero
+    9fec:	000a05c1 	jmpi	a05c <__register_exitproc>
+
+00009ff0 <exit>:
+    9ff0:	defffe04 	addi	sp,sp,-8
+    9ff4:	000b883a 	mov	r5,zero
+    9ff8:	dc000015 	stw	r16,0(sp)
+    9ffc:	dfc00115 	stw	ra,4(sp)
+    a000:	2021883a 	mov	r16,r4
+    a004:	000a1b40 	call	a1b4 <__call_exitprocs>
+    a008:	8009883a 	mov	r4,r16
+    a00c:	000a36c0 	call	a36c <_exit>
+
+0000a010 <memcmp>:
+    a010:	218d883a 	add	r6,r4,r6
+    a014:	21800826 	beq	r4,r6,a038 <memcmp+0x28>
+    a018:	20800003 	ldbu	r2,0(r4)
+    a01c:	28c00003 	ldbu	r3,0(r5)
+    a020:	10c00226 	beq	r2,r3,a02c <memcmp+0x1c>
+    a024:	10c5c83a 	sub	r2,r2,r3
+    a028:	f800283a 	ret
+    a02c:	21000044 	addi	r4,r4,1
+    a030:	29400044 	addi	r5,r5,1
+    a034:	003ff706 	br	a014 <_gp+0xffff7954>
+    a038:	0005883a 	mov	r2,zero
+    a03c:	f800283a 	ret
+
+0000a040 <strlen>:
+    a040:	2005883a 	mov	r2,r4
+    a044:	10c00007 	ldb	r3,0(r2)
+    a048:	18000226 	beq	r3,zero,a054 <strlen+0x14>
+    a04c:	10800044 	addi	r2,r2,1
+    a050:	003ffc06 	br	a044 <_gp+0xffff7984>
+    a054:	1105c83a 	sub	r2,r2,r4
+    a058:	f800283a 	ret
+
+0000a05c <__register_exitproc>:
+    a05c:	00800074 	movhi	r2,1
+    a060:	10a9b904 	addi	r2,r2,-22812
+    a064:	10c00017 	ldw	r3,0(r2)
+    a068:	defff904 	addi	sp,sp,-28
+    a06c:	dc000015 	stw	r16,0(sp)
+    a070:	1c000c17 	ldw	r16,48(r3)
+    a074:	dd400515 	stw	r21,20(sp)
+    a078:	dd000415 	stw	r20,16(sp)
+    a07c:	dcc00315 	stw	r19,12(sp)
+    a080:	dc800215 	stw	r18,8(sp)
+    a084:	dc400115 	stw	r17,4(sp)
+    a088:	dfc00615 	stw	ra,24(sp)
+    a08c:	202b883a 	mov	r21,r4
+    a090:	2823883a 	mov	r17,r5
+    a094:	3027883a 	mov	r19,r6
+    a098:	3825883a 	mov	r18,r7
+    a09c:	1029883a 	mov	r20,r2
+    a0a0:	8000021e 	bne	r16,zero,a0ac <__register_exitproc+0x50>
+    a0a4:	1c000d04 	addi	r16,r3,52
+    a0a8:	1c000c15 	stw	r16,48(r3)
+    a0ac:	80800117 	ldw	r2,4(r16)
+    a0b0:	00c007c4 	movi	r3,31
+    a0b4:	1880110e 	bge	r3,r2,a0fc <__register_exitproc+0xa0>
+    a0b8:	00800034 	movhi	r2,0
+    a0bc:	10800004 	addi	r2,r2,0
+    a0c0:	1000021e 	bne	r2,zero,a0cc <__register_exitproc+0x70>
+    a0c4:	00bfffc4 	movi	r2,-1
+    a0c8:	00003106 	br	a190 <__register_exitproc+0x134>
+    a0cc:	01002304 	movi	r4,140
+    a0d0:	00000000 	call	0 <__reset-0x8000>
+    a0d4:	1021883a 	mov	r16,r2
+    a0d8:	103ffa26 	beq	r2,zero,a0c4 <_gp+0xffff7a04>
+    a0dc:	10000115 	stw	zero,4(r2)
+    a0e0:	a0800017 	ldw	r2,0(r20)
+    a0e4:	10c00c17 	ldw	r3,48(r2)
+    a0e8:	80c00015 	stw	r3,0(r16)
+    a0ec:	14000c15 	stw	r16,48(r2)
+    a0f0:	80002215 	stw	zero,136(r16)
+    a0f4:	a8001d26 	beq	r21,zero,a16c <__register_exitproc+0x110>
+    a0f8:	00000606 	br	a114 <__register_exitproc+0xb8>
+    a0fc:	a8001b26 	beq	r21,zero,a16c <__register_exitproc+0x110>
+    a100:	80802217 	ldw	r2,136(r16)
+    a104:	1000091e 	bne	r2,zero,a12c <__register_exitproc+0xd0>
+    a108:	00800034 	movhi	r2,0
+    a10c:	10800004 	addi	r2,r2,0
+    a110:	103fec26 	beq	r2,zero,a0c4 <_gp+0xffff7a04>
+    a114:	01004204 	movi	r4,264
+    a118:	00000000 	call	0 <__reset-0x8000>
+    a11c:	103fe926 	beq	r2,zero,a0c4 <_gp+0xffff7a04>
+    a120:	10004015 	stw	zero,256(r2)
+    a124:	10004115 	stw	zero,260(r2)
+    a128:	80802215 	stw	r2,136(r16)
+    a12c:	81400117 	ldw	r5,4(r16)
+    a130:	01000044 	movi	r4,1
+    a134:	2947883a 	add	r3,r5,r5
+    a138:	18c7883a 	add	r3,r3,r3
+    a13c:	10c7883a 	add	r3,r2,r3
+    a140:	1cc00015 	stw	r19,0(r3)
+    a144:	2148983a 	sll	r4,r4,r5
+    a148:	11404017 	ldw	r5,256(r2)
+    a14c:	290ab03a 	or	r5,r5,r4
+    a150:	11404015 	stw	r5,256(r2)
+    a154:	1c802015 	stw	r18,128(r3)
+    a158:	00c00084 	movi	r3,2
+    a15c:	a8c0031e 	bne	r21,r3,a16c <__register_exitproc+0x110>
+    a160:	10c04117 	ldw	r3,260(r2)
+    a164:	1908b03a 	or	r4,r3,r4
+    a168:	11004115 	stw	r4,260(r2)
+    a16c:	80800117 	ldw	r2,4(r16)
+    a170:	10c00044 	addi	r3,r2,1
+    a174:	10800084 	addi	r2,r2,2
+    a178:	1085883a 	add	r2,r2,r2
+    a17c:	1085883a 	add	r2,r2,r2
+    a180:	80c00115 	stw	r3,4(r16)
+    a184:	80a1883a 	add	r16,r16,r2
+    a188:	84400015 	stw	r17,0(r16)
+    a18c:	0005883a 	mov	r2,zero
+    a190:	dfc00617 	ldw	ra,24(sp)
+    a194:	dd400517 	ldw	r21,20(sp)
+    a198:	dd000417 	ldw	r20,16(sp)
+    a19c:	dcc00317 	ldw	r19,12(sp)
+    a1a0:	dc800217 	ldw	r18,8(sp)
+    a1a4:	dc400117 	ldw	r17,4(sp)
+    a1a8:	dc000017 	ldw	r16,0(sp)
+    a1ac:	dec00704 	addi	sp,sp,28
+    a1b0:	f800283a 	ret
+
+0000a1b4 <__call_exitprocs>:
+    a1b4:	defff504 	addi	sp,sp,-44
+    a1b8:	dd000515 	stw	r20,20(sp)
+    a1bc:	05000074 	movhi	r20,1
+    a1c0:	dc800315 	stw	r18,12(sp)
+    a1c4:	dfc00a15 	stw	ra,40(sp)
+    a1c8:	df000915 	stw	fp,36(sp)
+    a1cc:	ddc00815 	stw	r23,32(sp)
+    a1d0:	dd800715 	stw	r22,28(sp)
+    a1d4:	dd400615 	stw	r21,24(sp)
+    a1d8:	dcc00415 	stw	r19,16(sp)
+    a1dc:	dc400215 	stw	r17,8(sp)
+    a1e0:	dc000115 	stw	r16,4(sp)
+    a1e4:	d9000015 	stw	r4,0(sp)
+    a1e8:	2825883a 	mov	r18,r5
+    a1ec:	a529b904 	addi	r20,r20,-22812
+    a1f0:	a4400017 	ldw	r17,0(r20)
+    a1f4:	8cc00c17 	ldw	r19,48(r17)
+    a1f8:	8c400c04 	addi	r17,r17,48
+    a1fc:	98004526 	beq	r19,zero,a314 <__call_exitprocs+0x160>
+    a200:	9c000117 	ldw	r16,4(r19)
+    a204:	00900034 	movhi	r2,16384
+    a208:	10bfffc4 	addi	r2,r2,-1
+    a20c:	9d402217 	ldw	r21,136(r19)
+    a210:	85bfffc4 	addi	r22,r16,-1
+    a214:	80a1883a 	add	r16,r16,r2
+    a218:	8421883a 	add	r16,r16,r16
+    a21c:	8421883a 	add	r16,r16,r16
+    a220:	ac2f883a 	add	r23,r21,r16
+    a224:	84000204 	addi	r16,r16,8
+    a228:	9c21883a 	add	r16,r19,r16
+    a22c:	b0002716 	blt	r22,zero,a2cc <__call_exitprocs+0x118>
+    a230:	90000726 	beq	r18,zero,a250 <__call_exitprocs+0x9c>
+    a234:	a800041e 	bne	r21,zero,a248 <__call_exitprocs+0x94>
+    a238:	b5bfffc4 	addi	r22,r22,-1
+    a23c:	bdffff04 	addi	r23,r23,-4
+    a240:	843fff04 	addi	r16,r16,-4
+    a244:	003ff906 	br	a22c <_gp+0xffff7b6c>
+    a248:	b9002017 	ldw	r4,128(r23)
+    a24c:	913ffa1e 	bne	r18,r4,a238 <_gp+0xffff7b78>
+    a250:	99000117 	ldw	r4,4(r19)
+    a254:	82000017 	ldw	r8,0(r16)
+    a258:	213fffc4 	addi	r4,r4,-1
+    a25c:	b100021e 	bne	r22,r4,a268 <__call_exitprocs+0xb4>
+    a260:	9d800115 	stw	r22,4(r19)
+    a264:	00000106 	br	a26c <__call_exitprocs+0xb8>
+    a268:	80000015 	stw	zero,0(r16)
+    a26c:	403ff226 	beq	r8,zero,a238 <_gp+0xffff7b78>
+    a270:	9f000117 	ldw	fp,4(r19)
+    a274:	a8000526 	beq	r21,zero,a28c <__call_exitprocs+0xd8>
+    a278:	00800044 	movi	r2,1
+    a27c:	1592983a 	sll	r9,r2,r22
+    a280:	a9404017 	ldw	r5,256(r21)
+    a284:	494a703a 	and	r5,r9,r5
+    a288:	2800021e 	bne	r5,zero,a294 <__call_exitprocs+0xe0>
+    a28c:	403ee83a 	callr	r8
+    a290:	00000906 	br	a2b8 <__call_exitprocs+0x104>
+    a294:	a9004117 	ldw	r4,260(r21)
+    a298:	4908703a 	and	r4,r9,r4
+    a29c:	2000041e 	bne	r4,zero,a2b0 <__call_exitprocs+0xfc>
+    a2a0:	b9400017 	ldw	r5,0(r23)
+    a2a4:	d9000017 	ldw	r4,0(sp)
+    a2a8:	403ee83a 	callr	r8
+    a2ac:	00000206 	br	a2b8 <__call_exitprocs+0x104>
+    a2b0:	b9000017 	ldw	r4,0(r23)
+    a2b4:	403ee83a 	callr	r8
+    a2b8:	99000117 	ldw	r4,4(r19)
+    a2bc:	e13fcc1e 	bne	fp,r4,a1f0 <_gp+0xffff7b30>
+    a2c0:	89000017 	ldw	r4,0(r17)
+    a2c4:	993fdc26 	beq	r19,r4,a238 <_gp+0xffff7b78>
+    a2c8:	003fc906 	br	a1f0 <_gp+0xffff7b30>
+    a2cc:	00800034 	movhi	r2,0
+    a2d0:	10800004 	addi	r2,r2,0
+    a2d4:	10000f26 	beq	r2,zero,a314 <__call_exitprocs+0x160>
+    a2d8:	99400117 	ldw	r5,4(r19)
+    a2dc:	99000017 	ldw	r4,0(r19)
+    a2e0:	2800091e 	bne	r5,zero,a308 <__call_exitprocs+0x154>
+    a2e4:	20000826 	beq	r4,zero,a308 <__call_exitprocs+0x154>
+    a2e8:	89000015 	stw	r4,0(r17)
+    a2ec:	a8000226 	beq	r21,zero,a2f8 <__call_exitprocs+0x144>
+    a2f0:	a809883a 	mov	r4,r21
+    a2f4:	00000000 	call	0 <__reset-0x8000>
+    a2f8:	9809883a 	mov	r4,r19
+    a2fc:	00000000 	call	0 <__reset-0x8000>
+    a300:	8cc00017 	ldw	r19,0(r17)
+    a304:	003fbd06 	br	a1fc <_gp+0xffff7b3c>
+    a308:	9823883a 	mov	r17,r19
+    a30c:	2027883a 	mov	r19,r4
+    a310:	003fba06 	br	a1fc <_gp+0xffff7b3c>
+    a314:	dfc00a17 	ldw	ra,40(sp)
+    a318:	df000917 	ldw	fp,36(sp)
+    a31c:	ddc00817 	ldw	r23,32(sp)
+    a320:	dd800717 	ldw	r22,28(sp)
+    a324:	dd400617 	ldw	r21,24(sp)
+    a328:	dd000517 	ldw	r20,20(sp)
+    a32c:	dcc00417 	ldw	r19,16(sp)
+    a330:	dc800317 	ldw	r18,12(sp)
+    a334:	dc400217 	ldw	r17,8(sp)
+    a338:	dc000117 	ldw	r16,4(sp)
+    a33c:	dec00b04 	addi	sp,sp,44
+    a340:	f800283a 	ret
+
+0000a344 <__mulsi3>:
+    a344:	0005883a 	mov	r2,zero
+    a348:	20000726 	beq	r4,zero,a368 <__mulsi3+0x24>
+    a34c:	20c0004c 	andi	r3,r4,1
+    a350:	2008d07a 	srli	r4,r4,1
+    a354:	18000126 	beq	r3,zero,a35c <__mulsi3+0x18>
+    a358:	1145883a 	add	r2,r2,r5
+    a35c:	294b883a 	add	r5,r5,r5
+    a360:	203ffa1e 	bne	r4,zero,a34c <_gp+0xffff7c8c>
+    a364:	f800283a 	ret
+    a368:	f800283a 	ret
+
+0000a36c <_exit>:
+ *
+ * ALT_EXIT is mapped onto the _exit() system call in alt_syscall.h
+ */
+
+void ALT_EXIT (int exit_code)
+{
+    a36c:	defffd04 	addi	sp,sp,-12
+    a370:	df000215 	stw	fp,8(sp)
+    a374:	df000204 	addi	fp,sp,8
+    a378:	e13fff15 	stw	r4,-4(fp)
+  ALT_LOG_PRINT_BOOT("[alt_exit.c] Entering _exit() function.\r\n");
+  ALT_LOG_PRINT_BOOT("[alt_exit.c] Exit code from main was %d.\r\n",exit_code);
+  /* Stop all other threads */
+
+  ALT_LOG_PRINT_BOOT("[alt_exit.c] Calling ALT_OS_STOP().\r\n");
+  ALT_OS_STOP();
+    a37c:	0001883a 	nop
+    a380:	e0bfff17 	ldw	r2,-4(fp)
+    a384:	e0bffe15 	stw	r2,-8(fp)
+/*
+ * Routine called on exit.
+ */
+static ALT_INLINE ALT_ALWAYS_INLINE void alt_sim_halt(int exit_code)
+{
+  register int r2 asm ("r2") = exit_code;
+    a388:	e0bffe17 	ldw	r2,-8(fp)
+  __asm__ volatile ("\n0:\n\taddi %0,%0, -1\n\tbgt %0,zero,0b" : : "r" (ALT_CPU_FREQ/100) ); /* Delay for >30ms */
+
+  __asm__ volatile ("break 2" : : "r"(r2), "r"(r3) ALT_GMON_DATA );
+
+#else /* !DEBUG_STUB */
+  if (r2) {
+    a38c:	10000226 	beq	r2,zero,a398 <_exit+0x2c>
+    ALT_SIM_FAIL();
+    a390:	002af070 	cmpltui	zero,zero,43969
+    a394:	00000106 	br	a39c <_exit+0x30>
+  } else {
+    ALT_SIM_PASS();
+    a398:	002af0b0 	cmpltui	zero,zero,43970
+  ALT_SIM_HALT(exit_code);
+
+  /* spin forever, since there's no where to go back to */
+
+  ALT_LOG_PRINT_BOOT("[alt_exit.c] Spinning forever.\r\n");
+  while (1);
+    a39c:	003fff06 	br	a39c <_gp+0xffff7cdc>
